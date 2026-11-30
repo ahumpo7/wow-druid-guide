@@ -106,15 +106,23 @@ foreach ($f in $wgFiles) {
         $block = $content.Substring($m.Index + $m.Length, $idx - 1 - ($m.Index + $m.Length))
         $lvlM = [regex]::Match($block, '\["level"\]\s*=\s*(\d+)')
         $clsM = [regex]::Match($block, '\["class"\]\s*=\s*"([^"]+)"')
+        $raceM = [regex]::Match($block, '\["race"\]\s*=\s*"([^"]+)"')
+        $facM = [regex]::Match($block, '\["faction"\]\s*=\s*"([^"]+)"')
         $monM = [regex]::Match($block, '\["money"\]\s*=\s*(\d+)')
         $updM = [regex]::Match($block, '\["updatedAt"\]\s*=\s*(\d+)')
 
         if ($lvlM.Success -and $clsM.Success) {
             $clsLower = $clsM.Groups[1].Value.ToLower()
+            $raceVal = if ($raceM.Success) { $raceM.Groups[1].Value } else { "" }
+            $facVal = if ($facM.Success) { $facM.Groups[1].Value } else { "" }
+            # Skip old Horde characters
+            if ($facVal -eq "Horde" -or $raceVal -match "Undead|Tauren|Orc|Troll") { continue }
             $parsedChars += [PSCustomObject]@{
                 name = $charName
                 classKey = $clsLower
                 classTitle = (Get-Culture).TextInfo.ToTitleCase($clsLower)
+                race = if ($raceVal) { $raceVal } else { "Alliance" }
+                faction = if ($facVal) { $facVal } else { "Alliance" }
                 level = [int]$lvlM.Groups[1].Value
                 money = if ($monM.Success) { [int]$monM.Groups[1].Value } else { 0 }
                 updatedAt = if ($updM.Success) { [int64]$updM.Groups[1].Value } else { [int64]([DateTimeOffset]::UtcNow.ToUnixTimeSeconds()) }
@@ -161,16 +169,18 @@ foreach ($c in $parsedChars) {
     if ($c.updatedAt -ge $remoteUpd) {
         if (-not $existing) {
             $gistData.characters | Add-Member -NotePropertyName $k -NotePropertyValue ([PSCustomObject]@{
-                name = $c.name; realm = "WoW Forever"; class = $c.classTitle; race = if ($k -eq "druid") { "Horde Tauren" } else { "Horde Undead" };
+                name = $c.name; realm = "WoW Forever"; class = $c.classTitle; race = $c.race; faction = $c.faction;
                 level = $c.level; money = $c.money; updatedAt = $c.updatedAt; liveGear = @{}; professions = @{}; syncedAt = (Get-Date).ToUniversalTime().ToString("o")
             }) -Force
         } else {
             $existing.name = $c.name
+            $existing.race = $c.race
             $existing.level = $c.level
             $existing.money = $c.money
             $existing.updatedAt = $c.updatedAt
             $existing.syncedAt = (Get-Date).ToUniversalTime().ToString("o")
         }
+        $gistData.activeCharacter = $k
         $updatedAny = $true
         Write-Host "[$(Get-Date -Format 'HH:mm:ss')] [SYNC] Detected $($c.classTitle) $($c.name) (Lvl $($c.level)) from WoWGuide.lua!" -ForegroundColor Green
     } else {

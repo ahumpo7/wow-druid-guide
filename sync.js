@@ -816,13 +816,12 @@ async function runSync() {
 
   function shouldPreferRemote(rawLocal, remoteChar) {
     if (!remoteChar || !remoteChar.name || remoteChar.name === 'Malakor') return false;
-    if (!isAllianceChar(remoteChar)) return false;
     if (!rawLocal) return true;
     const localUpd = rawLocal.updatedAt || 0;
     const remoteUpd = remoteChar.updatedAt || 0;
-    if (remoteUpd > localUpd && remoteChar.name.toLowerCase() === rawLocal.name.toLowerCase()) {
-      return true;
-    }
+    // Prefer whichever character was reloaded/updated more recently (unless remote is an explicitly older Horde character)
+    if (remoteUpd > localUpd) return true;
+    if (!isAllianceChar(rawLocal) && isAllianceChar(remoteChar)) return true;
     return false;
   }
 
@@ -846,7 +845,7 @@ async function runSync() {
       professions: warlockProfessions,
       syncedAt: new Date().toISOString()
     };
-  } else if (remoteWarlock && isAllianceChar(remoteWarlock)) {
+  } else if (remoteWarlock && remoteWarlock.name !== 'Malakor') {
     console.log(`\n[4] Preserving Newer Remote Alliance Warlock: ${remoteWarlock.name} (Lvl ${remoteWarlock.level})`);
     warlockProfile = remoteWarlock;
   } else {
