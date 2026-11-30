@@ -6,11 +6,11 @@
 
 const DRUID_LEVEL_DATA = {
   "1": {
-    "title": "Awakening in Camp Narache & The Earthmother",
-    "zone": "Mulgore (Camp Narache)",
+    "title": "Awakening on Zephras Isle",
+    "zone": "Zephras Isle (Skyborne)",
     "zoneRange": "1-6",
-    "hubs": "Camp Narache",
-    "zoneInstructions": "Rise as a Tauren Druid in Red Cloud Mesa. Speak to Chief Hawkwind and Gart Mistrunner (Druid Trainer). Complete 'The Rites of the Earthmother' and 'Shared Burden'. Learn Wrath, Healing Touch, and Mark of the Wild. Kill Plainstriders around the camp.",
+    "hubs": "High Order Enclave",
+    "zoneInstructions": "Rise as an Alliance Druid on Zephras Isle! Train Wrath, Healing Touch, and Mark of the Wild from your starter trainer.",
     "talent": null,
     "talentNote": "Talents unlock at Level 10. Prepare for Ferocity in the Feral tree.",
     "trainerTrain": [
@@ -95,11 +95,11 @@ const DRUID_LEVEL_DATA = {
     "dungeonGear": []
   },
   "6": {
-    "title": "Bloodhoof Village & Thorns Unleashed",
-    "zone": "Mulgore (Camp Narache)",
-    "zoneRange": "1-6",
-    "hubs": "Camp Narache",
-    "zoneInstructions": "Journey north to Bloodhoof Village. Meet Baine Bloodhoof and Gahn Commonpath (Druid Trainer). Train Thorns (Rank 1) and Moonfire (Rank 2). Cast Thorns on yourself for free passive damage whenever mobs attack you!",
+    "title": "Zephras Isle & Thorns",
+    "zone": "Zephras Isle / Teldrassil",
+    "zoneRange": "6-10",
+    "hubs": "High Order Enclave, Dolanaar",
+    "zoneInstructions": "Keep Thorns and Mark of the Wild active while wrapping up Zephras Isle or Dolanaar quests.",
     "talent": null,
     "talentNote": "Talents unlock at Level 10. Prepare for Ferocity in the Feral tree.",
     "trainerTrain": [
@@ -118,7 +118,7 @@ const DRUID_LEVEL_DATA = {
     "title": "Mazzranache & Swoop Hunting",
     "zone": "Mulgore (Bloodhoof Village)",
     "zoneRange": "6-10",
-    "hubs": "Bloodhoof Village, Thunder Bluff",
+    "hubs": "Bloodhoof Village, Darnassus",
     "zoneInstructions": "Pick up 'Mazzranache', 'Swoop Hunting', and 'The Venture Co.' from Bloodhoof Village. Hunt Swoops for Swoop Gizzards and Plainstriders for Prairie Wolf Paws. Keep Thorns up at all times.",
     "talent": null,
     "talentNote": "Talents unlock at Level 10. Prepare for Ferocity in the Feral tree.",
@@ -134,7 +134,7 @@ const DRUID_LEVEL_DATA = {
     "title": "Entangling Roots & Wrath Rank 2",
     "zone": "Mulgore (Bloodhoof Village)",
     "zoneRange": "6-10",
-    "hubs": "Bloodhoof Village, Thunder Bluff",
+    "hubs": "Bloodhoof Village, Darnassus",
     "zoneInstructions": "Train Entangling Roots (Rank 1) and Wrath (Rank 2). Entangling Roots locks melee mobs in place for up to 12 seconds! Pick up 'The Ravaged Caravan' and hunt Harpies in the northern bluffs.",
     "talent": null,
     "talentNote": "Talents unlock at Level 10. Prepare for Ferocity in the Feral tree.",
@@ -153,7 +153,7 @@ const DRUID_LEVEL_DATA = {
     "title": "Venture Co. Mine & Pre-Bear Preparation",
     "zone": "Mulgore (Bloodhoof Village)",
     "zoneRange": "6-10",
-    "hubs": "Bloodhoof Village, Thunder Bluff",
+    "hubs": "Bloodhoof Village, Darnassus",
     "zoneInstructions": "Clear the Venture Co. mine in southeastern Mulgore. Slay Supervisor Fizsprocket and loot his clipboard. Sell grays in Bloodhoof Village and save at least 15 silver for your Level 10 Bear Form training!",
     "talent": null,
     "talentNote": "Talents unlock at Level 10. Prepare for Ferocity in the Feral tree.",
@@ -166,11 +166,11 @@ const DRUID_LEVEL_DATA = {
     "dungeonGear": []
   },
   "10": {
-    "title": "BEAR FORM UNLOCKED & MOONGLADE TELEPORT",
-    "zone": "Mulgore (Bloodhoof Village)",
-    "zoneRange": "6-10",
-    "hubs": "Bloodhoof Village, Thunder Bluff",
-    "zoneInstructions": "MAJOR MILESTONE! Visit Turak Runetotem in Thunder Bluff (Elder Rise) to accept 'Heeding the Call'. Use Teleport: Moonglade to visit the Great Bear Spirit in Nighthaven! Return to Bloodhoof Village, summon Lunaclaw in the cave with Cenarion Dust, defeat him, and learn BEAR FORM, MAUL, and DEMORALIZING ROAR!",
+    "title": "The Great Bear Spirit (Bear Form!)",
+    "zone": "Moonglade / Darkshore",
+    "zoneRange": "10-15",
+    "hubs": "Moonglade, Auberdine",
+    "zoneInstructions": "Speak to Lotheluum Starbreeze / Mathrengyl Bearwalker for your Bear Form quest in Moonglade, then head to Auberdine (Darkshore)!",
     "talent": {
       "name": "Ferocity",
       "rank": "1/5",
@@ -199,10 +199,10 @@ const DRUID_LEVEL_DATA = {
   },
   "11": {
     "title": "Entering The Barrens & Crossroad Routes",
-    "zone": "The Barrens (Crossroads)",
+    "zone": "Darkshore / Ashenvale (Auberdine / Astranaar)",
     "zoneRange": "10-20",
-    "hubs": "The Crossroads, Camp Taurajo",
-    "zoneInstructions": "Leave Mulgore and enter The Barrens. Run east to The Crossroads. Grab the flight path immediately! Pick up 'Disrupt the Attacks', 'The Forgotten Pools', and 'Plainstrider Menace'. Level up in Bear Form with 180% increased armor!",
+    "hubs": "The Auberdine / Astranaar, Darkshire",
+    "zoneInstructions": "Leave Mulgore and enter Darkshore / Ashenvale. Run east to The Auberdine / Astranaar. Grab the flight path immediately! Pick up 'Disrupt the Attacks', 'The Forgotten Pools', and 'Plainstrider Menace'. Level up in Bear Form with 180% increased armor!",
     "talent": {
       "name": "Ferocity",
       "rank": "2/5",
@@ -220,10 +220,10 @@ const DRUID_LEVEL_DATA = {
   },
   "12": {
     "title": "Bash & Regrowth at The Crossroads",
-    "zone": "The Barrens (Crossroads)",
+    "zone": "Darkshore / Ashenvale (Auberdine / Astranaar)",
     "zoneRange": "10-20",
-    "hubs": "The Crossroads, Camp Taurajo",
-    "zoneInstructions": "Visit the Druid trainer in Camp Taurajo or Thunder Bluff. Train Bash (Rank 1) - an instant 2-second melee stun! Train Regrowth (Rank 1) and Maul (Rank 2). Bash lets you stun mobs, shift to caster, and heal yourself!",
+    "hubs": "The Auberdine / Astranaar, Darkshire",
+    "zoneInstructions": "Visit the Druid trainer in Darkshire or Darnassus. Train Bash (Rank 1) - an instant 2-second melee stun! Train Regrowth (Rank 1) and Maul (Rank 2). Bash lets you stun mobs, shift to caster, and heal yourself!",
     "talent": {
       "name": "Ferocity",
       "rank": "3/5",
@@ -245,10 +245,10 @@ const DRUID_LEVEL_DATA = {
   },
   "13": {
     "title": "The Forgotten Pools & Fungal Spores",
-    "zone": "The Barrens (Crossroads)",
+    "zone": "Darkshore / Ashenvale (Auberdine / Astranaar)",
     "zoneRange": "10-20",
-    "hubs": "The Crossroads, Camp Taurajo",
-    "zoneInstructions": "Explore The Forgotten Pools northwest of Crossroads. Dive down to inspect the bubbling fissure. Slay Oasis Snapjaws and gather Kolkar Centaur boots.",
+    "hubs": "The Auberdine / Astranaar, Darkshire",
+    "zoneInstructions": "Explore The Forgotten Pools northwest of Auberdine / Astranaar. Dive down to inspect the bubbling fissure. Slay Oasis Snapjaws and gather Kolkar Centaur boots.",
     "talent": {
       "name": "Ferocity",
       "rank": "4/5",
@@ -266,9 +266,9 @@ const DRUID_LEVEL_DATA = {
   },
   "14": {
     "title": "Demoralizing Roar Rank 2 & Centaur Camps",
-    "zone": "The Barrens (Crossroads)",
+    "zone": "Darkshore / Ashenvale (Auberdine / Astranaar)",
     "zoneRange": "10-20",
-    "hubs": "The Crossroads, Camp Taurajo",
+    "hubs": "The Auberdine / Astranaar, Darkshire",
     "zoneInstructions": "Train Demoralizing Roar (Rank 2). Head south to the Stagnant Oasis. Clear Kolkar Centaurs and gather the glowing fungal spores for apothecary Zamah.",
     "talent": {
       "name": "Ferocity",
@@ -292,10 +292,10 @@ const DRUID_LEVEL_DATA = {
   },
   "15": {
     "title": "Wailing Caverns Pre-Quests & Camp Taurajo",
-    "zone": "The Barrens (Crossroads)",
+    "zone": "Darkshore / Ashenvale (Auberdine / Astranaar)",
     "zoneRange": "10-20",
-    "hubs": "The Crossroads, Camp Taurajo",
-    "zoneInstructions": "Pick up 'Smart Drinks' in Ratchet and 'Leaders of the Fang' in Thunder Bluff. Run south to Camp Taurajo and grab the flight path! Clear Razormane Quilboars along the road.",
+    "hubs": "The Auberdine / Astranaar, Darkshire",
+    "zoneInstructions": "Pick up 'Smart Drinks' in Ratchet and 'Leaders of the Fang' in Darnassus. Run south to Darkshire and grab the flight path! Clear Razormane Quilboars along the road.",
     "talent": {
       "name": "Feral Aggression",
       "rank": "1/5",
@@ -313,10 +313,10 @@ const DRUID_LEVEL_DATA = {
   },
   "16": {
     "title": "AQUATIC FORM UNLOCKED & TRIAL OF THE SEA LION",
-    "zone": "The Barrens / Wailing Caverns",
+    "zone": "Darkshore / Ashenvale / Wailing Caverns",
     "zoneRange": "10-20",
-    "hubs": "The Crossroads, Camp Taurajo, Ratchet",
-    "zoneInstructions": "MAJOR CLASS QUEST! Accept 'Trial of the Sea Lion' from Turak Runetotem in Thunder Bluff. Teleport to Moonglade, then dive into the waters of Silverpine and the Barrens coast to recover the two halves of the Sea Lion Pendant! Learn Aquatic Form for 50% swim speed and infinite underwater breathing!",
+    "hubs": "The Auberdine / Astranaar, Darkshire, Ratchet",
+    "zoneInstructions": "MAJOR CLASS QUEST! Accept 'Trial of the Sea Lion' from Turak Runetotem in Darnassus. Teleport to Moonglade, then dive into the waters of Silverpine and the Barrens coast to recover the two halves of the Sea Lion Pendant! Learn Aquatic Form for 50% swim speed and infinite underwater breathing!",
     "talent": {
       "name": "Feral Aggression",
       "rank": "2/5",
@@ -340,9 +340,9 @@ const DRUID_LEVEL_DATA = {
   },
   "17": {
     "title": "Wailing Caverns Dungeon Run",
-    "zone": "The Barrens / Wailing Caverns",
+    "zone": "Darkshore / Ashenvale / Wailing Caverns",
     "zoneRange": "10-20",
-    "hubs": "The Crossroads, Camp Taurajo, Ratchet",
+    "hubs": "The Auberdine / Astranaar, Darkshire, Ratchet",
     "zoneInstructions": "Assemble a group for Wailing Caverns. You can tank as Bear or heal as Caster! Defeat Lord Cobrahn, Lord Pythas, and Mutanus the Devourer. Aim for Crescent Staff and Kodo Hunter's Leggings!",
     "talent": {
       "name": "Feral Aggression",
@@ -376,9 +376,9 @@ const DRUID_LEVEL_DATA = {
   },
   "18": {
     "title": "Faerie Fire & Camp Taurajo Outpost",
-    "zone": "The Barrens / Wailing Caverns",
+    "zone": "Darkshore / Ashenvale / Wailing Caverns",
     "zoneRange": "10-20",
-    "hubs": "The Crossroads, Camp Taurajo, Ratchet",
+    "hubs": "The Auberdine / Astranaar, Darkshire, Ratchet",
     "zoneInstructions": "Train Faerie Fire (Rank 1). Cast Faerie Fire at 30 yards to pull mobs, reduce their armor, and prevent stealth! Hunt Bristleback Geomancers in southern Barrens.",
     "talent": {
       "name": "Feral Aggression",
@@ -402,9 +402,9 @@ const DRUID_LEVEL_DATA = {
   },
   "19": {
     "title": "Bael'dun Dwarf Excavation Clearing",
-    "zone": "The Barrens / Wailing Caverns",
+    "zone": "Darkshore / Ashenvale / Wailing Caverns",
     "zoneRange": "10-20",
-    "hubs": "The Crossroads, Camp Taurajo, Ratchet",
+    "hubs": "The Auberdine / Astranaar, Darkshire, Ratchet",
     "zoneInstructions": "Clear Bael'dun Digsite in the southwestern Barrens. Defeat Prospector Khazgorm and loot his digging tools. Save up silver for Level 20 Cat Form!",
     "talent": {
       "name": "Feral Aggression",
@@ -422,11 +422,11 @@ const DRUID_LEVEL_DATA = {
     "dungeonGear": []
   },
   "20": {
-    "title": "CAT FORM UNLOCKED & 30% FERAL SWIFTNESS",
-    "zone": "The Barrens / Wailing Caverns",
-    "zoneRange": "10-20",
-    "hubs": "The Crossroads, Camp Taurajo, Ratchet",
-    "zoneInstructions": "THE BIGGEST DRUID MILESTONE! Visit your trainer to unlock CAT FORM, CLAW, RAKE, and PROWL! Invest your Level 20 & 21 talent points into Feral Swiftness for +30% movement speed outdoors! You are now a stealthy, high-DPS solo predator with zero mana downtime!",
+    "title": "Cat Form & Ashenvale / Wetlands",
+    "zone": "Ashenvale / Wetlands",
+    "zoneRange": "20-25",
+    "hubs": "Astranaar, Menethil Harbor",
+    "zoneInstructions": "Train Cat Form, Prowl, Claw, and Rake in Darnassus or Moonglade! Quest in Astranaar (Ashenvale) and Menethil Harbor (Wetlands).",
     "talent": {
       "name": "Feral Swiftness",
       "rank": "1/2",
@@ -579,11 +579,11 @@ const DRUID_LEVEL_DATA = {
     "dungeonGear": []
   },
   "26": {
-    "title": "Thousand Needles & Southern Barrens Questing & Exploration",
-    "zone": "Thousand Needles & Southern Barrens",
-    "zoneRange": "25-30",
-    "hubs": "Freewind Post, Camp Taurajo",
-    "zoneInstructions": "Quest throughout Thousand Needles & Southern Barrens operating from Freewind Post, Camp Taurajo. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
+    "title": "Duskwood & Wetlands Finale",
+    "zone": "Duskwood / Ashenvale",
+    "zoneRange": "24-29",
+    "hubs": "Darkshire, Astranaar",
+    "zoneInstructions": "Farm Worgen and Undead in Duskwood (Darkshire) or finish Ashenvale quests around Astranaar. Keep slow high-DPS 2H staves equipped!",
     "talent": {
       "name": "Predatory Strikes",
       "rank": "2/3",
@@ -610,8 +610,8 @@ const DRUID_LEVEL_DATA = {
     "title": "Thousand Needles & Southern Barrens Questing & Exploration",
     "zone": "Thousand Needles & Southern Barrens",
     "zoneRange": "25-30",
-    "hubs": "Freewind Post, Camp Taurajo",
-    "zoneInstructions": "Quest throughout Thousand Needles & Southern Barrens operating from Freewind Post, Camp Taurajo. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
+    "hubs": "Thalanaar / Shimmering Flats, Darkshire",
+    "zoneInstructions": "Quest throughout Thousand Needles & Southern Barrens operating from Thalanaar / Shimmering Flats, Darkshire. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     "talent": {
       "name": "Predatory Strikes",
       "rank": "3/3",
@@ -633,8 +633,8 @@ const DRUID_LEVEL_DATA = {
     "title": "Thousand Needles & Southern Barrens Questing & Exploration",
     "zone": "Thousand Needles & Southern Barrens",
     "zoneRange": "25-30",
-    "hubs": "Freewind Post, Camp Taurajo",
-    "zoneInstructions": "Quest throughout Thousand Needles & Southern Barrens operating from Freewind Post, Camp Taurajo. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
+    "hubs": "Thalanaar / Shimmering Flats, Darkshire",
+    "zoneInstructions": "Quest throughout Thousand Needles & Southern Barrens operating from Thalanaar / Shimmering Flats, Darkshire. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     "talent": {
       "name": "Blood Frenzy",
       "rank": "1/2",
@@ -662,8 +662,8 @@ const DRUID_LEVEL_DATA = {
     "title": "Thousand Needles & Southern Barrens Questing & Exploration",
     "zone": "Thousand Needles & Southern Barrens",
     "zoneRange": "25-30",
-    "hubs": "Freewind Post, Camp Taurajo",
-    "zoneInstructions": "Quest throughout Thousand Needles & Southern Barrens operating from Freewind Post, Camp Taurajo. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
+    "hubs": "Thalanaar / Shimmering Flats, Darkshire",
+    "zoneInstructions": "Quest throughout Thousand Needles & Southern Barrens operating from Thalanaar / Shimmering Flats, Darkshire. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     "talent": {
       "name": "Blood Frenzy",
       "rank": "2/2",
@@ -693,8 +693,8 @@ const DRUID_LEVEL_DATA = {
     "title": "Thousand Needles & Southern Barrens Questing & Exploration",
     "zone": "Thousand Needles & Southern Barrens",
     "zoneRange": "25-30",
-    "hubs": "Freewind Post, Camp Taurajo",
-    "zoneInstructions": "Quest throughout Thousand Needles & Southern Barrens operating from Freewind Post, Camp Taurajo. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
+    "hubs": "Thalanaar / Shimmering Flats, Darkshire",
+    "zoneInstructions": "Quest throughout Thousand Needles & Southern Barrens operating from Thalanaar / Shimmering Flats, Darkshire. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     "talent": {
       "name": "Faerie Fire (Feral)",
       "rank": "1/1",
@@ -722,8 +722,8 @@ const DRUID_LEVEL_DATA = {
     "title": "Thousand Needles (Shimmering Flats) Questing & Exploration",
     "zone": "Thousand Needles (Shimmering Flats)",
     "zoneRange": "30-35",
-    "hubs": "Mirage Raceway, Freewind Post",
-    "zoneInstructions": "Quest throughout Thousand Needles (Shimmering Flats) operating from Mirage Raceway, Freewind Post. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
+    "hubs": "Mirage Raceway, Thalanaar / Shimmering Flats",
+    "zoneInstructions": "Quest throughout Thousand Needles (Shimmering Flats) operating from Mirage Raceway, Thalanaar / Shimmering Flats. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     "talent": {
       "name": "Savage Fury",
       "rank": "1/2",
@@ -745,8 +745,8 @@ const DRUID_LEVEL_DATA = {
     "title": "Thousand Needles (Shimmering Flats) Questing & Exploration",
     "zone": "Thousand Needles (Shimmering Flats)",
     "zoneRange": "30-35",
-    "hubs": "Mirage Raceway, Freewind Post",
-    "zoneInstructions": "Quest throughout Thousand Needles (Shimmering Flats) operating from Mirage Raceway, Freewind Post. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
+    "hubs": "Mirage Raceway, Thalanaar / Shimmering Flats",
+    "zoneInstructions": "Quest throughout Thousand Needles (Shimmering Flats) operating from Mirage Raceway, Thalanaar / Shimmering Flats. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     "talent": {
       "name": "Savage Fury",
       "rank": "2/2",
@@ -773,8 +773,8 @@ const DRUID_LEVEL_DATA = {
     "title": "Thousand Needles (Shimmering Flats) Questing & Exploration",
     "zone": "Thousand Needles (Shimmering Flats)",
     "zoneRange": "30-35",
-    "hubs": "Mirage Raceway, Freewind Post",
-    "zoneInstructions": "Quest throughout Thousand Needles (Shimmering Flats) operating from Mirage Raceway, Freewind Post. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
+    "hubs": "Mirage Raceway, Thalanaar / Shimmering Flats",
+    "zoneInstructions": "Quest throughout Thousand Needles (Shimmering Flats) operating from Mirage Raceway, Thalanaar / Shimmering Flats. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     "talent": {
       "name": "Primal Fury",
       "rank": "1/2",
@@ -796,8 +796,8 @@ const DRUID_LEVEL_DATA = {
     "title": "Thousand Needles (Shimmering Flats) Questing & Exploration",
     "zone": "Thousand Needles (Shimmering Flats)",
     "zoneRange": "30-35",
-    "hubs": "Mirage Raceway, Freewind Post",
-    "zoneInstructions": "Quest throughout Thousand Needles (Shimmering Flats) operating from Mirage Raceway, Freewind Post. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
+    "hubs": "Mirage Raceway, Thalanaar / Shimmering Flats",
+    "zoneInstructions": "Quest throughout Thousand Needles (Shimmering Flats) operating from Mirage Raceway, Thalanaar / Shimmering Flats. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     "talent": {
       "name": "Primal Fury",
       "rank": "2/2",
@@ -824,8 +824,8 @@ const DRUID_LEVEL_DATA = {
     "title": "Thousand Needles (Shimmering Flats) Questing & Exploration",
     "zone": "Thousand Needles (Shimmering Flats)",
     "zoneRange": "30-35",
-    "hubs": "Mirage Raceway, Freewind Post",
-    "zoneInstructions": "Quest throughout Thousand Needles (Shimmering Flats) operating from Mirage Raceway, Freewind Post. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
+    "hubs": "Mirage Raceway, Thalanaar / Shimmering Flats",
+    "zoneInstructions": "Quest throughout Thousand Needles (Shimmering Flats) operating from Mirage Raceway, Thalanaar / Shimmering Flats. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     "talent": {
       "name": "Heart of the Wild",
       "rank": "1/5",
@@ -847,8 +847,8 @@ const DRUID_LEVEL_DATA = {
     "title": "Desolace & Stranglethorn Vale Questing & Exploration",
     "zone": "Desolace & Stranglethorn Vale",
     "zoneRange": "35-40",
-    "hubs": "Shadowprey Village, Grom'gol Base Camp",
-    "zoneInstructions": "Quest throughout Desolace & Stranglethorn Vale operating from Shadowprey Village, Grom'gol Base Camp. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
+    "hubs": "Shadowprey Village, Rebel Camp / Booty Bay Base Camp",
+    "zoneInstructions": "Quest throughout Desolace & Stranglethorn Vale operating from Shadowprey Village, Rebel Camp / Booty Bay Base Camp. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     "talent": {
       "name": "Heart of the Wild",
       "rank": "2/5",
@@ -876,8 +876,8 @@ const DRUID_LEVEL_DATA = {
     "title": "Desolace & Stranglethorn Vale Questing & Exploration",
     "zone": "Desolace & Stranglethorn Vale",
     "zoneRange": "35-40",
-    "hubs": "Shadowprey Village, Grom'gol Base Camp",
-    "zoneInstructions": "Quest throughout Desolace & Stranglethorn Vale operating from Shadowprey Village, Grom'gol Base Camp. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
+    "hubs": "Shadowprey Village, Rebel Camp / Booty Bay Base Camp",
+    "zoneInstructions": "Quest throughout Desolace & Stranglethorn Vale operating from Shadowprey Village, Rebel Camp / Booty Bay Base Camp. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     "talent": {
       "name": "Heart of the Wild",
       "rank": "3/5",
@@ -899,8 +899,8 @@ const DRUID_LEVEL_DATA = {
     "title": "Desolace & Stranglethorn Vale Questing & Exploration",
     "zone": "Desolace & Stranglethorn Vale",
     "zoneRange": "35-40",
-    "hubs": "Shadowprey Village, Grom'gol Base Camp",
-    "zoneInstructions": "Quest throughout Desolace & Stranglethorn Vale operating from Shadowprey Village, Grom'gol Base Camp. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
+    "hubs": "Shadowprey Village, Rebel Camp / Booty Bay Base Camp",
+    "zoneInstructions": "Quest throughout Desolace & Stranglethorn Vale operating from Shadowprey Village, Rebel Camp / Booty Bay Base Camp. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     "talent": {
       "name": "Heart of the Wild",
       "rank": "4/5",
@@ -927,8 +927,8 @@ const DRUID_LEVEL_DATA = {
     "title": "Desolace & Stranglethorn Vale Questing & Exploration",
     "zone": "Desolace & Stranglethorn Vale",
     "zoneRange": "35-40",
-    "hubs": "Shadowprey Village, Grom'gol Base Camp",
-    "zoneInstructions": "Quest throughout Desolace & Stranglethorn Vale operating from Shadowprey Village, Grom'gol Base Camp. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
+    "hubs": "Shadowprey Village, Rebel Camp / Booty Bay Base Camp",
+    "zoneInstructions": "Quest throughout Desolace & Stranglethorn Vale operating from Shadowprey Village, Rebel Camp / Booty Bay Base Camp. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     "talent": {
       "name": "Heart of the Wild",
       "rank": "5/5",
@@ -950,8 +950,8 @@ const DRUID_LEVEL_DATA = {
     "title": "Desolace & Stranglethorn Vale Questing & Exploration",
     "zone": "Desolace & Stranglethorn Vale",
     "zoneRange": "35-40",
-    "hubs": "Shadowprey Village, Grom'gol Base Camp",
-    "zoneInstructions": "Quest throughout Desolace & Stranglethorn Vale operating from Shadowprey Village, Grom'gol Base Camp. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
+    "hubs": "Shadowprey Village, Rebel Camp / Booty Bay Base Camp",
+    "zoneInstructions": "Quest throughout Desolace & Stranglethorn Vale operating from Shadowprey Village, Rebel Camp / Booty Bay Base Camp. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     "talent": {
       "name": "Leader of the Pack",
       "rank": "1/1",
@@ -979,8 +979,8 @@ const DRUID_LEVEL_DATA = {
     "title": "Tanaris & Feralas Questing & Exploration",
     "zone": "Tanaris & Feralas",
     "zoneRange": "40-45",
-    "hubs": "Gadgetzan, Camp Mojache",
-    "zoneInstructions": "Quest throughout Tanaris & Feralas operating from Gadgetzan, Camp Mojache. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
+    "hubs": "Gadgetzan, Feathermoon Stronghold",
+    "zoneInstructions": "Quest throughout Tanaris & Feralas operating from Gadgetzan, Feathermoon Stronghold. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     "talent": {
       "name": "Furor",
       "rank": "1/5",
@@ -1002,8 +1002,8 @@ const DRUID_LEVEL_DATA = {
     "title": "Tanaris & Feralas Questing & Exploration",
     "zone": "Tanaris & Feralas",
     "zoneRange": "40-45",
-    "hubs": "Gadgetzan, Camp Mojache",
-    "zoneInstructions": "Quest throughout Tanaris & Feralas operating from Gadgetzan, Camp Mojache. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
+    "hubs": "Gadgetzan, Feathermoon Stronghold",
+    "zoneInstructions": "Quest throughout Tanaris & Feralas operating from Gadgetzan, Feathermoon Stronghold. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     "talent": {
       "name": "Furor",
       "rank": "2/5",
@@ -1031,8 +1031,8 @@ const DRUID_LEVEL_DATA = {
     "title": "Tanaris & Feralas Questing & Exploration",
     "zone": "Tanaris & Feralas",
     "zoneRange": "40-45",
-    "hubs": "Gadgetzan, Camp Mojache",
-    "zoneInstructions": "Quest throughout Tanaris & Feralas operating from Gadgetzan, Camp Mojache. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
+    "hubs": "Gadgetzan, Feathermoon Stronghold",
+    "zoneInstructions": "Quest throughout Tanaris & Feralas operating from Gadgetzan, Feathermoon Stronghold. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     "talent": {
       "name": "Furor",
       "rank": "3/5",
@@ -1054,8 +1054,8 @@ const DRUID_LEVEL_DATA = {
     "title": "Tanaris & Feralas Questing & Exploration",
     "zone": "Tanaris & Feralas",
     "zoneRange": "40-45",
-    "hubs": "Gadgetzan, Camp Mojache",
-    "zoneInstructions": "Quest throughout Tanaris & Feralas operating from Gadgetzan, Camp Mojache. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
+    "hubs": "Gadgetzan, Feathermoon Stronghold",
+    "zoneInstructions": "Quest throughout Tanaris & Feralas operating from Gadgetzan, Feathermoon Stronghold. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     "talent": {
       "name": "Furor",
       "rank": "4/5",
@@ -1083,8 +1083,8 @@ const DRUID_LEVEL_DATA = {
     "title": "Tanaris & Feralas Questing & Exploration",
     "zone": "Tanaris & Feralas",
     "zoneRange": "40-45",
-    "hubs": "Gadgetzan, Camp Mojache",
-    "zoneInstructions": "Quest throughout Tanaris & Feralas operating from Gadgetzan, Camp Mojache. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
+    "hubs": "Gadgetzan, Feathermoon Stronghold",
+    "zoneInstructions": "Quest throughout Tanaris & Feralas operating from Gadgetzan, Feathermoon Stronghold. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     "talent": {
       "name": "Furor",
       "rank": "5/5",
@@ -1114,8 +1114,8 @@ const DRUID_LEVEL_DATA = {
     "title": "The Hinterlands & Feralas Questing & Exploration",
     "zone": "The Hinterlands & Feralas",
     "zoneRange": "45-50",
-    "hubs": "Revantusk Village, Camp Mojache",
-    "zoneInstructions": "Quest throughout The Hinterlands & Feralas operating from Revantusk Village, Camp Mojache. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
+    "hubs": "Aerie Peak, Feathermoon Stronghold",
+    "zoneInstructions": "Quest throughout The Hinterlands & Feralas operating from Aerie Peak, Feathermoon Stronghold. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     "talent": {
       "name": "Nature's Grasp",
       "rank": "1/1",
@@ -1141,8 +1141,8 @@ const DRUID_LEVEL_DATA = {
     "title": "The Hinterlands & Feralas Questing & Exploration",
     "zone": "The Hinterlands & Feralas",
     "zoneRange": "45-50",
-    "hubs": "Revantusk Village, Camp Mojache",
-    "zoneInstructions": "Quest throughout The Hinterlands & Feralas operating from Revantusk Village, Camp Mojache. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
+    "hubs": "Aerie Peak, Feathermoon Stronghold",
+    "zoneInstructions": "Quest throughout The Hinterlands & Feralas operating from Aerie Peak, Feathermoon Stronghold. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     "talent": {
       "name": "Improved Nature's Grasp",
       "rank": "1/4",
@@ -1164,8 +1164,8 @@ const DRUID_LEVEL_DATA = {
     "title": "The Hinterlands & Feralas Questing & Exploration",
     "zone": "The Hinterlands & Feralas",
     "zoneRange": "45-50",
-    "hubs": "Revantusk Village, Camp Mojache",
-    "zoneInstructions": "Quest throughout The Hinterlands & Feralas operating from Revantusk Village, Camp Mojache. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
+    "hubs": "Aerie Peak, Feathermoon Stronghold",
+    "zoneInstructions": "Quest throughout The Hinterlands & Feralas operating from Aerie Peak, Feathermoon Stronghold. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     "talent": {
       "name": "Improved Nature's Grasp",
       "rank": "2/4",
@@ -1193,8 +1193,8 @@ const DRUID_LEVEL_DATA = {
     "title": "The Hinterlands & Feralas Questing & Exploration",
     "zone": "The Hinterlands & Feralas",
     "zoneRange": "45-50",
-    "hubs": "Revantusk Village, Camp Mojache",
-    "zoneInstructions": "Quest throughout The Hinterlands & Feralas operating from Revantusk Village, Camp Mojache. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
+    "hubs": "Aerie Peak, Feathermoon Stronghold",
+    "zoneInstructions": "Quest throughout The Hinterlands & Feralas operating from Aerie Peak, Feathermoon Stronghold. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     "talent": {
       "name": "Improved Nature's Grasp",
       "rank": "3/4",
@@ -1216,8 +1216,8 @@ const DRUID_LEVEL_DATA = {
     "title": "The Hinterlands & Feralas Questing & Exploration",
     "zone": "The Hinterlands & Feralas",
     "zoneRange": "45-50",
-    "hubs": "Revantusk Village, Camp Mojache",
-    "zoneInstructions": "Quest throughout The Hinterlands & Feralas operating from Revantusk Village, Camp Mojache. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
+    "hubs": "Aerie Peak, Feathermoon Stronghold",
+    "zoneInstructions": "Quest throughout The Hinterlands & Feralas operating from Aerie Peak, Feathermoon Stronghold. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     "talent": {
       "name": "Improved Nature's Grasp",
       "rank": "4/4",

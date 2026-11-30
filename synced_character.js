@@ -1,21 +1,21 @@
 /**
  * World of Warcraft: Forever - Client Sync Bridge (Horde Multi-Character Edition)
  * Auto-generated from live WTF game files.
- * Default Character: Warlock (Levevevice, Level 13)
- * Secondary Character: Rogue (Phana, Level 6)
- * Tertiary Character:  Druid (Muataurgrumm, Level 1)
+ * Default Character: Warlock (Levevevice, Level 16)
+ * Secondary Character: Rogue (Peppeppettie, Level 2)
+ * Tertiary Character:  Druid (Chongo, Level 26)
  */
 window.WOW_SYNCED_DATA = {
   "activeCharacter": "rogue",
   "characters": {
     "warlock": {
       "name": "Levevevice",
-      "realm": "WoW Forever (WoW Forever)",
+      "realm": "Stonebrow (WoW Forever)",
       "class": "Warlock",
       "race": "Horde Undead",
-      "level": 13,
-      "money": 6368,
-      "updatedAt": 1795610804,
+      "level": 16,
+      "money": 0,
+      "updatedAt": 1796001335,
       "spec": "Affliction Drain Tank / Wand Spec",
       "liveGear": {
         "head": {
@@ -23,7 +23,7 @@ window.WOW_SYNCED_DATA = {
           "type": "Empty",
           "name": "None Equipped",
           "quality": "common",
-          "source": "Not yet equipped (Level 10)",
+          "source": "Not yet equipped (Level 16)",
           "armor": "0 Armor",
           "stats": [
             "Head armor unlocks around level 20+"
@@ -54,79 +54,93 @@ window.WOW_SYNCED_DATA = {
         "back": {
           "slot": "Back",
           "type": "Cloth",
-          "name": "None Equipped",
-          "quality": "common",
-          "source": "Not yet equipped",
-          "armor": "0 Armor",
+          "name": "Item #2580",
+          "quality": "uncommon",
+          "source": "Currently Equipped on Levevevice",
+          "armor": "18 Armor",
           "stats": [
-            "Cloak slot empty"
-          ]
+            "+4 Intellect",
+            "+4 Stamina (+40 HP)"
+          ],
+          "req": "Item Level 16"
         },
         "chest": {
           "slot": "Chest",
           "type": "Cloth",
-          "name": "None Equipped",
-          "quality": "common",
-          "source": "Not yet equipped",
-          "armor": "0 Armor",
+          "name": "Item #3270",
+          "quality": "uncommon",
+          "source": "Currently Equipped on Levevevice",
+          "armor": "40 Armor",
           "stats": [
-            "Chest slot empty"
-          ]
+            "+4 Intellect",
+            "+4 Stamina (+40 HP)"
+          ],
+          "req": "Item Level 16"
         },
         "wrists": {
           "slot": "Wrists",
           "type": "Cloth",
-          "name": "None Equipped",
-          "quality": "common",
-          "source": "Not yet equipped",
-          "armor": "0 Armor",
+          "name": "Item #6060",
+          "quality": "uncommon",
+          "source": "Currently Equipped on Levevevice",
+          "armor": "29 Armor",
           "stats": [
-            "Wrists slot empty"
-          ]
+            "+4 Intellect",
+            "+4 Stamina (+40 HP)"
+          ],
+          "req": "Item Level 16"
         },
         "hands": {
           "slot": "Hands",
           "type": "Cloth",
-          "name": "None Equipped",
-          "quality": "common",
-          "source": "Not yet equipped",
-          "armor": "0 Armor",
+          "name": "Item #10637",
+          "quality": "uncommon",
+          "source": "Currently Equipped on Levevevice",
+          "armor": "29 Armor",
           "stats": [
-            "Hands slot empty"
-          ]
+            "+4 Intellect",
+            "+4 Stamina (+40 HP)"
+          ],
+          "req": "Item Level 16"
         },
         "waist": {
           "slot": "Waist",
           "type": "Cloth",
-          "name": "None Equipped",
-          "quality": "common",
-          "source": "Not yet equipped",
-          "armor": "0 Armor",
+          "name": "Item #3442",
+          "quality": "uncommon",
+          "source": "Currently Equipped on Levevevice",
+          "armor": "29 Armor",
           "stats": [
-            "Waist slot empty"
-          ]
+            "+4 Intellect",
+            "+4 Stamina (+40 HP)"
+          ],
+          "req": "Item Level 16"
         },
         "legs": {
           "slot": "Legs",
           "type": "Cloth",
-          "name": "None Equipped",
-          "quality": "common",
-          "source": "Not yet equipped",
-          "armor": "0 Armor",
+          "name": "Item #3291",
+          "quality": "uncommon",
+          "source": "Currently Equipped on Levevevice",
+          "armor": "29 Armor",
           "stats": [
-            "Legs slot empty"
-          ]
+            "+4 Intellect",
+            "+4 Stamina (+40 HP)"
+          ],
+          "req": "Item Level 16"
         },
         "feet": {
           "slot": "Feet",
           "type": "Cloth",
-          "name": "None Equipped",
-          "quality": "common",
-          "source": "Not yet equipped",
-          "armor": "0 Armor",
+          "name": "Item #3454",
+          "quality": "uncommon",
+          "source": "Currently Equipped on Levevevice",
+          "armor": "29 Armor",
           "stats": [
-            "Feet slot empty"
-          ]
+            "+4 Intellect",
+            "+4 Stamina (+40 HP)"
+          ],
+          "req": "Item Level 16"
         },
         "ring1": {
           "slot": "Finger",
@@ -174,14 +188,16 @@ window.WOW_SYNCED_DATA = {
         },
         "mainHand": {
           "slot": "Main Hand",
-          "type": "Staff / Dagger",
-          "name": "None Equipped",
-          "quality": "common",
-          "source": "Not yet equipped",
+          "type": "Cloth",
+          "name": "Item #4571",
+          "quality": "uncommon",
+          "source": "Currently Equipped on Levevevice",
           "armor": null,
           "stats": [
-            "Empty Main Hand"
-          ]
+            "+4 Intellect",
+            "+4 Stamina (+40 HP)"
+          ],
+          "req": "Item Level 16"
         },
         "offHand": {
           "slot": "Off-Hand",
@@ -196,20 +212,22 @@ window.WOW_SYNCED_DATA = {
         },
         "ranged": {
           "slot": "Ranged / Wand",
-          "type": "Wand",
-          "name": "None Equipped",
-          "quality": "common",
-          "source": "Not yet equipped",
+          "type": "Cloth",
+          "name": "Item #11288",
+          "quality": "uncommon",
+          "source": "Currently Equipped on Levevevice",
           "armor": null,
           "stats": [
-            "Empty Ranged Slot"
-          ]
+            "+4 Intellect",
+            "+4 Stamina (+40 HP)"
+          ],
+          "req": "Item Level 16"
         }
       },
       "professions": {
         "primary1": {
           "name": "Tailoring",
-          "level": 43,
+          "level": 70,
           "rank": "Apprentice",
           "max": 75,
           "icon": "🧵"
@@ -230,22 +248,22 @@ window.WOW_SYNCED_DATA = {
         },
         "cooking": {
           "name": "Cooking",
-          "level": 53,
+          "level": 69,
           "rank": "Apprentice",
           "max": 75,
           "icon": "🍖"
         }
       },
-      "syncedAt": "2026-11-25T12:47:36.3758349Z"
+      "syncedAt": "2026-11-30T01:53:15.154Z"
     },
     "rogue": {
-      "name": "Phana",
-      "realm": "WoW Forever (WoW Forever)",
+      "name": "Peppeppettie",
+      "realm": "Kraftwell (WoW Forever)",
       "class": "Rogue",
-      "race": "Horde Undead",
-      "level": 6,
+      "race": "Gnome",
+      "level": 2,
       "money": 0,
-      "updatedAt": 1795638702,
+      "updatedAt": 1796001780,
       "spec": "Combat Swords / Daggers",
       "liveGear": {
         "head": {
@@ -253,7 +271,7 @@ window.WOW_SYNCED_DATA = {
           "type": "Empty",
           "name": "None Equipped",
           "quality": "common",
-          "source": "Not yet equipped (Level 6)",
+          "source": "Not yet equipped (Level 2)",
           "armor": "0 Armor",
           "stats": [
             "Head armor unlocks around level 20+"
@@ -339,24 +357,28 @@ window.WOW_SYNCED_DATA = {
         "legs": {
           "slot": "Legs",
           "type": "Leather",
-          "name": "None Equipped",
-          "quality": "common",
-          "source": "Not yet equipped",
-          "armor": "0 Armor",
+          "name": "Item #48",
+          "quality": "uncommon",
+          "source": "Currently Equipped on Peppeppettie",
+          "armor": "8 Armor",
           "stats": [
-            "Legs slot empty"
-          ]
+            "+2 Agility (+2 AP)",
+            "+2 Stamina (+20 HP)"
+          ],
+          "req": "Item Level 2"
         },
         "feet": {
           "slot": "Feet",
           "type": "Leather",
-          "name": "None Equipped",
-          "quality": "common",
-          "source": "Not yet equipped",
-          "armor": "0 Armor",
+          "name": "Item #47",
+          "quality": "uncommon",
+          "source": "Currently Equipped on Peppeppettie",
+          "armor": "6 Armor",
           "stats": [
-            "Feet slot empty"
-          ]
+            "+2 Agility (+2 AP)",
+            "+2 Stamina (+20 HP)"
+          ],
+          "req": "Item Level 2"
         },
         "ring1": {
           "slot": "Finger",
@@ -404,14 +426,16 @@ window.WOW_SYNCED_DATA = {
         },
         "mainHand": {
           "slot": "Main Hand",
-          "type": "One-Handed Sword / Dagger",
-          "name": "None Equipped",
-          "quality": "common",
-          "source": "Not yet equipped",
+          "type": "Armor",
+          "name": "Item #2092",
+          "quality": "uncommon",
+          "source": "Currently Equipped on Peppeppettie",
           "armor": null,
           "stats": [
-            "Empty Main Hand"
-          ]
+            "+2 Agility (+2 AP)",
+            "+2 Stamina (+20 HP)"
+          ],
+          "req": "Item Level 2"
         },
         "offHand": {
           "slot": "Off-Hand",
@@ -427,13 +451,16 @@ window.WOW_SYNCED_DATA = {
         "ranged": {
           "slot": "Ranged / Bow",
           "type": "Bow",
-          "name": "None Equipped",
+          "name": "Fine Longbow",
           "quality": "common",
-          "source": "Not yet equipped",
+          "source": "Currently Equipped on Peppeppettie",
           "armor": null,
           "stats": [
-            "Empty Ranged Slot"
-          ]
+            "8 - 15 Damage (4.8 DPS)",
+            "Speed 2.40"
+          ],
+          "req": "Requires Level 8",
+          "tip": "⭐ Live equipped! Starter ranged pull weapon."
         }
       },
       "professions": {
@@ -460,21 +487,21 @@ window.WOW_SYNCED_DATA = {
         },
         "cooking": {
           "name": "Cooking",
-          "level": 53,
+          "level": 69,
           "rank": "Apprentice",
           "max": 75,
           "icon": "🍖"
         }
       },
-      "syncedAt": "2026-11-25T20:33:02.073Z"
+      "syncedAt": "2026-11-30T01:53:15.157Z"
     },
     "druid": {
-      "name": "Muataurgrumm",
-      "realm": "Longwind (WoW Forever)",
+      "name": "Chongo",
+      "realm": "Darkwind (WoW Forever)",
       "class": "Druid",
-      "race": "Horde Tauren",
-      "level": 1,
-      "money": 0,
+      "race": "Alliance Skyborne",
+      "level": 26,
+      "money": 86565,
       "updatedAt": 0,
       "spec": "Feral Cat / Bear Leveling",
       "liveGear": {
@@ -483,7 +510,7 @@ window.WOW_SYNCED_DATA = {
           "type": "Empty",
           "name": "None Equipped",
           "quality": "common",
-          "source": "Not yet equipped (Level 1)",
+          "source": "Not yet equipped (Level 26)",
           "armor": "0 Armor",
           "stats": [
             "Head armor unlocks around level 20+"
@@ -501,92 +528,116 @@ window.WOW_SYNCED_DATA = {
           ]
         },
         "shoulders": {
-          "slot": "Shoulders",
-          "type": "Empty",
-          "name": "None Equipped",
-          "quality": "common",
-          "source": "Not yet equipped",
-          "armor": "0 Armor",
+          "slot": "Equipped",
+          "type": "Armor",
+          "name": "Item #2913",
+          "quality": "uncommon",
+          "source": "Currently Equipped on Chongo",
+          "armor": null,
           "stats": [
-            "Shoulders start dropping around level 17-20"
-          ]
+            "+6 Agility (+6 AP)",
+            "+6 Strength (+12 AP in Cat)",
+            "+6 Stamina (+60 HP)"
+          ],
+          "req": "Item Level 26"
         },
         "back": {
           "slot": "Back",
-          "type": "Cloth",
-          "name": "None Equipped",
-          "quality": "common",
-          "source": "Not yet equipped",
-          "armor": "0 Armor",
+          "type": "Armor",
+          "name": "Item #2316",
+          "quality": "uncommon",
+          "source": "Currently Equipped on Chongo",
+          "armor": "29 Armor",
           "stats": [
-            "Cloak slot empty"
-          ]
+            "+6 Agility (+6 AP)",
+            "+6 Strength (+12 AP in Cat)",
+            "+6 Stamina (+60 HP)"
+          ],
+          "req": "Item Level 26"
         },
         "chest": {
           "slot": "Chest",
           "type": "Leather",
-          "name": "None Equipped",
-          "quality": "common",
-          "source": "Not yet equipped",
-          "armor": "0 Armor",
+          "name": "Item #3431",
+          "quality": "uncommon",
+          "source": "Currently Equipped on Chongo",
+          "armor": "117 Armor",
           "stats": [
-            "Chest slot empty"
-          ]
+            "+6 Agility (+6 AP)",
+            "+6 Strength (+12 AP in Cat)",
+            "+6 Stamina (+60 HP)"
+          ],
+          "req": "Item Level 26"
         },
         "wrists": {
           "slot": "Wrists",
           "type": "Leather",
-          "name": "None Equipped",
-          "quality": "common",
-          "source": "Not yet equipped",
-          "armor": "0 Armor",
+          "name": "Item #15403",
+          "quality": "uncommon",
+          "source": "Currently Equipped on Chongo",
+          "armor": "73 Armor",
           "stats": [
-            "Wrists slot empty"
-          ]
+            "+6 Agility (+6 AP)",
+            "+6 Strength (+12 AP in Cat)",
+            "+6 Stamina (+60 HP)"
+          ],
+          "req": "Item Level 26"
         },
         "hands": {
           "slot": "Hands",
           "type": "Leather",
-          "name": "None Equipped",
-          "quality": "common",
-          "source": "Not yet equipped",
-          "armor": "0 Armor",
+          "name": "Item #1302",
+          "quality": "uncommon",
+          "source": "Currently Equipped on Chongo",
+          "armor": "73 Armor",
           "stats": [
-            "Hands slot empty"
-          ]
+            "+6 Agility (+6 AP)",
+            "+6 Strength (+12 AP in Cat)",
+            "+6 Stamina (+60 HP)"
+          ],
+          "req": "Item Level 26"
         },
         "waist": {
           "slot": "Waist",
           "type": "Leather",
-          "name": "None Equipped",
-          "quality": "common",
-          "source": "Not yet equipped",
-          "armor": "0 Armor",
+          "name": "Item #6558",
+          "quality": "uncommon",
+          "source": "Currently Equipped on Chongo",
+          "armor": "73 Armor",
           "stats": [
-            "Waist slot empty"
-          ]
+            "+6 Agility (+6 AP)",
+            "+6 Strength (+12 AP in Cat)",
+            "+6 Stamina (+60 HP)"
+          ],
+          "req": "Item Level 26"
         },
         "legs": {
           "slot": "Legs",
           "type": "Leather",
-          "name": "None Equipped",
-          "quality": "common",
-          "source": "Not yet equipped",
-          "armor": "0 Armor",
+          "name": "Item #1310",
+          "quality": "uncommon",
+          "source": "Currently Equipped on Chongo",
+          "armor": "104 Armor",
           "stats": [
-            "Legs slot empty"
-          ]
+            "+6 Agility (+6 AP)",
+            "+6 Strength (+12 AP in Cat)",
+            "+6 Stamina (+60 HP)"
+          ],
+          "req": "Item Level 26"
         },
         "feet": {
           "slot": "Feet",
           "type": "Leather",
-          "name": "None Equipped",
-          "quality": "common",
-          "source": "Not yet equipped",
-          "armor": "0 Armor",
+          "name": "Item #6582",
+          "quality": "uncommon",
+          "source": "Currently Equipped on Chongo",
+          "armor": "73 Armor",
           "stats": [
-            "Feet slot empty"
-          ]
+            "+6 Agility (+6 AP)",
+            "+6 Strength (+12 AP in Cat)",
+            "+6 Stamina (+60 HP)"
+          ],
+          "req": "Item Level 26"
         },
         "ring1": {
           "slot": "Finger",
@@ -601,14 +652,17 @@ window.WOW_SYNCED_DATA = {
         },
         "ring2": {
           "slot": "Finger",
-          "type": "Empty",
-          "name": "None Equipped",
-          "quality": "common",
-          "source": "Not yet equipped",
+          "type": "Ring",
+          "name": "Ring of Iron Will",
+          "quality": "uncommon",
+          "source": "Currently Equipped on Chongo",
           "armor": null,
           "stats": [
-            "Rings start around level 14-16"
-          ]
+            "+4 Stamina",
+            "+2 Spirit"
+          ],
+          "req": "Requires Level 20",
+          "tip": "Guaranteed quest reward."
         },
         "trinket1": {
           "slot": "Trinket",
@@ -634,14 +688,17 @@ window.WOW_SYNCED_DATA = {
         },
         "mainHand": {
           "slot": "Main Hand",
-          "type": "Two-Handed Staff / Mace",
-          "name": "None Equipped",
-          "quality": "common",
-          "source": "Not yet equipped",
+          "type": "Armor",
+          "name": "Item #2077",
+          "quality": "uncommon",
+          "source": "Currently Equipped on Chongo",
           "armor": null,
           "stats": [
-            "Empty Main Hand"
-          ]
+            "+6 Agility (+6 AP)",
+            "+6 Strength (+12 AP in Cat)",
+            "+6 Stamina (+60 HP)"
+          ],
+          "req": "Item Level 26"
         },
         "offHand": {
           "slot": "Off-Hand",
@@ -690,20 +747,20 @@ window.WOW_SYNCED_DATA = {
         },
         "cooking": {
           "name": "Cooking",
-          "level": 53,
+          "level": 69,
           "rank": "Apprentice",
           "max": 75,
           "icon": "🍖"
         }
       },
-      "syncedAt": "2026-11-25T20:33:02.076Z"
+      "syncedAt": "2026-11-30T01:53:15.158Z"
     }
   },
-  "name": "Phana",
-  "realm": "WoW Forever (WoW Forever)",
+  "name": "Peppeppettie",
+  "realm": "Kraftwell (WoW Forever)",
   "class": "Rogue",
-  "race": "Horde Undead",
-  "level": 6,
+  "race": "Gnome",
+  "level": 2,
   "money": 0,
   "liveGear": {
     "head": {
@@ -711,7 +768,7 @@ window.WOW_SYNCED_DATA = {
       "type": "Empty",
       "name": "None Equipped",
       "quality": "common",
-      "source": "Not yet equipped (Level 6)",
+      "source": "Not yet equipped (Level 2)",
       "armor": "0 Armor",
       "stats": [
         "Head armor unlocks around level 20+"
@@ -797,24 +854,28 @@ window.WOW_SYNCED_DATA = {
     "legs": {
       "slot": "Legs",
       "type": "Leather",
-      "name": "None Equipped",
-      "quality": "common",
-      "source": "Not yet equipped",
-      "armor": "0 Armor",
+      "name": "Item #48",
+      "quality": "uncommon",
+      "source": "Currently Equipped on Peppeppettie",
+      "armor": "8 Armor",
       "stats": [
-        "Legs slot empty"
-      ]
+        "+2 Agility (+2 AP)",
+        "+2 Stamina (+20 HP)"
+      ],
+      "req": "Item Level 2"
     },
     "feet": {
       "slot": "Feet",
       "type": "Leather",
-      "name": "None Equipped",
-      "quality": "common",
-      "source": "Not yet equipped",
-      "armor": "0 Armor",
+      "name": "Item #47",
+      "quality": "uncommon",
+      "source": "Currently Equipped on Peppeppettie",
+      "armor": "6 Armor",
       "stats": [
-        "Feet slot empty"
-      ]
+        "+2 Agility (+2 AP)",
+        "+2 Stamina (+20 HP)"
+      ],
+      "req": "Item Level 2"
     },
     "ring1": {
       "slot": "Finger",
@@ -862,14 +923,16 @@ window.WOW_SYNCED_DATA = {
     },
     "mainHand": {
       "slot": "Main Hand",
-      "type": "One-Handed Sword / Dagger",
-      "name": "None Equipped",
-      "quality": "common",
-      "source": "Not yet equipped",
+      "type": "Armor",
+      "name": "Item #2092",
+      "quality": "uncommon",
+      "source": "Currently Equipped on Peppeppettie",
       "armor": null,
       "stats": [
-        "Empty Main Hand"
-      ]
+        "+2 Agility (+2 AP)",
+        "+2 Stamina (+20 HP)"
+      ],
+      "req": "Item Level 2"
     },
     "offHand": {
       "slot": "Off-Hand",
@@ -885,13 +948,16 @@ window.WOW_SYNCED_DATA = {
     "ranged": {
       "slot": "Ranged / Bow",
       "type": "Bow",
-      "name": "None Equipped",
+      "name": "Fine Longbow",
       "quality": "common",
-      "source": "Not yet equipped",
+      "source": "Currently Equipped on Peppeppettie",
       "armor": null,
       "stats": [
-        "Empty Ranged Slot"
-      ]
+        "8 - 15 Damage (4.8 DPS)",
+        "Speed 2.40"
+      ],
+      "req": "Requires Level 8",
+      "tip": "⭐ Live equipped! Starter ranged pull weapon."
     }
   },
   "professions": {
@@ -918,11 +984,11 @@ window.WOW_SYNCED_DATA = {
     },
     "cooking": {
       "name": "Cooking",
-      "level": 53,
+      "level": 69,
       "rank": "Apprentice",
       "max": 75,
       "icon": "🍖"
     }
   },
-  "syncedAt": "2026-11-25T20:33:02.076Z"
+  "syncedAt": "2026-11-30T01:53:15.159Z"
 };

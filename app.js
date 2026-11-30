@@ -315,17 +315,17 @@ function updateHeaderBranding(charProfile) {
   let raceText = "Horde Undead (Forsaken)";
 
   if (activeClass === "rogue") {
-    defaultName = "Phana";
-    defaultLvl = 6;
+    defaultName = "Peppeppettie";
+    defaultLvl = 2;
     classTitle = "Combat Rogue";
     classCss = "class-text rogue-text";
-    raceText = "Horde Undead (Forsaken)";
+    raceText = (charProfile && charProfile.race) ? charProfile.race : "Alliance Gnome (Dun Morogh)";
   } else if (activeClass === "druid") {
-    defaultName = "Muataurgrumm";
-    defaultLvl = 1;
+    defaultName = "Chongo";
+    defaultLvl = 26;
     classTitle = "Feral Druid";
     classCss = "class-text druid-text";
-    raceText = "Horde Tauren (Mulgore)";
+    raceText = (charProfile && charProfile.race) ? charProfile.race : "Alliance Skyborne (Zephras Isle)";
   }
 
   const name = charProfile ? charProfile.name : defaultName;
@@ -1104,18 +1104,18 @@ function renderClassQuests() {
     { lvl: 50, title: "Infernal Minion & Niby the Almighty", zone: "Felwood (Jaedenar)", npc: "Niby the Almighty", desc: "Complete the infernal core retrieval in Jaedenar to learn how to call down a blazing Infernal from the sky!" },
     { lvl: 60, title: "Dreadsteed of Xoroth (Epic 100% Mount)", zone: "Burning Steppes / Dire Maul / Scholomance", npc: "Mor'zul Bloodbringer", desc: "Epic multi-dungeon quest line to summon and defeat the Dreadsteed of Xoroth for your 100% speed fiery epic mount." }
   ] : (activeClass === "rogue" ? [
-    { lvl: 10, title: "Dual Wielding Training", zone: "Brill / Undercity", npc: "Marion Call", desc: "Train Dual Wielding at level 10 to equip an off-hand dagger or sword, doubling your auto-attack output!" },
-    { lvl: 16, title: "Lockpicking Mastery & Pirate Footlockers", zone: "Ratchet (Pirate Ships)", npc: "Wrenix the Wrench", desc: "Acquire your Thieves' Tools and practice picking the Buccaneer's Footlockers aboard the Southsea pirate vessel off Ratchet." },
-    { lvl: 20, title: "The Shattered Hand & Sludge Fen Poisons", zone: "The Barrens (Sludge Fen Tower)", npc: "Shenthul (Orgrimmar)", desc: "CRUCIAL QUEST! Infiltrate the Venture Co. tower, pickpocket the Gallywix Key, crack the chest, craft antitoxin, and learn Instant Poison, Deadly Poison, and Thistle Tea!" },
-    { lvl: 24, title: "Detect Traps & Disarm", zone: "Undercity (Rogues' Quarter)", npc: "Rogue Trainers", desc: "Learn to detect stealth traps and disarm enemy defenses." },
-    { lvl: 34, title: "Blind & Blinding Powder", zone: "Undercity / Orgrimmar", npc: "Rogue Trainers", desc: "Learn Blind to disorient targets for 10 seconds. Always carry Fadeleaf to craft Blinding Powder." }
+    { lvl: 10, title: "Dual Wielding Training", zone: "Kharanos / Ironforge / Stormwind", npc: "Hogral Bakkan / Osborne the Night Man", desc: "Train Dual Wielding at level 10 to equip an off-hand dagger or sword, doubling your auto-attack output!" },
+    { lvl: 16, title: "Lockpicking Mastery (Alther's Mill)", zone: "Redridge Mountains (Alther's Mill)", npc: "Renzik 'The Shiv' (Stormwind SI:7)", desc: "Acquire your Thieves' Tools and practice picking the practice lockboxes at Alther's Mill in northern Redridge Mountains!" },
+    { lvl: 20, title: "Klaven's Tower (SI:7 Poisons & Thistle Tea!)", zone: "Westfall (Klaven's Tower) / Stormwind SI:7", npc: "Master Mathias Shaw", desc: "CRUCIAL QUEST! Pickpocket the Defias Tower Key, infiltrate Klaven's Tower in Westfall, cure the Touch of Zanzil, and unlock Poisons + Thistle Tea!" },
+    { lvl: 24, title: "Shank & Detect Traps", zone: "Stormwind (SI:7) / Ironforge", npc: "Rogue Trainers", desc: "Train Shank (Rank 1) for off-hand energy regen and learn to detect stealth traps!" },
+    { lvl: 34, title: "Blind & Blinding Powder", zone: "Stormwind / Ironforge", npc: "Rogue Trainers", desc: "Learn Blind to disorient targets for 10 seconds. Always carry Fadeleaf to craft Blinding Powder." }
   ] : [
-    { lvl: 10, title: "Heeding the Call & Bear Form", zone: "Mulgore / Moonglade", npc: "Gart Mistrunner (Bloodhoof)", desc: "Travel to Moonglade via Teleport: Moonglade. Commune with the Great Bear Spirit in Moonglade, then travel to the Ancestral Grounds in Mulgore, use the Beast Fire, defeat Lunaclaw, and learn Bear Form & Enrage!" },
-    { lvl: 14, title: "Lessons Anew & Cure Poison", zone: "Mulgore / Moonglade", npc: "Turak Runetotem (Thunder Bluff)", desc: "Undertake the Trial of the Lake in Moonglade to retrieve Earthroot and water samples to brew Curative Animal Salve and master Cure Poison." },
-    { lvl: 16, title: "Trial of the Sea Lion (Aquatic Form)", zone: "Moonglade / Silverpine / The Barrens", npc: "Dendrite Starblaze (Moonglade)", desc: "Retrieve the Half Pendant of Aquatic Agility from Silverpine's sunken shipwreck and the Half Pendant of Aquatic Endurance from the Sludge Fen fissure in the Barrens to forge the Sea Lion Pendant and unlock Aquatic Form!" },
-    { lvl: 20, title: "Cat Form Mastery", zone: "Thunder Bluff / Camp Taurajo", npc: "Druid Trainers", desc: "Visit your trainer at level 20 to learn Cat Form, Prowl (stealth), Claw, and Rake. Your primary leveling speed begins here!" },
-    { lvl: 30, title: "Travel Form Mastery", zone: "Thunder Bluff / Orgrimmar", npc: "Druid Trainers", desc: "Train Travel Form directly at level 30 for 40% increased outdoor movement speed without consuming mana to mount!" },
-    { lvl: 40, title: "Dire Bear Form", zone: "Thunder Bluff / Orgrimmar", npc: "Druid Trainers", desc: "Train Dire Bear Form at level 40, boosting your armor contribution by 360% and stamina by 20%!" }
+    { lvl: 10, title: "The Great Bear Spirit (Bear Form)", zone: "Moonglade / Darnassus", npc: "Mathrengyl Bearwalker / Lotheluum Starbreeze", desc: "Travel to Moonglade via Teleport: Moonglade. Speak with the Great Bear Spirit, defeat Lunaclaw in Darkshore, and unlock Bear Form & Enrage!" },
+    { lvl: 14, title: "A Lesson to Learn & Cure Poison", zone: "Darkshore / Moonglade", npc: "Dendrite Starblaze (Moonglade)", desc: "Undertake the Trial of the Lake in Moonglade and cure the sickened deer in Darkshore to master Cure Poison." },
+    { lvl: 16, title: "Trial of the Sea Lion (Aquatic Form)", zone: "Moonglade / Darkshore / Westfall", npc: "Dendrite Starblaze (Moonglade)", desc: "Retrieve the Half Pendant of Aquatic Agility in Darkshore and Half Pendant of Aquatic Endurance in Westfall to forge the Sea Lion Pendant and unlock Aquatic Form!" },
+    { lvl: 20, title: "Cat Form Mastery", zone: "Darnassus / Moonglade", npc: "Druid Trainers", desc: "Visit your trainer at level 20 to learn Cat Form, Prowl (stealth), Claw, and Rake. Baseline Omen of Clarity also unlocks at Level 20!" },
+    { lvl: 30, title: "Travel Form Mastery", zone: "Darnassus / Stormwind / Moonglade", npc: "Druid Trainers", desc: "Train Travel Form directly at level 30 for 40% increased outdoor movement speed without consuming mana!" },
+    { lvl: 40, title: "Dire Bear Form", zone: "Darnassus / Moonglade", npc: "Druid Trainers", desc: "Train Dire Bear Form at level 40, boosting your armor contribution by 360% and stamina by 20%!" }
   ]);
 
   container.innerHTML = quests.map(q => `
@@ -1374,19 +1374,23 @@ function renderHordeMacros() {
       </p>
 
       <div class="sidebar-widget" style="margin-bottom: 20px;">
-        <h4 style="color: #f87171; margin-bottom: 8px;">${isWarlock || isRogue ? "💀 Undead (Forsaken) Racial Synergies" : "🐂 Tauren Racial Synergies"}</h4>
+        <h4 style="color: ${isWarlock ? "#f87171" : "#60a5fa"}; margin-bottom: 8px;">${isWarlock ? "💀 Undead (Forsaken) Racial Synergies" : (isRogue ? "⚙️ Alliance Gnome Racial Synergies" : "🦅 Alliance Skyborne Racial Synergies")}</h4>
         <div style="font-size: 0.88rem; color: #cbd5e1; line-height: 1.6;">
-          ${isWarlock || isRogue ? `
+          ${isWarlock ? `
             • <strong>Will of the Forsaken:</strong> Active. Breaks Charm, Fear, and Sleep and grants 5-second immunity. The king of Classic PvP and PvE!<br>
-            • <strong>Cannibalize:</strong> Active. Restores 35% health over 10s by eating humanoid corpses. Perfect synergy with Life Tap or between stealth pulls!<br>
+            • <strong>Cannibalize:</strong> Active. Restores 35% health over 10s by eating humanoid corpses. Perfect synergy with Life Tap!<br>
             • <strong>Underwater Breathing:</strong> Passive. 300% lung capacity for underwater questing.<br>
             • <strong>Shadow Resistance:</strong> +10 passive Shadow Resistance.
+          ` : (isRogue ? `
+            • <strong>Escape Artist:</strong> Active. Instantly breaks Frost Nova, Roots, and movement-impairing effects so you can stick to targets or Vanish!<br>
+            • <strong>Engineering Specialization:</strong> Passive. +15 bonus Engineering skill for early Iron Grenades and Gnomish gadgets.<br>
+            • <strong>Expansive Mind:</strong> Passive. +5% Intellect.<br>
+            • <strong>Arcane Resistance:</strong> +10 passive Arcane Resistance.
           ` : `
-            • <strong>War Stomp:</strong> Active. 0.5s cast, stuns up to 5 nearby enemies for 2 seconds (2 min cooldown). The ultimate spellcasting reset: War Stomp -> Regrowth + Rejuvenation -> Shift back to Cat/Bear Form!<br>
-            • <strong>Endurance:</strong> Passive. +5% Total Maximum Health. Multiplies directly with Bear Form armor and Heart of the Wild!<br>
-            • <strong>Cultivation:</strong> Passive. +15 bonus Herbalism skill.<br>
-            • <strong>Nature Resistance:</strong> +10 passive Nature Resistance.
-          `}
+            • <strong>Skyborne / Alliance Mobility:</strong> Pair your natural agility and Feral Swiftness (+30% Cat speed) for lightning-fast outdoor questing!<br>
+            • <strong>Shadowmeld / Stealth Synergy:</strong> Drop combat aggro or ambush cleanly alongside Cat Form Prowl.<br>
+            • <strong>2H Weapon Scaling:</strong> Always prioritize slow, high-DPS staves and two-handed maces in WoW Forever!
+          `)}
         </div>
       </div>
   `;

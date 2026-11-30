@@ -7,11 +7,11 @@
 
 const ROGUE_LEVEL_DATA = {
   "1": {
-    "title": "Awakening in Deathknell & First Daggers",
-    "zone": "Tirisfal Glades (Deathknell)",
-    "zoneRange": "1-6",
-    "hubs": "Deathknell Crypt, Shadow Grave",
-    "zoneInstructions": "Rise from the crypt as an Undead Rogue. Speak to Undertaker Mordo and Shadow Priest Sarvis. Visit David Trias (Rogue Trainer) to learn Sinister Strike (Rank 1). Equip your starter dagger and kill Mindless Zombies.",
+    "title": "Coldridge Valley Awakening",
+    "zone": "Dun Morogh (Coldridge Valley)",
+    "zoneRange": "1-5",
+    "hubs": "Anvilmar",
+    "zoneInstructions": "Rise in Coldridge Valley! Speak to Solm Hargrin (Rogue Trainer) inside Anvilmar. Complete 'Dwarven Outfitters' and 'Coldridge Valley Mail Delivery'. Kill Wolves and Troggs around Anvilmar.",
     "talent": null,
     "talentNote": "First talent point unlocks at Level 10. Prepare for Remorseless Attacks in Assassination.",
     "trainerTrain": [
@@ -30,11 +30,11 @@ const ROGUE_LEVEL_DATA = {
     "dungeonGear": []
   },
   "2": {
-    "title": "Deathknell Scavengers & Combo Point Mastery",
-    "zone": "Tirisfal Glades (Deathknell)",
-    "zoneRange": "1-6",
-    "hubs": "Deathknell",
-    "zoneInstructions": "Pick up 'Scavenging Deathknell' and 'Night Web's Hollow'. Practice building combo points with Sinister Strike and finishing with Eviscerate.",
+    "title": "Eviscerate & Frostmane Trolls",
+    "zone": "Dun Morogh (Coldridge Valley)",
+    "zoneRange": "1-5",
+    "hubs": "Anvilmar",
+    "zoneInstructions": "Train Eviscerate (Rank 1) from Solm Hargrin. Complete 'The Boar Hunter' and 'A Refugee's Quandary'. Build 3-4 Combo Points with Sinister Strike -> finish with Eviscerate!",
     "talent": null,
     "talentNote": "Talents unlock at Level 10.",
     "trainerTrain": [],
@@ -46,11 +46,11 @@ const ROGUE_LEVEL_DATA = {
     "dungeonGear": []
   },
   "3": {
-    "title": "Spider Clearing & Linen Cloth Collection",
-    "zone": "Tirisfal Glades (Deathknell)",
-    "zoneRange": "1-6",
-    "hubs": "Deathknell",
-    "zoneInstructions": "Clear Night Web Spiders in the hollow. Save all Linen Cloth to level First Aid—bandages are critical for solo Rogues.",
+    "title": "Trolls of Frostmane Hold",
+    "zone": "Dun Morogh (Coldridge Valley)",
+    "zoneRange": "1-5",
+    "hubs": "Anvilmar",
+    "zoneInstructions": "Head west to Frostmane Hold for 'The Troll Cave'. Keep your best white/green dagger or 1H sword in Main Hand.",
     "talent": null,
     "talentNote": "Talents unlock at Level 10.",
     "trainerTrain": [],
@@ -62,11 +62,11 @@ const ROGUE_LEVEL_DATA = {
     "dungeonGear": []
   },
   "4": {
-    "title": "Stealth & Gouge Acquired!",
-    "zone": "Tirisfal Glades (Deathknell)",
-    "zoneRange": "1-6",
-    "hubs": "Deathknell",
-    "zoneInstructions": "Visit David Trias in Deathknell. Learn STEALTH (Rank 1) and GOUGE (Rank 1)! Stealth allows you to sneak past unwanted mobs. Gouge incapacitates the target for 4 seconds, allowing you to bandage mid-fight!",
+    "title": "Gouge & Road to Kharanos",
+    "zone": "Dun Morogh (Kharanos)",
+    "zoneRange": "5-10",
+    "hubs": "Anvilmar, Kharanos",
+    "zoneInstructions": "Train Stealth (Rank 1) and Backstab/Gouge as you leave Coldridge Valley through the tunnel to Kharanos. Pick up 'Beer Basted Boar Ribs' and 'Frostmane Hold'.",
     "talent": null,
     "talentNote": "Talents unlock at Level 10.",
     "trainerTrain": [
@@ -84,11 +84,11 @@ const ROGUE_LEVEL_DATA = {
     "dungeonGear": []
   },
   "5": {
-    "title": "Deathknell Finale & Road to Brill",
-    "zone": "Tirisfal Glades (Deathknell)",
-    "zoneRange": "1-6",
-    "hubs": "Deathknell -> Brill",
-    "zoneInstructions": "Kill Samuel Fitts and his Rot Hide gnolls. Turn in all quests in Deathknell and receive 'Vital Intelligence'. Follow the road north to Brill.",
+    "title": "Kharanos & First Aid Prep",
+    "zone": "Dun Morogh (Kharanos)",
+    "zoneRange": "5-10",
+    "hubs": "Kharanos, Ironforge",
+    "zoneInstructions": "Visit Hogral Bakkan (Rogue Trainer) in Kharanos. Train First Aid in Kharanos or Ironforge so you can Gouge -> Bandage mid-combat!",
     "talent": null,
     "talentNote": "Talents unlock at Level 10.",
     "trainerTrain": [],
@@ -100,11 +100,11 @@ const ROGUE_LEVEL_DATA = {
     "dungeonGear": []
   },
   "6": {
-    "title": "Arrival in Brill & Sinister Strike Rank 2",
-    "zone": "Tirisfal Glades (Brill)",
-    "zoneRange": "6-10",
-    "hubs": "Brill (Gallows End Tavern, Flight Master)",
-    "zoneInstructions": "Bind your Hearthstone at Gallows End Tavern in Brill. Speak to Marion Call (Rogue Trainer). Learn Sinister Strike (Rank 2) and Evasion (Rank 1)—increases your dodge chance by 50% for 15 seconds!",
+    "title": "Gouge & Wendigo Cave",
+    "zone": "Dun Morogh (Kharanos)",
+    "zoneRange": "5-10",
+    "hubs": "Kharanos",
+    "zoneInstructions": "Train Gouge (Rank 1) and Sinister Strike (Rank 2). Clear 'The Perfect Stout' and 'Shimmer Stout' near Brewnall Village and Gol'Bolar Quarry.",
     "talent": null,
     "talentNote": "Talents unlock at Level 10.",
     "trainerTrain": [
@@ -121,11 +121,11 @@ const ROGUE_LEVEL_DATA = {
     "dungeonGear": []
   },
   "7": {
-    "title": "Garren's Haunt & Fields of Tirisfal",
-    "zone": "Tirisfal Glades (Brill)",
-    "zoneRange": "6-10",
-    "hubs": "Brill",
-    "zoneInstructions": "Head east to Garren's Haunt for 'A Putrid Task' and kill Rotting Dead. Watch out for wandering level 24 Son of Arugal near the Silverpine border—Stealth if you see him!",
+    "title": "Gol'Bolar Quarry & Amberstill Ranch",
+    "zone": "Dun Morogh (Kharanos)",
+    "zoneRange": "5-10",
+    "hubs": "Kharanos",
+    "zoneInstructions": "Complete 'Those Blasted Troggs!' at Gol'Bolar Quarry and 'Protecting the Herd' at Amberstill Ranch. Keep upgrading your 1H weapon.",
     "talent": null,
     "talentNote": "Talents unlock at Level 10.",
     "trainerTrain": [],
@@ -137,11 +137,11 @@ const ROGUE_LEVEL_DATA = {
     "dungeonGear": []
   },
   "8": {
-    "title": "Eviscerate Rank 2 & Sprint Unleashed!",
-    "zone": "Tirisfal Glades (Brill)",
+    "title": "Evasion & Ironforge Weapon Master",
+    "zone": "Dun Morogh / Ironforge",
     "zoneRange": "6-10",
-    "hubs": "Brill",
-    "zoneInstructions": "Visit Marion Call in Brill. Train SPRINT (Rank 1)—increases run speed by 50% for 15 seconds! Essential for escaping danger or chasing down runners. Train Eviscerate (Rank 2).",
+    "hubs": "Kharanos, Ironforge",
+    "zoneInstructions": "Train Evasion (Rank 1) and Sap (Rank 1). Visit Buliwyf Stonehand in Ironforge to train 1H Swords and Bows!",
     "talent": null,
     "talentNote": "Talents unlock at Level 10.",
     "trainerTrain": [
@@ -156,11 +156,11 @@ const ROGUE_LEVEL_DATA = {
     "dungeonGear": []
   },
   "9": {
-    "title": "Agamand Mills & Scarlet Converts",
-    "zone": "Tirisfal Glades (Agamand Mills)",
-    "zoneRange": "6-10",
-    "hubs": "Brill",
-    "zoneInstructions": "Clear Agamand Mills and Scarlet Crusade camps in northern Tirisfal. Turn in 'The Haunted Mills'. Prepare for Level 10 Dual Wielding!",
+    "title": "Dun Morogh Finale & Deeprun Tram",
+    "zone": "Dun Morogh / Elwynn Forest",
+    "zoneRange": "8-12",
+    "hubs": "Ironforge, Goldshire",
+    "zoneInstructions": "Wrap up Dun Morogh quests and take the Deeprun Tram from Ironforge to Stormwind (and Goldshire / Westfall) for fast Alliance questing!",
     "talent": null,
     "talentNote": "First talent point at Level 10! You will choose Remorseless Attacks.",
     "trainerTrain": [],
@@ -172,11 +172,11 @@ const ROGUE_LEVEL_DATA = {
     "dungeonGear": []
   },
   "10": {
-    "title": "DUAL WIELD UNLOCKED & REMORSELESS ATTACKS (1/2)",
-    "zone": "Tirisfal Glades (Brill) -> The Barrens / Silverpine",
+    "title": "Dual Wielding & Slice and Dice!",
+    "zone": "Westfall / Loch Modan",
     "zoneRange": "10-15",
-    "hubs": "Brill, Undercity",
-    "zoneInstructions": "MAJOR MILESTONE! Visit Marion Call in Brill to train DUAL WIELD! You can now equip an off-hand dagger or sword, doubling your auto-attack frequency! Learn Slice and Dice (Rank 1)—your most important combat finisher.",
+    "hubs": "Sentinel Hill, Thelsamar",
+    "zoneInstructions": "Train Dual Wielding, Sprint (Rank 1), and Slice and Dice (Rank 1)! Pick up 'Westfall Stew' and 'Goretusk Liver Pie' in Westfall.",
     "talent": {
       "name": "Improved Sinister Strike",
       "rank": "1/2",
@@ -209,11 +209,11 @@ const ROGUE_LEVEL_DATA = {
     ]
   },
   "11": {
-    "title": "+40% CRIT CHANCE (2/2) & Silverpine Border",
-    "zone": "Silverpine Forest (The Sepulcher)",
-    "zoneRange": "10-15",
-    "hubs": "The Sepulcher (Flight Master, Innkeeper)",
-    "zoneInstructions": "MAX REMORSELESS ATTACKS! After killing any mob that yields XP, your next Sinister Strike has a massive +40% CRITICAL STRIKE CHANCE! Head south into Silverpine Forest and reach The Sepulcher.",
+    "title": "Westfall Harvest Golems & Defias",
+    "zone": "Westfall",
+    "zoneRange": "10-16",
+    "hubs": "Sentinel Hill, Moonbrook",
+    "zoneInstructions": "Keep Slice and Dice (+20% attack speed) active 100% of the time! Farm Defias Trappers and Harvest Watchers in Westfall.",
     "talent": {
       "name": "Improved Sinister Strike",
       "rank": "2/2",
@@ -231,11 +231,11 @@ const ROGUE_LEVEL_DATA = {
     "dungeonGear": []
   },
   "12": {
-    "title": "Improved Sinister Strike (1/2) & Sepulcher Quests",
-    "zone": "Silverpine Forest (The Sepulcher)",
-    "zoneRange": "10-15",
-    "hubs": "The Sepulcher",
-    "zoneInstructions": "Complete 'Proudfang / Moonrage Whitescalp' quests. Train Kick (Rank 1) at the Rogue Trainer in Undercity (Rogues' Quarter)—essential for interrupting enemy spellcasters!",
+    "title": "People's Militia & Kick",
+    "zone": "Westfall",
+    "zoneRange": "11-16",
+    "hubs": "Sentinel Hill",
+    "zoneInstructions": "Train Kick (Rank 1) to interrupt Defias Pillager Fireballs! Complete 'The People's Militia' chain.",
     "talent": {
       "name": "Improved Gouge",
       "rank": "1/3",
@@ -255,11 +255,11 @@ const ROGUE_LEVEL_DATA = {
     "dungeonGear": []
   },
   "13": {
-    "title": "40 ENERGY SINISTER STRIKE (2/2) & Beholder's Eye",
-    "zone": "Silverpine Forest -> The Barrens (Crossroads)",
-    "zoneRange": "10-15",
-    "hubs": "The Crossroads (The Barrens)",
-    "zoneInstructions": "MAX IMPROVED SINISTER STRIKE! Sinister Strike now costs only 40 ENERGY (down from 45)! You can now pool energy faster and spam Sinister Strike every 4 seconds! Target weapon: Beholder's Eye (11.1 DPS dagger). Take Zeppelin to The Barrens.",
+    "title": "Murloc Coast & Westfall Quests",
+    "zone": "Westfall",
+    "zoneRange": "12-17",
+    "hubs": "Sentinel Hill",
+    "zoneInstructions": "Clear 'Patrolling Westfall' and 'Keeper of the Flame' along the Longshore coast.",
     "talent": {
       "name": "Improved Gouge",
       "rank": "2/3",
@@ -286,11 +286,11 @@ const ROGUE_LEVEL_DATA = {
     ]
   },
   "14": {
-    "title": "Deflection (1/5) & The Barrens Incursion",
-    "zone": "The Barrens (The Crossroads)",
-    "zoneRange": "10-15",
-    "hubs": "The Crossroads (Flight Master)",
-    "zoneInstructions": "Arrive at The Crossroads. Pick up 'Disrupt the Attacks', 'The Forgotten Pools', and 'Plainstrider Menace'. Hunt Plainstriders and Raptors in the central savannah.",
+    "title": "Gouge Mastery & Deadmines Prep",
+    "zone": "Westfall",
+    "zoneRange": "13-18",
+    "hubs": "Sentinel Hill, Stormwind",
+    "zoneInstructions": "With Improved Gouge (3/3), Gouge gives you a full 5.5s window to step back and First Aid Bandage during tough fights!",
     "talent": {
       "name": "Improved Gouge",
       "rank": "3/3",
@@ -310,11 +310,11 @@ const ROGUE_LEVEL_DATA = {
     "dungeonGear": []
   },
   "15": {
-    "title": "Deflection (2/5) & Grizzly Jerkin Upgrade",
-    "zone": "The Barrens (The Crossroads & Sludge Fen)",
+    "title": "Redridge Mountains Transition",
+    "zone": "Redridge Mountains",
     "zoneRange": "15-20",
-    "hubs": "The Crossroads",
-    "zoneInstructions": "Clear Sludge Fen Venture Co. drillers. Equip Grizzly Jerkin (88 Armor, +6 Strength, +5 Stamina) for a massive durability boost against humanoid mobs.",
+    "hubs": "Lakeshire",
+    "zoneInstructions": "Head east from Elwynn into Redridge Mountains (Lakeshire). Pick up 'Encroaching Gnolls' and 'A Free Lunch'.",
     "talent": {
       "name": "Deflection",
       "rank": "1/5",
@@ -331,11 +331,11 @@ const ROGUE_LEVEL_DATA = {
     "dungeonGear": []
   },
   "16": {
-    "title": "LOCKPICKING UNLOCKED & Deflection (3/5)",
-    "zone": "The Barrens & Ratchet (Lockpicking Practice)",
+    "title": "Lockpicking Mastery (Alther's Mill)",
+    "zone": "Redridge Mountains",
     "zoneRange": "15-20",
-    "hubs": "Ratchet (Pirate Ships)",
-    "zoneInstructions": "MAJOR MILESTONE! Visit the Rogue Trainer to unlock LOCKPICKING! Learn Feint (Rank 1) and Eviscerate (Rank 3). Travel to the Southsea pirate vessel off Ratchet and practice picking the Buccaneer's Footlockers up to skill 75-100!",
+    "hubs": "Lakeshire",
+    "zoneInstructions": "Train Lockpicking at Stormwind SI:7 and practice on the locked chests at Alther's Mill in northern Redridge!",
     "talent": {
       "name": "Deflection",
       "rank": "2/5",
@@ -356,11 +356,11 @@ const ROGUE_LEVEL_DATA = {
     "dungeonGear": []
   },
   "17": {
-    "title": "Deflection (4/5) & CURRENT LIVE PHANA STATUS!",
-    "zone": "The Barrens (Lushwater Oasis & South Barrens)",
-    "zoneRange": "15-20",
-    "hubs": "The Crossroads, Camp Taurajo",
-    "zoneInstructions": "YOU ARE HERE! Phana is Level 17 in The Barrens! Clear the Kolkar Centaur around Lushwater Oasis and Stagnant Oasis for 'The Stagnant Oasis' and 'Altered Beings'. Target weapon upgrade: Thief's Blade (16.5 DPS sword) or Shadowfang.",
+    "title": "Deadmines & Blackrock Orcs",
+    "zone": "Westfall / Redridge",
+    "zoneRange": "16-20",
+    "hubs": "Sentinel Hill, Lakeshire",
+    "zoneInstructions": "Run Deadmines for Cruel Barb / Blackened Defias Armor, or farm Redridge gnolls for fast solo XP.",
     "talent": {
       "name": "Deflection",
       "rank": "3/5",
@@ -388,11 +388,11 @@ const ROGUE_LEVEL_DATA = {
     ]
   },
   "18": {
-    "title": "Deflection (5/5) & Ambush / Wailing Caverns",
-    "zone": "The Barrens (Wailing Caverns & Camp Taurajo)",
-    "zoneRange": "15-20",
-    "hubs": "Camp Taurajo (Flight Master)",
-    "zoneInstructions": "Max out Deflection (+5% Parry). Train AMBUSH (Rank 1)—devastating stealth dagger opener! Pick up Wailing Caverns quests: 'Leaders of the Fang' and 'Deviate Hides'. Optional Wailing Caverns run for Leggings of the Fang (+9 Agi, +4 Str).",
+    "title": "Redridge Canyon & Bellygrub",
+    "zone": "Redridge Mountains",
+    "zoneRange": "17-22",
+    "hubs": "Lakeshire",
+    "zoneInstructions": "Complete 'Redridge Goulash' and 'Messenger to Stormwind'. Upgrade your main-hand sword on the Auction House or from quests.",
     "talent": {
       "name": "Deflection",
       "rank": "4/5",
@@ -420,11 +420,11 @@ const ROGUE_LEVEL_DATA = {
     ]
   },
   "19": {
-    "title": "RIPOSTE UNLOCKED (1/1) - MELEE COUNTER GOD!",
-    "zone": "The Barrens (Camp Taurajo)",
-    "zoneRange": "15-20",
-    "hubs": "Camp Taurajo",
-    "zoneInstructions": "COMBAT GAME CHANGER! Learn RIPOSTE! Whenever you parry an enemy attack, Riposte lights up: for only 10 ENERGY, it deals 150% WEAPON DAMAGE and DISARMS THE TARGET FOR 6 SECONDS! Mobs cannot use their weapons, taking away 80% of their damage while you shred them!",
+    "title": "Duskwood / Wetlands Entry",
+    "zone": "Redridge / Wetlands",
+    "zoneRange": "18-24",
+    "hubs": "Lakeshire, Menethil Harbor",
+    "zoneInstructions": "Finish Redridge quests or fly to Menethil Harbor (Wetlands) for dense solo quests.",
     "talent": {
       "name": "Deflection",
       "rank": "5/5",
@@ -452,11 +452,11 @@ const ROGUE_LEVEL_DATA = {
     ]
   },
   "20": {
-    "title": "POISONS QUEST COMPLETE! & PRECISION (1/5)",
-    "zone": "The Barrens -> Sludge Fen (The Shattered Hand)",
+    "title": "Klaven's Tower (SI:7 Poisons!) & Riposte",
+    "zone": "Westfall / Stormwind (SI:7)",
     "zoneRange": "20-25",
-    "hubs": "The Crossroads, Orgrimmar",
-    "zoneInstructions": "CRUCIAL CLASS MILESTONE! Visit Shenthul in Orgrimmar or The Crossroads to accept the Horde Rogue POISON QUEST ('The Shattered Hand'). Head to Sludge Fen, pickpocket the Venture Co. tower boss for the Gallywix Key, lockpick the chest at the top of the tower, and craft your antitoxin! Learn INSTANT POISON, DEADLY POISON, and THISTLE TEA recipe (restores 100 energy instantly!). Apply Instant Poison to BOTH weapons!",
+    "hubs": "Stormwind SI:7, Sentinel Hill",
+    "zoneInstructions": "CRUCIAL LEVEL 20! Visit Mathias Shaw at Stormwind SI:7 for 'Klaven's Tower' (unlocks Poisons & Thistle Tea!). Train Riposte!",
     "talent": {
       "name": "Riposte",
       "rank": "1/1",
@@ -490,11 +490,11 @@ const ROGUE_LEVEL_DATA = {
     ]
   },
   "21": {
-    "title": "Precision (2/5) & Stonetalon Mountains Ascent",
-    "zone": "Stonetalon Mountains (Sun Rock Retreat)",
+    "title": "Wetlands Crocolisks & Gnoll Camps",
+    "zone": "Wetlands",
     "zoneRange": "20-25",
-    "hubs": "Sun Rock Retreat (Flight Master)",
-    "zoneInstructions": "Head west into Stonetalon Mountains. Secure Sun Rock Retreat Flight Path. Complete 'Avenge My Village', 'Kill Grundig Darkcloud', and 'Gerenzo's Orders'.",
+    "hubs": "Menethil Harbor",
+    "zoneInstructions": "Keep Instant Poison coated on both weapons! Clear 'Claws from the Deep' and 'Young Crocolisk Skins' in Wetlands.",
     "talent": {
       "name": "Precision",
       "rank": "1/5",
@@ -513,11 +513,11 @@ const ROGUE_LEVEL_DATA = {
     "dungeonGear": []
   },
   "22": {
-    "title": "Precision (3/5) & Hillsbrad Foothills Landing",
-    "zone": "Hillsbrad Foothills (Tarren Mill)",
-    "zoneRange": "20-25",
-    "hubs": "Tarren Mill (Flight Master, Innkeeper)",
-    "zoneInstructions": "Fly to The Sepulcher and run east into Hillsbrad Foothills. Secure Tarren Mill Flight Path. Pick up 'The Battle for Hillsbrad' (Farmers and Clerics). Learn Sinister Strike (Rank 4) in Undercity.",
+    "title": "Duskwood: Darkshire Hub",
+    "zone": "Duskwood",
+    "zoneRange": "21-27",
+    "hubs": "Darkshire",
+    "zoneInstructions": "Head to Darkshire in Duskwood. Pick up 'The Legend of Stalvan', 'Raven Hill', and 'Wolves at Our Heels'.",
     "talent": {
       "name": "Precision",
       "rank": "2/5",
@@ -548,11 +548,11 @@ const ROGUE_LEVEL_DATA = {
     ]
   },
   "23": {
-    "title": "Precision (4/5) & Hillsbrad Town Hall",
-    "zone": "Hillsbrad Foothills (Tarren Mill)",
-    "zoneRange": "20-25",
-    "hubs": "Tarren Mill",
-    "zoneInstructions": "Fight Hillsbrad Councilmen and Blacksmith Veren at the Town Hall. Complete 'Elixir of Pain'.",
+    "title": "Duskwood: Raven Hill Cemetery",
+    "zone": "Duskwood",
+    "zoneRange": "22-27",
+    "hubs": "Darkshire, Raven Hill",
+    "zoneInstructions": "Hunt skeletal warriors and ghouls at Raven Hill. Use Riposte on every parry!",
     "talent": {
       "name": "Precision",
       "rank": "3/5",
@@ -571,11 +571,11 @@ const ROGUE_LEVEL_DATA = {
     "dungeonGear": []
   },
   "24": {
-    "title": "+5% HIT CHANCE (5/5) & DETECT TRAPS",
-    "zone": "Hillsbrad Foothills (Tarren Mill)",
-    "zoneRange": "20-25",
-    "hubs": "Tarren Mill",
-    "zoneInstructions": "MAX PRECISION! You now have +5% HIT CHANCE! In Classic WoW, +5% hit completely eliminates the miss penalty for all special attacks (Sinister Strike, Riposte, Eviscerate) against same-level mobs! Learn DETECT TRAPS and Eviscerate (Rank 4).",
+    "title": "Shank Mastery & Worgen in Duskwood",
+    "zone": "Duskwood",
+    "zoneRange": "23-28",
+    "hubs": "Darkshire",
+    "zoneInstructions": "Train Shank (Rank 1) — your new WoW Forever off-hand energy generator! Hunt Nightbane Worgen in central Duskwood.",
     "talent": {
       "name": "Precision",
       "rank": "4/5",
@@ -599,11 +599,11 @@ const ROGUE_LEVEL_DATA = {
     "dungeonGear": []
   },
   "25": {
-    "title": "Dual Wield Spec (1/5) & Thousand Needles",
-    "zone": "Thousand Needles (Freewind Post)",
-    "zoneRange": "25-30",
-    "hubs": "Freewind Post (Flight Master)",
-    "zoneInstructions": "Ride the Great Lift down into Thousand Needles. Climb the elevator to Freewind Post and grab the Flight Path. Clear Galak Centaur and Harpies.",
+    "title": "Duskwood / Ashenvale Mid-20s Grind",
+    "zone": "Duskwood / Ashenvale",
+    "zoneRange": "24-29",
+    "hubs": "Darkshire, Astranaar",
+    "zoneInstructions": "Complete 'Worgen in the Woods' and 'Look To The Stars' in Duskwood, or quest in Astranaar (Ashenvale).",
     "talent": {
       "name": "Precision",
       "rank": "5/5",
@@ -683,7 +683,7 @@ const ROGUE_LEVEL_DATA = {
     "title": "Dual Wield Spec (4/5) & Durnholde Keep Infiltration",
     "zone": "Hillsbrad Foothills (Durnholde Keep)",
     "zoneRange": "25-30",
-    "hubs": "Tarren Mill",
+    "hubs": "Southshore",
     "zoneInstructions": "Return to Hillsbrad. Infiltrate Durnholde Keep and clear Syndicate Rogue camps for 'Prison Break in Durnholde'. Pickpocket Syndicate members for lockboxes.",
     "talent": {
       "name": "Dual Wield Specialization",
@@ -792,7 +792,7 @@ const ROGUE_LEVEL_DATA = {
     "title": "Sword Specialization (2/5) & Arathi Highlands",
     "zone": "Arathi Highlands (Hammerfall)",
     "zoneRange": "30-35",
-    "hubs": "Hammerfall (Flight Master)",
+    "hubs": "Refuge Pointe (Flight Master)",
     "zoneInstructions": "Travel east from Hillsbrad into Arathi Highlands. Secure Hammerfall Flight Path. Complete 'Foul Magics', 'The Broken Sigil', and clear Boulderfist Ogres.",
     "talent": {
       "name": "Hack and Slash",
@@ -842,7 +842,7 @@ const ROGUE_LEVEL_DATA = {
     "title": "BLIND UNLOCKED & Sword Specialization (4/5)",
     "zone": "Stranglethorn Vale (Grom'gol Base Camp)",
     "zoneRange": "30-35",
-    "hubs": "Grom'gol Base Camp",
+    "hubs": "Booty Bay / Rebel Camp Base Camp",
     "zoneInstructions": "MAJOR UTILITY MILESTONE! Visit the Rogue Trainer to learn BLIND! Blinds the target for up to 10 seconds (consumes Blinding Powder). Essential for stopping runners, resetting fights, or controlling adds! Take Zeppelin to Grom'gol.",
     "talent": {
       "name": "Hack and Slash",
@@ -869,7 +869,7 @@ const ROGUE_LEVEL_DATA = {
     "title": "5% SWORD SPECIALIZATION (5/5) & Nesingwary STV",
     "zone": "Stranglethorn Vale (Nesingwary Expedition)",
     "zoneRange": "35-40",
-    "hubs": "Grom'gol, Nesingwary's Camp",
+    "hubs": "Booty Bay / Rebel Camp, Nesingwary's Camp",
     "zoneInstructions": "MAX SWORD SPECIALIZATION! 5% chance on EVERY sword swing to trigger an immediate extra attack! Combined with fast off-hand and Slice and Dice, bonus attacks fly non-stop! Clear Tiger, Panther, and Raptor mastery quests.",
     "talent": {
       "name": "Hack and Slash",
@@ -970,7 +970,7 @@ const ROGUE_LEVEL_DATA = {
     "title": "Aggression (2/3) & Stranglethorn Vale Finale",
     "zone": "Stranglethorn Vale (Bloodscalp & Skullsplitter)",
     "zoneRange": "35-40",
-    "hubs": "Grom'gol Base Camp",
+    "hubs": "Booty Bay / Rebel Camp Base Camp",
     "zoneInstructions": "Complete 'Venture Co. Mining' and 'Skullsplitter Tusk' quests in STV. Finish off the Nesingwary big game hunt. Ding 40 incoming!",
     "talent": {
       "name": "Aggression",
@@ -1051,7 +1051,7 @@ const ROGUE_LEVEL_DATA = {
     "title": "Malice (1/5) & Feralas (Camp Mojache)",
     "zone": "Feralas (Camp Mojache)",
     "zoneRange": "40-45",
-    "hubs": "Camp Mojache (Flight Master)",
+    "hubs": "Feathermoon Stronghold (Flight Master)",
     "zoneInstructions": "Travel west to Camp Mojache in Feralas. Pick up 'A New Cloak's Sheen', 'Gordunni Cobalt', and 'The Woodpaw Gnolls'.",
     "talent": {
       "name": "Malice",
@@ -1078,7 +1078,7 @@ const ROGUE_LEVEL_DATA = {
     "title": "Malice (2/5) & Woodpaw Gnoll Camps",
     "zone": "Feralas (Camp Mojache)",
     "zoneRange": "40-45",
-    "hubs": "Camp Mojache",
+    "hubs": "Feathermoon Stronghold",
     "zoneInstructions": "Clear Woodpaw Gnoll camps in southern Feralas. Pickpocket gnolls for Heavy Lockboxes (skill 175-200).",
     "talent": {
       "name": "Malice",
@@ -1540,7 +1540,7 @@ const ROGUE_LEVEL_DATA = {
     "title": "LEVEL 60 ACHIEVED - RAID READY COMBAT SWORD ROGUE!",
     "zone": "Orgrimmar / Blackrock Spire / Stratholme",
     "zoneRange": "60",
-    "hubs": "Orgrimmar, Undercity",
+    "hubs": "Stormwind, Undercity",
     "zoneInstructions": "CONGRATULATIONS! You have conquered Classic WoW and reached Level 60 as a Combat Swords Rogue! 1) Train max rank abilities: Sinister Strike Rank 9, Eviscerate Rank 8, Instant Poison VI. 2) Equip the iconic Thrash Blade (Main Hand) and Mirah's Song (Off-Hand). 3) Complete Devilsaur 2-piece set (+2% Hit, +74 AP!). 4) Get attuned for Molten Core and Onyxia's Lair. You are now a top-tier DPS juggernaut for the Horde!",
     "talent": {
       "name": "Dual Wield Specialization",

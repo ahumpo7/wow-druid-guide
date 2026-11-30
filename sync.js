@@ -316,6 +316,8 @@ function parseCharactersFromWoWGuide(content) {
     const block = content.slice(match.index + match[0].length, idx - 1);
     const lvlM = block.match(/\["level"\]\s*=\s*(\d+)/);
     const classM = block.match(/\["class"\]\s*=\s*"([^"]+)"/);
+    const raceM = block.match(/\["race"\]\s*=\s*"([^"]+)"/);
+    const facM = block.match(/\["faction"\]\s*=\s*"([^"]+)"/);
     const moneyM = block.match(/\["money"\]\s*=\s*(\d+)/);
     const updM = block.match(/\["updatedAt"\]\s*=\s*(\d+)/);
 
@@ -336,11 +338,11 @@ function parseCharactersFromWoWGuide(content) {
         name: rawName,
         realm: "WoW Forever",
         class: cls,
-        race: cls === "DRUID" ? "Horde Tauren" : "Horde Undead",
+        race: raceM && raceM[1] ? raceM[1] : "",
         level: parseInt(lvlM[1], 10),
         money: moneyM ? parseInt(moneyM[1], 10) : 0,
         updatedAt: updM ? parseInt(updM[1], 10) : 0,
-        faction: "Horde",
+        faction: facM && facM[1] ? facM[1] : "",
         equip: equip,
         fromWoWGuide: true
       });
@@ -757,35 +759,46 @@ async function runSync() {
     }
   }
 
+  // Enrich WoWGuide entries with BagBrother race/faction/realm/equip when missing
+  for (const c of allParsedChars) {
+    if (c.fromWoWGuide) {
+      const bbMatch = allParsedChars.find(x => !x.fromWoWGuide && x.name.toLowerCase() === c.name.toLowerCase());
+      if (bbMatch) {
+        if (!c.race) c.race = bbMatch.race;
+        if (!c.faction) c.faction = bbMatch.faction;
+        if (c.realm === "WoW Forever" && bbMatch.realm) c.realm = bbMatch.realm;
+        if ((!c.equip || Object.keys(c.equip).length === 0) && bbMatch.equip && Object.keys(bbMatch.equip).length > 0) {
+          c.equip = bbMatch.equip;
+        }
+      }
+      if (!c.race) c.race = c.class === "DRUID" ? "Alliance Skyborne" : (c.class === "ROGUE" ? "Alliance Gnome" : "Horde Undead");
+      if (!c.faction) {
+        const rl = c.race.toLowerCase();
+        c.faction = (rl.includes("gnome") || rl.includes("human") || rl.includes("dwarf") || rl.includes("night elf") || rl.includes("skyborne") || rl.includes("alliance")) ? "Alliance" : "Horde";
+      }
+    }
+  }
+
   console.log(`\n[3] Detected ${allParsedChars.length} character(s) in local game files:`);
   allParsedChars.forEach(c => {
     console.log(`    - [${c.class}] ${c.name} (${c.realm}) Lvl ${c.level} - Race: ${c.race}`);
   });
 
-  // Find local Warlock, Rogue, and Druid (prioritizing WoWGuide live snapshots)
-  const localWarlocks = allParsedChars.filter(c => c.class === 'WARLOCK').sort((a, b) => {
+  function sortCandidates(a, b) {
+    const updDiff = (b.updatedAt || 0) - (a.updatedAt || 0);
+    if (updDiff !== 0) return updDiff;
     if (a.fromWoWGuide && !b.fromWoWGuide) return -1;
     if (!a.fromWoWGuide && b.fromWoWGuide) return 1;
+    const aAll = a.faction === 'Alliance' || (a.race || '').toLowerCase().includes('gnome') || (a.race || '').toLowerCase().includes('skyborne');
+    const bAll = b.faction === 'Alliance' || (b.race || '').toLowerCase().includes('gnome') || (b.race || '').toLowerCase().includes('skyborne');
+    if (aAll && !bAll) return -1;
+    if (!aAll && bAll) return 1;
     return b.level - a.level;
-  });
+  }
 
-  const localRogues = allParsedChars.filter(c => c.class === 'ROGUE').sort((a, b) => {
-    if (a.fromWoWGuide && !b.fromWoWGuide) return -1;
-    if (!a.fromWoWGuide && b.fromWoWGuide) return 1;
-    return b.level - a.level;
-  });
-
-  // Filter local Druids - Horde Tauren only (exclude Alliance Skyborne / Night Elf)
-  const localDruids = allParsedChars.filter(c => {
-    if (c.class !== 'DRUID') return false;
-    const r = (c.race || "").toLowerCase();
-    if (r.includes("skyborne") || r.includes("night elf") || c.faction === "Alliance") return false;
-    return true;
-  }).sort((a, b) => {
-    if (a.fromWoWGuide && !b.fromWoWGuide) return -1;
-    if (!a.fromWoWGuide && b.fromWoWGuide) return 1;
-    return b.level - a.level;
-  });
+  const localWarlocks = allParsedChars.filter(c => c.class === 'WARLOCK').sort(sortCandidates);
+  const localRogues = allParsedChars.filter(c => c.class === 'ROGUE').sort(sortCandidates);
+  const localDruids = allParsedChars.filter(c => c.class === 'DRUID').sort(sortCandidates);
 
   const rawLocalWarlock = localWarlocks[0] || null;
   const rawLocalRogue = localRogues[0] || null;

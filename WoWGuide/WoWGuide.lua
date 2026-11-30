@@ -1004,6 +1004,8 @@ function WoWGuide:SaveCharacterSnapshot(overrideLvl)
   local lvl = overrideLvl or UnitLevel("player") or 1
   local classToken = DetectPlayerClass()
   local money = GetMoney()
+  local raceName = UnitRace and UnitRace("player") or ""
+  local factionName = UnitFactionGroup and UnitFactionGroup("player") or ""
 
   local equip = {}
   for slot = 1, 19 do
@@ -1023,6 +1025,8 @@ function WoWGuide:SaveCharacterSnapshot(overrideLvl)
     name = name,
     level = lvl,
     class = classToken,
+    race = raceName,
+    faction = factionName,
     money = money,
     equip = equip,
     updatedAt = time()
