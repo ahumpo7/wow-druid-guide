@@ -804,7 +804,9 @@ async function runSync() {
     return c.faction === 'Alliance' || r.includes('gnome') || r.includes('human') || r.includes('dwarf') || r.includes('night elf') || r.includes('skyborne');
   }
 
-  const localWarlocks = allParsedChars.filter(c => c.class === 'WARLOCK' && isAllianceChar(c)).sort(sortCandidates);
+  const allWarlocks = allParsedChars.filter(c => c.class === 'WARLOCK').sort(sortCandidates);
+  const allianceWarlocks = allWarlocks.filter(isAllianceChar);
+  const localWarlocks = allianceWarlocks.length > 0 ? allianceWarlocks : allWarlocks;
   const localRogues = allParsedChars.filter(c => c.class === 'ROGUE' && isAllianceChar(c)).sort(sortCandidates);
   const localDruids = allParsedChars.filter(c => c.class === 'DRUID' && isAllianceChar(c)).sort(sortCandidates);
 

@@ -1,7 +1,7 @@
 /**
  * World of Warcraft: Forever - Client Sync Bridge (Horde Multi-Character Edition)
  * Auto-generated from live WTF game files.
- * Default Character: Warlock (Warlock, Level 1)
+ * Default Character: Warlock (Levevevice, Level 16)
  * Secondary Character: Rogue (Peppeppettie, Level 2)
  * Tertiary Character:  Druid (Chongo, Level 27)
  */
@@ -9,13 +9,13 @@ window.WOW_SYNCED_DATA = {
   "activeCharacter": "druid",
   "characters": {
     "warlock": {
-      "name": "Warlock",
-      "realm": "Darkwind (WoW Forever)",
+      "name": "Levevevice",
+      "realm": "Stonebrow (WoW Forever)",
       "class": "Warlock",
-      "race": "Alliance Human / Gnome",
-      "level": 1,
+      "race": "Horde Undead",
+      "level": 16,
       "money": 0,
-      "updatedAt": 0,
+      "updatedAt": 1796001335,
       "spec": "Affliction Drain Tank / Wand Spec",
       "liveGear": {
         "head": {
@@ -23,7 +23,7 @@ window.WOW_SYNCED_DATA = {
           "type": "Empty",
           "name": "None Equipped",
           "quality": "common",
-          "source": "Not yet equipped (Level 1)",
+          "source": "Not yet equipped (Level 16)",
           "armor": "0 Armor",
           "stats": [
             "Head armor unlocks around level 20+"
@@ -54,79 +54,93 @@ window.WOW_SYNCED_DATA = {
         "back": {
           "slot": "Back",
           "type": "Cloth",
-          "name": "None Equipped",
-          "quality": "common",
-          "source": "Not yet equipped",
-          "armor": "0 Armor",
+          "name": "Item #2580",
+          "quality": "uncommon",
+          "source": "Currently Equipped on Levevevice",
+          "armor": "18 Armor",
           "stats": [
-            "Cloak slot empty"
-          ]
+            "+4 Intellect",
+            "+4 Stamina (+40 HP)"
+          ],
+          "req": "Item Level 16"
         },
         "chest": {
           "slot": "Chest",
           "type": "Cloth",
-          "name": "None Equipped",
-          "quality": "common",
-          "source": "Not yet equipped",
-          "armor": "0 Armor",
+          "name": "Item #3270",
+          "quality": "uncommon",
+          "source": "Currently Equipped on Levevevice",
+          "armor": "40 Armor",
           "stats": [
-            "Chest slot empty"
-          ]
+            "+4 Intellect",
+            "+4 Stamina (+40 HP)"
+          ],
+          "req": "Item Level 16"
         },
         "wrists": {
           "slot": "Wrists",
           "type": "Cloth",
-          "name": "None Equipped",
-          "quality": "common",
-          "source": "Not yet equipped",
-          "armor": "0 Armor",
+          "name": "Item #6060",
+          "quality": "uncommon",
+          "source": "Currently Equipped on Levevevice",
+          "armor": "29 Armor",
           "stats": [
-            "Wrists slot empty"
-          ]
+            "+4 Intellect",
+            "+4 Stamina (+40 HP)"
+          ],
+          "req": "Item Level 16"
         },
         "hands": {
           "slot": "Hands",
           "type": "Cloth",
-          "name": "None Equipped",
-          "quality": "common",
-          "source": "Not yet equipped",
-          "armor": "0 Armor",
+          "name": "Item #10637",
+          "quality": "uncommon",
+          "source": "Currently Equipped on Levevevice",
+          "armor": "29 Armor",
           "stats": [
-            "Hands slot empty"
-          ]
+            "+4 Intellect",
+            "+4 Stamina (+40 HP)"
+          ],
+          "req": "Item Level 16"
         },
         "waist": {
           "slot": "Waist",
           "type": "Cloth",
-          "name": "None Equipped",
-          "quality": "common",
-          "source": "Not yet equipped",
-          "armor": "0 Armor",
+          "name": "Item #3442",
+          "quality": "uncommon",
+          "source": "Currently Equipped on Levevevice",
+          "armor": "29 Armor",
           "stats": [
-            "Waist slot empty"
-          ]
+            "+4 Intellect",
+            "+4 Stamina (+40 HP)"
+          ],
+          "req": "Item Level 16"
         },
         "legs": {
           "slot": "Legs",
           "type": "Cloth",
-          "name": "None Equipped",
-          "quality": "common",
-          "source": "Not yet equipped",
-          "armor": "0 Armor",
+          "name": "Item #3291",
+          "quality": "uncommon",
+          "source": "Currently Equipped on Levevevice",
+          "armor": "29 Armor",
           "stats": [
-            "Legs slot empty"
-          ]
+            "+4 Intellect",
+            "+4 Stamina (+40 HP)"
+          ],
+          "req": "Item Level 16"
         },
         "feet": {
           "slot": "Feet",
           "type": "Cloth",
-          "name": "None Equipped",
-          "quality": "common",
-          "source": "Not yet equipped",
-          "armor": "0 Armor",
+          "name": "Item #3454",
+          "quality": "uncommon",
+          "source": "Currently Equipped on Levevevice",
+          "armor": "29 Armor",
           "stats": [
-            "Feet slot empty"
-          ]
+            "+4 Intellect",
+            "+4 Stamina (+40 HP)"
+          ],
+          "req": "Item Level 16"
         },
         "ring1": {
           "slot": "Finger",
@@ -174,14 +188,16 @@ window.WOW_SYNCED_DATA = {
         },
         "mainHand": {
           "slot": "Main Hand",
-          "type": "Staff / Dagger",
-          "name": "None Equipped",
-          "quality": "common",
-          "source": "Not yet equipped",
+          "type": "Cloth",
+          "name": "Item #4571",
+          "quality": "uncommon",
+          "source": "Currently Equipped on Levevevice",
           "armor": null,
           "stats": [
-            "Empty Main Hand"
-          ]
+            "+4 Intellect",
+            "+4 Stamina (+40 HP)"
+          ],
+          "req": "Item Level 16"
         },
         "offHand": {
           "slot": "Off-Hand",
@@ -196,14 +212,16 @@ window.WOW_SYNCED_DATA = {
         },
         "ranged": {
           "slot": "Ranged / Wand",
-          "type": "Wand",
-          "name": "None Equipped",
-          "quality": "common",
-          "source": "Not yet equipped",
+          "type": "Cloth",
+          "name": "Item #11288",
+          "quality": "uncommon",
+          "source": "Currently Equipped on Levevevice",
           "armor": null,
           "stats": [
-            "Empty Ranged Slot"
-          ]
+            "+4 Intellect",
+            "+4 Stamina (+40 HP)"
+          ],
+          "req": "Item Level 16"
         }
       },
       "professions": {
@@ -236,7 +254,7 @@ window.WOW_SYNCED_DATA = {
           "icon": "🍖"
         }
       },
-      "syncedAt": "2026-11-30T13:16:08.799Z"
+      "syncedAt": "2026-11-30T13:29:30.469Z"
     },
     "rogue": {
       "name": "Peppeppettie",
@@ -475,7 +493,7 @@ window.WOW_SYNCED_DATA = {
           "icon": "🍖"
         }
       },
-      "syncedAt": "2026-11-30T13:16:08.802Z"
+      "syncedAt": "2026-11-30T13:29:30.471Z"
     },
     "druid": {
       "name": "Chongo",
@@ -735,7 +753,7 @@ window.WOW_SYNCED_DATA = {
           "icon": "🍖"
         }
       },
-      "syncedAt": "2026-11-30T13:16:08.803Z"
+      "syncedAt": "2026-11-30T13:29:30.473Z"
     }
   },
   "name": "Chongo",
@@ -993,5 +1011,5 @@ window.WOW_SYNCED_DATA = {
       "icon": "🍖"
     }
   },
-  "syncedAt": "2026-11-30T13:16:08.803Z"
+  "syncedAt": "2026-11-30T13:29:30.473Z"
 };

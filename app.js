@@ -350,18 +350,27 @@ function updateHeaderBranding(charProfile) {
   const headerLvl = document.getElementById("headerCharLvl");
   if (headerLvl) headerLvl.textContent = lvl;
 
-  // Switcher Pills Subtitles
+  // Switcher Pills Titles & Subtitles
+  const wTitle = document.getElementById("warlockSwitchTitle");
   const wSub = document.getElementById("warlockSwitchSub");
-  if (wSub && typeof window !== "undefined" && window.WOW_SYNCED_DATA && window.WOW_SYNCED_DATA.characters && window.WOW_SYNCED_DATA.characters.warlock) {
-    wSub.textContent = `Lvl ${window.WOW_SYNCED_DATA.characters.warlock.level} • Affliction`;
+  if (typeof window !== "undefined" && window.WOW_SYNCED_DATA && window.WOW_SYNCED_DATA.characters && window.WOW_SYNCED_DATA.characters.warlock) {
+    const wChar = window.WOW_SYNCED_DATA.characters.warlock;
+    if (wTitle) wTitle.textContent = `${wChar.name} (Warlock)`;
+    if (wSub) wSub.textContent = `Lvl ${wChar.level} • Affliction`;
   }
+  const rTitle = document.getElementById("rogueSwitchTitle");
   const rSub = document.getElementById("rogueSwitchSub");
-  if (rSub && typeof window !== "undefined" && window.WOW_SYNCED_DATA && window.WOW_SYNCED_DATA.characters && window.WOW_SYNCED_DATA.characters.rogue) {
-    rSub.textContent = `Lvl ${window.WOW_SYNCED_DATA.characters.rogue.level} • Combat`;
+  if (typeof window !== "undefined" && window.WOW_SYNCED_DATA && window.WOW_SYNCED_DATA.characters && window.WOW_SYNCED_DATA.characters.rogue) {
+    const rChar = window.WOW_SYNCED_DATA.characters.rogue;
+    if (rTitle) rTitle.textContent = `${rChar.name} (Rogue)`;
+    if (rSub) rSub.textContent = `Lvl ${rChar.level} • Combat`;
   }
+  const dTitle = document.getElementById("druidSwitchTitle");
   const dSub = document.getElementById("druidSwitchSub");
-  if (dSub && typeof window !== "undefined" && window.WOW_SYNCED_DATA && window.WOW_SYNCED_DATA.characters && window.WOW_SYNCED_DATA.characters.druid) {
-    dSub.textContent = `Lvl ${window.WOW_SYNCED_DATA.characters.druid.level} • Feral`;
+  if (typeof window !== "undefined" && window.WOW_SYNCED_DATA && window.WOW_SYNCED_DATA.characters && window.WOW_SYNCED_DATA.characters.druid) {
+    const dChar = window.WOW_SYNCED_DATA.characters.druid;
+    if (dTitle) dTitle.textContent = `${dChar.name} (Druid)`;
+    if (dSub) dSub.textContent = `Lvl ${dChar.level} • Feral`;
   }
 }
 
