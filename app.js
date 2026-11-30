@@ -308,11 +308,11 @@ function switchActiveCharacter(targetClass) {
 window.switchActiveCharacter = switchActiveCharacter;
 
 function updateHeaderBranding(charProfile) {
-  let defaultName = "Malakor";
-  let defaultLvl = 8;
+  let defaultName = "Warlock";
+  let defaultLvl = 1;
   let classTitle = "Affliction Warlock";
   let classCss = "class-text warlock-text";
-  let raceText = "Horde Undead (Forsaken)";
+  let raceText = (charProfile && charProfile.race) ? charProfile.race : "Alliance Human / Gnome";
 
   if (activeClass === "rogue") {
     defaultName = "Peppeppettie";
@@ -1096,13 +1096,13 @@ function renderClassQuests() {
 
   const isWarlock = activeClass === "warlock";
   const quests = isWarlock ? [
-    { lvl: 1, title: "The Mind's Eye (Summon Imp)", zone: "Deathknell (Tirisfal Glades)", npc: "Shadow Priest Sarvis", desc: "Collect the Scarlet Initiate head and complete the summoning ritual to bind your first demon minion, the Imp." },
-    { lvl: 10, title: "The Binding (Summon Voidwalker)", zone: "Brill / Ruined Tower (Tirisfal Glades)", npc: "Luther Pickman", desc: "Retrieve the glyph, defeat the summoned Voidwalker in the ruined tower, and bind it to your will as your personal tank!" },
-    { lvl: 20, title: "Hearts of Wood (Summon Succubus)", zone: "Undercity / Silverpine / Barrens", npc: "Caretaker Caice", desc: "Venture through the southern wetlands of the Barrens and the hills of Silverpine to gather the Hearts of Wood and bind the seductive Succubus." },
-    { lvl: 30, title: "Tome of the Cabal (Summon Felhunter)", zone: "Undercity / Ratchet / Thousand Needles", npc: "Mennet Carkiek", desc: "Gather the scattered pages of the Tome of the Cabal and summon the devourer of magic, your Felhunter minion!" },
-    { lvl: 40, title: "Summon Felsteed (FREE 60% Mount!)", zone: "Undercity / Orgrimmar Caster Trainers", npc: "Warlock Trainers", desc: "Visit your Warlock trainer to receive your Level 40 Felsteed mount directly—completely free with zero gold cost!" },
-    { lvl: 50, title: "Infernal Minion & Niby the Almighty", zone: "Felwood (Jaedenar)", npc: "Niby the Almighty", desc: "Complete the infernal core retrieval in Jaedenar to learn how to call down a blazing Infernal from the sky!" },
-    { lvl: 60, title: "Dreadsteed of Xoroth (Epic 100% Mount)", zone: "Burning Steppes / Dire Maul / Scholomance", npc: "Mor'zul Bloodbringer", desc: "Epic multi-dungeon quest line to summon and defeat the Dreadsteed of Xoroth for your 100% speed fiery epic mount." }
+    { lvl: 1, title: "The Mind's Eye (Summon Imp)", zone: "Northshire Valley (Elwynn Forest)", npc: "Drusilla La Salle", desc: "Complete the summoning ritual in Northshire Abbey to bind your first demon minion, the Imp." },
+    { lvl: 10, title: "The Binding (Summon Voidwalker)", zone: "Stormwind (The Slaughtered Lamb)", npc: "Gakin the Darkbinder", desc: "Speak to Gakin the Darkbinder in Stormwind's Mage Quarter, summon and defeat the Voidwalker, and bind it as your personal tank!" },
+    { lvl: 20, title: "The Binding (Summon Succubus)", zone: "Stormwind / Wetlands / Ashenvale", npc: "Gakin the Darkbinder", desc: "Gather the Hearts of Wood and bind the Succubus for high solo DPS!" },
+    { lvl: 30, title: "Tome of the Cabal (Summon Felhunter)", zone: "Stormwind / Ratchet / Thousand Needles", npc: "Strahad Farsan / Gakin", desc: "Gather the scattered pages of the Tome of the Cabal and summon your Felhunter minion!" },
+    { lvl: 40, title: "Summon Felsteed (FREE 60% Mount!)", zone: "Stormwind / Ironforge Trainers", npc: "Warlock Trainers", desc: "Visit your Warlock trainer to receive your Level 40 Felsteed mount directly - completely free!" },
+    { lvl: 50, title: "Infernal Minion & Niby the Almighty", zone: "Felwood (Jaedenar)", npc: "Niby the Almighty", desc: "Complete the infernal core retrieval in Jaedenar to learn Summon Infernal!" },
+    { lvl: 60, title: "Dreadsteed of Xoroth (Epic 100% Mount)", zone: "Burning Steppes / Dire Maul / Scholomance", npc: "Mor'zul Bloodbringer", desc: "Epic multi-dungeon quest line for your 100% speed fiery Dreadsteed mount." }
   ] : (activeClass === "rogue" ? [
     { lvl: 10, title: "Dual Wielding Training", zone: "Kharanos / Ironforge / Stormwind", npc: "Hogral Bakkan / Osborne the Night Man", desc: "Train Dual Wielding at level 10 to equip an off-hand dagger or sword, doubling your auto-attack output!" },
     { lvl: 16, title: "Lockpicking Mastery (Alther's Mill)", zone: "Redridge Mountains (Alther's Mill)", npc: "Renzik 'The Shiv' (Stormwind SI:7)", desc: "Acquire your Thieves' Tools and practice picking the practice lockboxes at Alther's Mill in northern Redridge Mountains!" },
@@ -1367,20 +1367,19 @@ function renderHordeMacros() {
     <div class="guide-card">
       <h3 class="card-title">
         <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg>
-        Horde Champions Master Guide & 1-Click Essential Macros
+        Alliance Champions Master Guide & 1-Click Essential Macros
       </h3>
       <p style="font-size: 0.92rem; color: var(--text-muted); margin-bottom: 16px;">
-        Pair your Horde racials with these essential ${isWarlock ? "Warlock" : (isRogue ? "Rogue" : "Druid")} macros for optimal combat speed and zero-target loss!
+        Pair your Alliance racials with these essential ${isWarlock ? "Warlock" : (isRogue ? "Rogue" : "Druid")} macros for optimal combat speed and zero-target loss!
       </p>
 
       <div class="sidebar-widget" style="margin-bottom: 20px;">
-        <h4 style="color: ${isWarlock ? "#f87171" : "#60a5fa"}; margin-bottom: 8px;">${isWarlock ? "💀 Undead (Forsaken) Racial Synergies" : (isRogue ? "⚙️ Alliance Gnome Racial Synergies" : "🦅 Alliance Skyborne Racial Synergies")}</h4>
+        <h4 style="color: #60a5fa; margin-bottom: 8px;">${isWarlock ? "🦁 Alliance Human / Gnome Racial Synergies" : (isRogue ? "⚙️ Alliance Gnome Racial Synergies" : "🦅 Alliance Skyborne Racial Synergies")}</h4>
         <div style="font-size: 0.88rem; color: #cbd5e1; line-height: 1.6;">
           ${isWarlock ? `
-            • <strong>Will of the Forsaken:</strong> Active. Breaks Charm, Fear, and Sleep and grants 5-second immunity. The king of Classic PvP and PvE!<br>
-            • <strong>Cannibalize:</strong> Active. Restores 35% health over 10s by eating humanoid corpses. Perfect synergy with Life Tap!<br>
-            • <strong>Underwater Breathing:</strong> Passive. 300% lung capacity for underwater questing.<br>
-            • <strong>Shadow Resistance:</strong> +10 passive Shadow Resistance.
+            • <strong>Escape Artist (Gnome) / Perception (Human):</strong> Break roots/snares instantly or detect stealth!<br>
+            • <strong>Expansive Mind / The Human Spirit:</strong> +5% Intellect (Gnome) or +5% Spirit (Human) for smoother mana sustain.<br>
+            • <strong>Diplomacy (Human):</strong> +10% Reputation gains across Stormwind, Ironforge, and Argent Dawn!
           ` : (isRogue ? `
             • <strong>Escape Artist:</strong> Active. Instantly breaks Frost Nova, Roots, and movement-impairing effects so you can stick to targets or Vanish!<br>
             • <strong>Engineering Specialization:</strong> Passive. +15 bonus Engineering skill for early Iron Grenades and Gnomish gadgets.<br>

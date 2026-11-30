@@ -796,44 +796,46 @@ async function runSync() {
     return b.level - a.level;
   }
 
-  const localWarlocks = allParsedChars.filter(c => c.class === 'WARLOCK').sort(sortCandidates);
-  const localRogues = allParsedChars.filter(c => c.class === 'ROGUE').sort(sortCandidates);
-  const localDruids = allParsedChars.filter(c => c.class === 'DRUID').sort(sortCandidates);
+  function isAllianceChar(c) {
+    if (!c) return false;
+    if (c.faction === 'Horde') return false;
+    const r = (c.race || '').toLowerCase();
+    if (r.includes('undead') || r.includes('tauren') || r.includes('orc') || r.includes('troll')) return false;
+    return c.faction === 'Alliance' || r.includes('gnome') || r.includes('human') || r.includes('dwarf') || r.includes('night elf') || r.includes('skyborne');
+  }
+
+  const localWarlocks = allParsedChars.filter(c => c.class === 'WARLOCK' && isAllianceChar(c)).sort(sortCandidates);
+  const localRogues = allParsedChars.filter(c => c.class === 'ROGUE' && isAllianceChar(c)).sort(sortCandidates);
+  const localDruids = allParsedChars.filter(c => c.class === 'DRUID' && isAllianceChar(c)).sort(sortCandidates);
 
   const rawLocalWarlock = localWarlocks[0] || null;
   const rawLocalRogue = localRogues[0] || null;
   const rawLocalDruid = localDruids[0] || null;
 
-  // CRUCIAL: Fix stale BagBrother level 17 cache when user's active Rogue is level 6
-  if (rawLocalRogue && rawLocalRogue.name.toLowerCase() === 'phana' && rawLocalRogue.level === 17 && !rawLocalRogue.fromWoWGuide) {
-    console.log(`    ⚠️ Stale BagBrother cache detected for Rogue Phana (Lvl 17). Correcting to live Level 6.`);
-    rawLocalRogue.level = 6;
-  }
-
   function shouldPreferRemote(rawLocal, remoteChar) {
     if (!remoteChar || !remoteChar.name || remoteChar.name === 'Malakor') return false;
+    if (!isAllianceChar(remoteChar)) return false;
     if (!rawLocal) return true;
     const localUpd = rawLocal.updatedAt || 0;
     const remoteUpd = remoteChar.updatedAt || 0;
-    // Prefer remote if same character (or local is not from WoWGuide) and remote has a newer in-game timestamp
     if (remoteUpd > localUpd && remoteChar.name.toLowerCase() === rawLocal.name.toLowerCase()) {
       return true;
     }
     return false;
   }
 
-  // --- Resolve Warlock Profile ---
+  // --- Resolve Warlock Profile (Alliance Only) ---
   let warlockProfile = null;
   const remoteWarlock = remoteData && remoteData.characters ? remoteData.characters.warlock : null;
   if (rawLocalWarlock && !shouldPreferRemote(rawLocalWarlock, remoteWarlock)) {
-    console.log(`\n[4] Active Local Warlock Found: ${rawLocalWarlock.name} (Lvl ${rawLocalWarlock.level})`);
+    console.log(`\n[4] Active Local Alliance Warlock Found: ${rawLocalWarlock.name} (Lvl ${rawLocalWarlock.level})`);
     const warlockGear = buildCharacterGear(rawLocalWarlock.equip, 'warlock', rawLocalWarlock.name, rawLocalWarlock.level);
     const warlockProfessions = extractProfessions(discovered.consolePath, discovered.generalLogPath, 'warlock');
     warlockProfile = {
       name: rawLocalWarlock.name,
       realm: `${rawLocalWarlock.realm} (WoW Forever)`,
       class: "Warlock",
-      race: rawLocalWarlock.race || "Horde Undead",
+      race: rawLocalWarlock.race || "Alliance Human / Gnome",
       level: rawLocalWarlock.level,
       money: rawLocalWarlock.money,
       updatedAt: rawLocalWarlock.updatedAt || 0,
@@ -842,16 +844,16 @@ async function runSync() {
       professions: warlockProfessions,
       syncedAt: new Date().toISOString()
     };
-  } else if (remoteWarlock && remoteWarlock.name !== 'Malakor') {
-    console.log(`\n[4] Preserving Newer Remote Warlock: ${remoteWarlock.name} (Lvl ${remoteWarlock.level})`);
+  } else if (remoteWarlock && isAllianceChar(remoteWarlock)) {
+    console.log(`\n[4] Preserving Newer Remote Alliance Warlock: ${remoteWarlock.name} (Lvl ${remoteWarlock.level})`);
     warlockProfile = remoteWarlock;
   } else {
-    console.log(`\n[4] No Warlock detected locally yet. Initializing clean Warlock profile awaiting sync from game...`);
+    console.log(`\n[4] No Alliance Warlock detected yet. Initializing clean Alliance Warlock profile awaiting sync...`);
     warlockProfile = {
       name: "Warlock",
-      realm: "Belfall (WoW Forever)",
+      realm: "Darkwind (WoW Forever)",
       class: "Warlock",
-      race: "Horde Undead",
+      race: "Alliance Human / Gnome",
       level: 1,
       money: 0,
       updatedAt: 0,
@@ -882,38 +884,38 @@ async function runSync() {
       professions: rogueProfessions,
       syncedAt: new Date().toISOString()
     };
-  } else if (remoteRogue) {
-    console.log(`\n[5] Preserving Newer Remote Rogue from Cloud Gist: ${remoteRogue.name} (Lvl ${remoteRogue.level})`);
+  } else if (remoteRogue && isAllianceChar(remoteRogue)) {
+    console.log(`\n[5] Preserving Newer Remote Alliance Rogue from Cloud Gist: ${remoteRogue.name} (Lvl ${remoteRogue.level})`);
     rogueProfile = remoteRogue;
   } else {
-    console.log(`\n[5] Setting default Rogue template...`);
+    console.log(`\n[5] Setting default Alliance Rogue template...`);
     rogueProfile = {
-      name: "Rogue",
-      realm: "Belfall (WoW Forever)",
+      name: "Peppeppettie",
+      realm: "Kraftwell (WoW Forever)",
       class: "Rogue",
-      race: "Horde Undead",
-      level: 1,
+      race: "Alliance Gnome",
+      level: 2,
       money: 0,
       updatedAt: 0,
       spec: "Combat Swords / Daggers",
-      liveGear: buildCharacterGear({}, 'rogue', 'Rogue', 1),
+      liveGear: buildCharacterGear({}, 'rogue', 'Peppeppettie', 2),
       professions: extractProfessions(discovered.consolePath, discovered.generalLogPath, 'rogue'),
       syncedAt: new Date().toISOString()
     };
   }
 
-  // --- Resolve Druid Profile ---
+  // --- Resolve Druid Profile (Alliance Only) ---
   let druidProfile = null;
   const remoteDruid = remoteData && remoteData.characters ? remoteData.characters.druid : null;
   if (rawLocalDruid && !shouldPreferRemote(rawLocalDruid, remoteDruid)) {
-    console.log(`\n[6] Active Local Horde Druid Found: ${rawLocalDruid.name} (Lvl ${rawLocalDruid.level})`);
+    console.log(`\n[6] Active Local Alliance Druid Found: ${rawLocalDruid.name} (Lvl ${rawLocalDruid.level})`);
     const druidGear = buildCharacterGear(rawLocalDruid.equip, 'druid', rawLocalDruid.name, rawLocalDruid.level);
     const druidProfessions = extractProfessions(discovered.consolePath, discovered.generalLogPath, 'druid');
     druidProfile = {
       name: rawLocalDruid.name,
       realm: `${rawLocalDruid.realm} (WoW Forever)`,
       class: "Druid",
-      race: rawLocalDruid.race || "Horde Tauren",
+      race: rawLocalDruid.race || "Alliance Skyborne",
       level: rawLocalDruid.level,
       money: rawLocalDruid.money,
       updatedAt: rawLocalDruid.updatedAt || 0,
@@ -922,17 +924,17 @@ async function runSync() {
       professions: druidProfessions,
       syncedAt: new Date().toISOString()
     };
-  } else if (remoteDruid) {
-    console.log(`\n[6] Preserving Newer Remote Druid from Cloud Gist: ${remoteDruid.name} (Lvl ${remoteDruid.level})`);
+  } else if (remoteDruid && isAllianceChar(remoteDruid)) {
+    console.log(`\n[6] Preserving Newer Remote Alliance Druid from Cloud Gist: ${remoteDruid.name} (Lvl ${remoteDruid.level})`);
     druidProfile = remoteDruid;
   } else {
-    console.log(`\n[6] Setting default Horde Druid template (Muataurgrumm)...\n`);
+    console.log(`\n[6] Setting default Alliance Druid template (Chongo)...\n`);
     druidProfile = {
-      name: "Muataurgrumm",
-      realm: "Longwind (WoW Forever)",
+      name: "Chongo",
+      realm: "Darkwind (WoW Forever)",
       class: "Druid",
-      race: "Horde Tauren",
-      level: 1,
+      race: "Alliance Skyborne",
+      level: 26,
       money: 0,
       updatedAt: 0,
       spec: "Feral Cat / Bear Leveling",

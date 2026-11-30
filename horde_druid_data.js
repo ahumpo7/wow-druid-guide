@@ -175,7 +175,7 @@ const DRUID_LEVEL_DATA = {
       "name": "Ferocity",
       "rank": "1/5",
       "tree": "feral",
-      "why": "Reduces the Rage cost of Maul and Swipe by 1-5, and the Energy cost of Claw and Rake by 1-5."
+      "why": "WoW Forever Feral Tier 1: Reduces the Rage/Energy cost of Maul, Primal Bite, Swipe, Claw, and Rake by 1-5."
     },
     "talentNote": "Ferocity (1/5) - FERAL Tree.",
     "trainerTrain": [
@@ -207,7 +207,7 @@ const DRUID_LEVEL_DATA = {
       "name": "Ferocity",
       "rank": "2/5",
       "tree": "feral",
-      "why": "Reduces the Rage cost of Maul and Swipe by 1-5, and the Energy cost of Claw and Rake by 1-5."
+      "why": "WoW Forever Feral Tier 1: Reduces the Rage/Energy cost of Maul, Primal Bite, Swipe, Claw, and Rake by 1-5."
     },
     "talentNote": "Ferocity (2/5) - FERAL Tree.",
     "trainerTrain": [],
@@ -228,7 +228,7 @@ const DRUID_LEVEL_DATA = {
       "name": "Ferocity",
       "rank": "3/5",
       "tree": "feral",
-      "why": "Reduces the Rage cost of Maul and Swipe by 1-5, and the Energy cost of Claw and Rake by 1-5."
+      "why": "WoW Forever Feral Tier 1: Reduces the Rage/Energy cost of Maul, Primal Bite, Swipe, Claw, and Rake by 1-5."
     },
     "talentNote": "Ferocity (3/5) - FERAL Tree.",
     "trainerTrain": [
@@ -253,7 +253,7 @@ const DRUID_LEVEL_DATA = {
       "name": "Ferocity",
       "rank": "4/5",
       "tree": "feral",
-      "why": "Reduces the Rage cost of Maul and Swipe by 1-5, and the Energy cost of Claw and Rake by 1-5."
+      "why": "WoW Forever Feral Tier 1: Reduces the Rage/Energy cost of Maul, Primal Bite, Swipe, Claw, and Rake by 1-5."
     },
     "talentNote": "Ferocity (4/5) - FERAL Tree.",
     "trainerTrain": [],
@@ -274,7 +274,7 @@ const DRUID_LEVEL_DATA = {
       "name": "Ferocity",
       "rank": "5/5",
       "tree": "feral",
-      "why": "Reduces the Rage cost of Maul and Swipe by 1-5, and the Energy cost of Claw and Rake by 1-5."
+      "why": "WoW Forever Feral Tier 1: Reduces the Rage/Energy cost of Maul, Primal Bite, Swipe, Claw, and Rake by 1-5."
     },
     "talentNote": "Ferocity (5/5) - FERAL Tree.",
     "trainerTrain": [
@@ -297,12 +297,12 @@ const DRUID_LEVEL_DATA = {
     "hubs": "The Auberdine / Astranaar, Darkshire",
     "zoneInstructions": "Pick up 'Smart Drinks' in Ratchet and 'Leaders of the Fang' in Darnassus. Run south to Darkshire and grab the flight path! Clear Razormane Quilboars along the road.",
     "talent": {
-      "name": "Feral Aggression",
+      "name": "Furor",
       "rank": "1/5",
       "tree": "feral",
-      "why": "Increases attack power reduction of Demoralizing Roar by 8%-40% and damage of Ferocious Bite by 3%-15%."
+      "why": "WoW Forever Feral Tier 1: Retains energy when shifting into Cat Form and grants Rage when shifting into Bear Form."
     },
-    "talentNote": "Feral Aggression (1/5) - FERAL Tree.",
+    "talentNote": "Furor (1/5) - FERAL Tree.",
     "trainerTrain": [],
     "trainerSkip": [],
     "rotation": [
@@ -318,12 +318,12 @@ const DRUID_LEVEL_DATA = {
     "hubs": "The Auberdine / Astranaar, Darkshire, Ratchet",
     "zoneInstructions": "MAJOR CLASS QUEST! Accept 'Trial of the Sea Lion' from Turak Runetotem in Darnassus. Teleport to Moonglade, then dive into the waters of Silverpine and the Barrens coast to recover the two halves of the Sea Lion Pendant! Learn Aquatic Form for 50% swim speed and infinite underwater breathing!",
     "talent": {
-      "name": "Feral Aggression",
+      "name": "Furor",
       "rank": "2/5",
       "tree": "feral",
-      "why": "Increases attack power reduction of Demoralizing Roar by 8%-40% and damage of Ferocious Bite by 3%-15%."
+      "why": "WoW Forever Feral Tier 1: Retains energy when shifting into Cat Form and grants Rage when shifting into Bear Form."
     },
-    "talentNote": "Feral Aggression (2/5) - FERAL Tree.",
+    "talentNote": "Furor (2/5) - FERAL Tree.",
     "trainerTrain": [
       "Aquatic Form (Quest)",
       "Hibernate (Rank 1)",
@@ -345,12 +345,12 @@ const DRUID_LEVEL_DATA = {
     "hubs": "The Auberdine / Astranaar, Darkshire, Ratchet",
     "zoneInstructions": "Assemble a group for Wailing Caverns. You can tank as Bear or heal as Caster! Defeat Lord Cobrahn, Lord Pythas, and Mutanus the Devourer. Aim for Crescent Staff and Kodo Hunter's Leggings!",
     "talent": {
-      "name": "Feral Aggression",
+      "name": "Furor",
       "rank": "3/5",
       "tree": "feral",
-      "why": "Increases attack power reduction of Demoralizing Roar by 8%-40% and damage of Ferocious Bite by 3%-15%."
+      "why": "WoW Forever Feral Tier 1: Retains energy when shifting into Cat Form and grants Rage when shifting into Bear Form."
     },
-    "talentNote": "Feral Aggression (3/5) - FERAL Tree.",
+    "talentNote": "Furor (3/5) - FERAL Tree.",
     "trainerTrain": [],
     "trainerSkip": [],
     "rotation": [
@@ -381,12 +381,12 @@ const DRUID_LEVEL_DATA = {
     "hubs": "The Auberdine / Astranaar, Darkshire, Ratchet",
     "zoneInstructions": "Train Faerie Fire (Rank 1). Cast Faerie Fire at 30 yards to pull mobs, reduce their armor, and prevent stealth! Hunt Bristleback Geomancers in southern Barrens.",
     "talent": {
-      "name": "Feral Aggression",
+      "name": "Furor",
       "rank": "4/5",
       "tree": "feral",
-      "why": "Increases attack power reduction of Demoralizing Roar by 8%-40% and damage of Ferocious Bite by 3%-15%."
+      "why": "WoW Forever Feral Tier 1: Retains energy when shifting into Cat Form and grants Rage when shifting into Bear Form."
     },
-    "talentNote": "Feral Aggression (4/5) - FERAL Tree.",
+    "talentNote": "Furor (4/5) - FERAL Tree.",
     "trainerTrain": [
       "Faerie Fire (Rank 1)",
       "Maul (Rank 2)",
@@ -407,12 +407,12 @@ const DRUID_LEVEL_DATA = {
     "hubs": "The Auberdine / Astranaar, Darkshire, Ratchet",
     "zoneInstructions": "Clear Bael'dun Digsite in the southwestern Barrens. Defeat Prospector Khazgorm and loot his digging tools. Save up silver for Level 20 Cat Form!",
     "talent": {
-      "name": "Feral Aggression",
+      "name": "Furor",
       "rank": "5/5",
       "tree": "feral",
-      "why": "Increases attack power reduction of Demoralizing Roar by 8%-40% and damage of Ferocious Bite by 3%-15%."
+      "why": "WoW Forever Feral Tier 1: Retains energy when shifting into Cat Form and grants Rage when shifting into Bear Form."
     },
-    "talentNote": "Feral Aggression (5/5) - FERAL Tree.",
+    "talentNote": "Furor (5/5) - FERAL Tree.",
     "trainerTrain": [],
     "trainerSkip": [],
     "rotation": [
@@ -431,7 +431,7 @@ const DRUID_LEVEL_DATA = {
       "name": "Feral Swiftness",
       "rank": "1/2",
       "tree": "feral",
-      "why": "Increases your movement speed by 15%/30% while in Cat Form outdoors. HUGE LEVELING MOBILITY!"
+      "why": "WoW Forever Feral Tier 2: Increases Cat and Travel Form movement speed by 15%/30% and increases Dodge by 2%/4%."
     },
     "talentNote": "Feral Swiftness (1/2) - FERAL Tree.",
     "trainerTrain": [
@@ -462,7 +462,7 @@ const DRUID_LEVEL_DATA = {
       "name": "Feral Swiftness",
       "rank": "2/2",
       "tree": "feral",
-      "why": "Increases your movement speed by 15%/30% while in Cat Form outdoors. HUGE LEVELING MOBILITY!"
+      "why": "WoW Forever Feral Tier 2: Increases Cat and Travel Form movement speed by 15%/30% and increases Dodge by 2%/4%."
     },
     "talentNote": "Feral Swiftness (2/2) - FERAL Tree.",
     "trainerTrain": [],
@@ -482,12 +482,12 @@ const DRUID_LEVEL_DATA = {
     "hubs": "Sun Rock Retreat, Splintertree Post",
     "zoneInstructions": "Quest throughout Ashenvale & Stonetalon Mountains operating from Sun Rock Retreat, Splintertree Post. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     "talent": {
-      "name": "Sharpened Claws",
-      "rank": "1/3",
+      "name": "Savage Fury",
+      "rank": "1/2",
       "tree": "feral",
-      "why": "Increases your critical strike chance while in Bear, Dire Bear, or Cat Form by 2%/4%/6%."
+      "why": "WoW Forever Feral Tier 3: Increases the damage caused by Claw, Rake, Maul, and Swipe by 10%/20%."
     },
-    "talentNote": "Sharpened Claws (1/3) - FERAL Tree.",
+    "talentNote": "Savage Fury (1/2) - FERAL Tree.",
     "trainerTrain": [
       "Rake (Rank 1)",
       "Moonfire (Rank 4)",
@@ -509,12 +509,12 @@ const DRUID_LEVEL_DATA = {
     "hubs": "Sun Rock Retreat, Splintertree Post",
     "zoneInstructions": "Quest throughout Ashenvale & Stonetalon Mountains operating from Sun Rock Retreat, Splintertree Post. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     "talent": {
-      "name": "Sharpened Claws",
-      "rank": "2/3",
+      "name": "Savage Fury",
+      "rank": "2/2",
       "tree": "feral",
-      "why": "Increases your critical strike chance while in Bear, Dire Bear, or Cat Form by 2%/4%/6%."
+      "why": "WoW Forever Feral Tier 3: Increases the damage caused by Claw, Rake, Maul, and Swipe by 10%/20%."
     },
-    "talentNote": "Sharpened Claws (2/3) - FERAL Tree.",
+    "talentNote": "Savage Fury (2/2) - FERAL Tree.",
     "trainerTrain": [],
     "trainerSkip": [],
     "rotation": [
@@ -532,12 +532,12 @@ const DRUID_LEVEL_DATA = {
     "hubs": "Sun Rock Retreat, Splintertree Post",
     "zoneInstructions": "Quest throughout Ashenvale & Stonetalon Mountains operating from Sun Rock Retreat, Splintertree Post. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     "talent": {
-      "name": "Sharpened Claws",
-      "rank": "3/3",
+      "name": "Shredding Attacks",
+      "rank": "1/2",
       "tree": "feral",
-      "why": "Increases your critical strike chance while in Bear, Dire Bear, or Cat Form by 2%/4%/6%."
+      "why": "WoW Forever Feral Tier 3: Reduces the Energy cost of Shred and Rage cost of Bear maneuvers."
     },
-    "talentNote": "Sharpened Claws (3/3) - FERAL Tree.",
+    "talentNote": "Shredding Attacks (1/2) - FERAL Tree.",
     "trainerTrain": [
       "Tiger's Fury (Rank 1)",
       "Bash (Rank 2)",
@@ -562,12 +562,12 @@ const DRUID_LEVEL_DATA = {
     "hubs": "Sun Rock Retreat, Splintertree Post",
     "zoneInstructions": "Quest throughout Ashenvale & Stonetalon Mountains operating from Sun Rock Retreat, Splintertree Post. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     "talent": {
-      "name": "Predatory Strikes",
-      "rank": "1/3",
+      "name": "Shredding Attacks",
+      "rank": "2/2",
       "tree": "feral",
-      "why": "Increases your melee attack power in Cat, Bear, and Dire Bear Forms by 50%/100%/150% of your level."
+      "why": "WoW Forever Feral Tier 3: Reduces the Energy cost of Shred and Rage cost of Bear maneuvers."
     },
-    "talentNote": "Predatory Strikes (1/3) - FERAL Tree.",
+    "talentNote": "Shredding Attacks (2/2) - FERAL Tree.",
     "trainerTrain": [],
     "trainerSkip": [],
     "rotation": [
@@ -586,11 +586,11 @@ const DRUID_LEVEL_DATA = {
     "zoneInstructions": "Farm Worgen and Undead in Duskwood (Darkshire) or finish Ashenvale quests around Astranaar. Keep slow high-DPS 2H staves equipped!",
     "talent": {
       "name": "Predatory Strikes",
-      "rank": "2/3",
+      "rank": "1/3",
       "tree": "feral",
-      "why": "Increases your melee attack power in Cat, Bear, and Dire Bear Forms by 50%/100%/150% of your level."
+      "why": "WoW Forever Feral Tier 4: Increases melee attack power in Cat, Bear, and Dire Bear Forms by 50%/100%/150% of your level."
     },
-    "talentNote": "Predatory Strikes (2/3) - FERAL Tree.",
+    "talentNote": "Predatory Strikes (1/3) - FERAL Tree.",
     "trainerTrain": [
       "Abolish Poison",
       "Maul (Rank 3)",
@@ -614,11 +614,11 @@ const DRUID_LEVEL_DATA = {
     "zoneInstructions": "Quest throughout Thousand Needles & Southern Barrens operating from Thalanaar / Shimmering Flats, Darkshire. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     "talent": {
       "name": "Predatory Strikes",
-      "rank": "3/3",
+      "rank": "2/3",
       "tree": "feral",
-      "why": "Increases your melee attack power in Cat, Bear, and Dire Bear Forms by 50%/100%/150% of your level."
+      "why": "WoW Forever Feral Tier 4: Increases melee attack power in Cat, Bear, and Dire Bear Forms by 50%/100%/150% of your level."
     },
-    "talentNote": "Predatory Strikes (3/3) - FERAL Tree.",
+    "talentNote": "Predatory Strikes (2/3) - FERAL Tree.",
     "trainerTrain": [],
     "trainerSkip": [],
     "rotation": [
@@ -636,12 +636,12 @@ const DRUID_LEVEL_DATA = {
     "hubs": "Thalanaar / Shimmering Flats, Darkshire",
     "zoneInstructions": "Quest throughout Thousand Needles & Southern Barrens operating from Thalanaar / Shimmering Flats, Darkshire. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     "talent": {
-      "name": "Blood Frenzy",
-      "rank": "1/2",
+      "name": "Predatory Strikes",
+      "rank": "3/3",
       "tree": "feral",
-      "why": "Your critical strikes from Cat Form abilities that add combo points have a 50%/100% chance to add an additional combo point."
+      "why": "WoW Forever Feral Tier 4: Increases melee attack power in Cat, Bear, and Dire Bear Forms by 50%/100%/150% of your level."
     },
-    "talentNote": "Blood Frenzy (1/2) - FERAL Tree.",
+    "talentNote": "Predatory Strikes (3/3) - FERAL Tree.",
     "trainerTrain": [
       "Claw (Rank 2)",
       "Cower (Rank 1)",
@@ -666,11 +666,11 @@ const DRUID_LEVEL_DATA = {
     "zoneInstructions": "Quest throughout Thousand Needles & Southern Barrens operating from Thalanaar / Shimmering Flats, Darkshire. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     "talent": {
       "name": "Blood Frenzy",
-      "rank": "2/2",
+      "rank": "1/2",
       "tree": "feral",
-      "why": "Your critical strikes from Cat Form abilities that add combo points have a 50%/100% chance to add an additional combo point."
+      "why": "WoW Forever Feral Tier 4: Enhances Bleed/critical combo point generation in Cat Form."
     },
-    "talentNote": "Blood Frenzy (2/2) - FERAL Tree.",
+    "talentNote": "Blood Frenzy (1/2) - FERAL Tree.",
     "trainerTrain": [],
     "trainerSkip": [],
     "rotation": [
@@ -696,12 +696,12 @@ const DRUID_LEVEL_DATA = {
     "hubs": "Thalanaar / Shimmering Flats, Darkshire",
     "zoneInstructions": "Quest throughout Thousand Needles & Southern Barrens operating from Thalanaar / Shimmering Flats, Darkshire. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     "talent": {
-      "name": "Faerie Fire (Feral)",
+      "name": "Leader of the Pack",
       "rank": "1/1",
       "tree": "feral",
-      "why": "Allows casting Faerie Fire in Cat and Bear Form! Reduces enemy armor and prevents stealth with ZERO mana cost!"
+      "why": "WoW Forever Feral Tier 5: Increases physical critical strike chance by 3% for your entire raid/party in Cat or Bear Form."
     },
-    "talentNote": "Faerie Fire (Feral) (1/1) - FERAL Tree.",
+    "talentNote": "Leader of the Pack (1/1) - FERAL Tree.",
     "trainerTrain": [
       "Travel Form (40% Speed!)",
       "Shred (Rank 1)",
@@ -725,12 +725,12 @@ const DRUID_LEVEL_DATA = {
     "hubs": "Mirage Raceway, Thalanaar / Shimmering Flats",
     "zoneInstructions": "Quest throughout Thousand Needles (Shimmering Flats) operating from Mirage Raceway, Thalanaar / Shimmering Flats. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     "talent": {
-      "name": "Savage Fury",
-      "rank": "1/2",
+      "name": "Blood Frenzy",
+      "rank": "2/2",
       "tree": "feral",
-      "why": "Increases the damage caused by your Claw, Rake, Maul, and Swipe abilities by 10%/20%."
+      "why": "WoW Forever Feral Tier 4: Enhances Bleed/critical combo point generation in Cat Form."
     },
-    "talentNote": "Savage Fury (1/2) - FERAL Tree.",
+    "talentNote": "Blood Frenzy (2/2) - FERAL Tree.",
     "trainerTrain": [],
     "trainerSkip": [],
     "rotation": [
@@ -748,12 +748,12 @@ const DRUID_LEVEL_DATA = {
     "hubs": "Mirage Raceway, Thalanaar / Shimmering Flats",
     "zoneInstructions": "Quest throughout Thousand Needles (Shimmering Flats) operating from Mirage Raceway, Thalanaar / Shimmering Flats. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     "talent": {
-      "name": "Savage Fury",
-      "rank": "2/2",
+      "name": "Sharpened Claws",
+      "rank": "1/3",
       "tree": "feral",
-      "why": "Increases the damage caused by your Claw, Rake, Maul, and Swipe abilities by 10%/20%."
+      "why": "WoW Forever Feral Tier 4: Increases your critical strike chance in Bear, Dire Bear, and Cat Form by 2%/4%/6%."
     },
-    "talentNote": "Savage Fury (2/2) - FERAL Tree.",
+    "talentNote": "Sharpened Claws (1/3) - FERAL Tree.",
     "trainerTrain": [
       "Ferocious Bite (Rank 1)",
       "Swipe (Rank 3)",
@@ -776,12 +776,12 @@ const DRUID_LEVEL_DATA = {
     "hubs": "Mirage Raceway, Thalanaar / Shimmering Flats",
     "zoneInstructions": "Quest throughout Thousand Needles (Shimmering Flats) operating from Mirage Raceway, Thalanaar / Shimmering Flats. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     "talent": {
-      "name": "Primal Fury",
-      "rank": "1/2",
+      "name": "Sharpened Claws",
+      "rank": "2/3",
       "tree": "feral",
-      "why": "Gives you a 50%/100% chance to gain an additional 5 Rage anytime you score a critical strike in Bear Form."
+      "why": "WoW Forever Feral Tier 4: Increases your critical strike chance in Bear, Dire Bear, and Cat Form by 2%/4%/6%."
     },
-    "talentNote": "Primal Fury (1/2) - FERAL Tree.",
+    "talentNote": "Sharpened Claws (2/3) - FERAL Tree.",
     "trainerTrain": [],
     "trainerSkip": [],
     "rotation": [
@@ -799,12 +799,12 @@ const DRUID_LEVEL_DATA = {
     "hubs": "Mirage Raceway, Thalanaar / Shimmering Flats",
     "zoneInstructions": "Quest throughout Thousand Needles (Shimmering Flats) operating from Mirage Raceway, Thalanaar / Shimmering Flats. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     "talent": {
-      "name": "Primal Fury",
-      "rank": "2/2",
+      "name": "Sharpened Claws",
+      "rank": "3/3",
       "tree": "feral",
-      "why": "Gives you a 50%/100% chance to gain an additional 5 Rage anytime you score a critical strike in Bear Form."
+      "why": "WoW Forever Feral Tier 4: Increases your critical strike chance in Bear, Dire Bear, and Cat Form by 2%/4%/6%."
     },
-    "talentNote": "Primal Fury (2/2) - FERAL Tree.",
+    "talentNote": "Sharpened Claws (3/3) - FERAL Tree.",
     "trainerTrain": [
       "Ravage (Rank 1)",
       "Maul (Rank 4)",
@@ -827,12 +827,12 @@ const DRUID_LEVEL_DATA = {
     "hubs": "Mirage Raceway, Thalanaar / Shimmering Flats",
     "zoneInstructions": "Quest throughout Thousand Needles (Shimmering Flats) operating from Mirage Raceway, Thalanaar / Shimmering Flats. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     "talent": {
-      "name": "Heart of the Wild",
+      "name": "Rend and Tear",
       "rank": "1/5",
       "tree": "feral",
-      "why": "WoW Forever: Increases Intellect by 4%-20%, Bear Form Stamina by 4%-20%, and Cat Form Strength by 2%-10% (scales in WoW Forever)."
+      "why": "WoW Forever Feral Tier 6: Increases damage done by your melee abilities against bleeding targets (synergizes with Rake/Rip)."
     },
-    "talentNote": "Heart of the Wild (1/5) - FERAL Tree.",
+    "talentNote": "Rend and Tear (1/5) - FERAL Tree.",
     "trainerTrain": [],
     "trainerSkip": [],
     "rotation": [
@@ -850,12 +850,12 @@ const DRUID_LEVEL_DATA = {
     "hubs": "Shadowprey Village, Rebel Camp / Booty Bay Base Camp",
     "zoneInstructions": "Quest throughout Desolace & Stranglethorn Vale operating from Shadowprey Village, Rebel Camp / Booty Bay Base Camp. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     "talent": {
-      "name": "Heart of the Wild",
+      "name": "Rend and Tear",
       "rank": "2/5",
       "tree": "feral",
-      "why": "WoW Forever: Increases Intellect by 4%-20%, Bear Form Stamina by 4%-20%, and Cat Form Strength by 2%-10% (scales in WoW Forever)."
+      "why": "WoW Forever Feral Tier 6: Increases damage done by your melee abilities against bleeding targets (synergizes with Rake/Rip)."
     },
-    "talentNote": "Heart of the Wild (2/5) - FERAL Tree.",
+    "talentNote": "Rend and Tear (2/5) - FERAL Tree.",
     "trainerTrain": [
       "Pounce (Rank 1)",
       "Rake (Rank 3)",
@@ -879,12 +879,12 @@ const DRUID_LEVEL_DATA = {
     "hubs": "Shadowprey Village, Rebel Camp / Booty Bay Base Camp",
     "zoneInstructions": "Quest throughout Desolace & Stranglethorn Vale operating from Shadowprey Village, Rebel Camp / Booty Bay Base Camp. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     "talent": {
-      "name": "Heart of the Wild",
+      "name": "Rend and Tear",
       "rank": "3/5",
       "tree": "feral",
-      "why": "WoW Forever: Increases Intellect by 4%-20%, Bear Form Stamina by 4%-20%, and Cat Form Strength by 2%-10% (scales in WoW Forever)."
+      "why": "WoW Forever Feral Tier 6: Increases damage done by your melee abilities against bleeding targets (synergizes with Rake/Rip)."
     },
-    "talentNote": "Heart of the Wild (3/5) - FERAL Tree.",
+    "talentNote": "Rend and Tear (3/5) - FERAL Tree.",
     "trainerTrain": [],
     "trainerSkip": [],
     "rotation": [
@@ -902,12 +902,12 @@ const DRUID_LEVEL_DATA = {
     "hubs": "Shadowprey Village, Rebel Camp / Booty Bay Base Camp",
     "zoneInstructions": "Quest throughout Desolace & Stranglethorn Vale operating from Shadowprey Village, Rebel Camp / Booty Bay Base Camp. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     "talent": {
-      "name": "Heart of the Wild",
+      "name": "Rend and Tear",
       "rank": "4/5",
       "tree": "feral",
-      "why": "WoW Forever: Increases Intellect by 4%-20%, Bear Form Stamina by 4%-20%, and Cat Form Strength by 2%-10% (scales in WoW Forever)."
+      "why": "WoW Forever Feral Tier 6: Increases damage done by your melee abilities against bleeding targets (synergizes with Rake/Rip)."
     },
-    "talentNote": "Heart of the Wild (4/5) - FERAL Tree.",
+    "talentNote": "Rend and Tear (4/5) - FERAL Tree.",
     "trainerTrain": [
       "Claw (Rank 3)",
       "Tiger's Fury (Rank 2)",
@@ -930,12 +930,12 @@ const DRUID_LEVEL_DATA = {
     "hubs": "Shadowprey Village, Rebel Camp / Booty Bay Base Camp",
     "zoneInstructions": "Quest throughout Desolace & Stranglethorn Vale operating from Shadowprey Village, Rebel Camp / Booty Bay Base Camp. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     "talent": {
-      "name": "Heart of the Wild",
+      "name": "Rend and Tear",
       "rank": "5/5",
       "tree": "feral",
-      "why": "WoW Forever: Increases Intellect by 4%-20%, Bear Form Stamina by 4%-20%, and Cat Form Strength by 2%-10% (scales in WoW Forever)."
+      "why": "WoW Forever Feral Tier 6: Increases damage done by your melee abilities against bleeding targets (synergizes with Rake/Rip)."
     },
-    "talentNote": "Heart of the Wild (5/5) - FERAL Tree.",
+    "talentNote": "Rend and Tear (5/5) - FERAL Tree.",
     "trainerTrain": [],
     "trainerSkip": [],
     "rotation": [
@@ -953,12 +953,12 @@ const DRUID_LEVEL_DATA = {
     "hubs": "Shadowprey Village, Rebel Camp / Booty Bay Base Camp",
     "zoneInstructions": "Quest throughout Desolace & Stranglethorn Vale operating from Shadowprey Village, Rebel Camp / Booty Bay Base Camp. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     "talent": {
-      "name": "Leader of the Pack",
+      "name": "Shifting Power",
       "rank": "1/1",
       "tree": "feral",
-      "why": "WoW Forever Feral Capstone: Increases physical critical strike chance by 3% for you and your raid/party while in Cat or Bear Form."
+      "why": "WoW Forever Feral Capstone (Tier 7): Converts spare mana directly into +40 Energy on an 8-second cooldown!"
     },
-    "talentNote": "Leader of the Pack (1/1) - FERAL Tree.",
+    "talentNote": "Shifting Power (1/1) - FERAL Tree.",
     "trainerTrain": [
       "Dire Bear Form",
       "Ferocious Bite (Rank 2)",
@@ -982,12 +982,12 @@ const DRUID_LEVEL_DATA = {
     "hubs": "Gadgetzan, Feathermoon Stronghold",
     "zoneInstructions": "Quest throughout Tanaris & Feralas operating from Gadgetzan, Feathermoon Stronghold. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     "talent": {
-      "name": "Furor",
-      "rank": "1/5",
-      "tree": "restoration",
-      "why": "Gives you a 20%-100% chance to gain 10 Rage when shifting into Bear Form, or 40 Energy when shifting into Cat Form!"
+      "name": "Faerie Fire (Feral)",
+      "rank": "1/1",
+      "tree": "feral",
+      "why": "WoW Forever Feral: Reduces enemy armor and prevents stealth in Cat/Bear Form with zero mana cost."
     },
-    "talentNote": "Furor (1/5) - RESTORATION Tree.",
+    "talentNote": "Faerie Fire (Feral) (1/1) - FERAL Tree.",
     "trainerTrain": [],
     "trainerSkip": [],
     "rotation": [
@@ -1005,12 +1005,12 @@ const DRUID_LEVEL_DATA = {
     "hubs": "Gadgetzan, Feathermoon Stronghold",
     "zoneInstructions": "Quest throughout Tanaris & Feralas operating from Gadgetzan, Feathermoon Stronghold. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     "talent": {
-      "name": "Furor",
-      "rank": "2/5",
+      "name": "Naturalist",
+      "rank": "1/5",
       "tree": "restoration",
-      "why": "Gives you a 20%-100% chance to gain 10 Rage when shifting into Bear Form, or 40 Energy when shifting into Cat Form!"
+      "why": "WoW Forever Restoration Tier 1: Reduces Healing Touch cast time and increases physical damage dealt in all forms by 2%-10%."
     },
-    "talentNote": "Furor (2/5) - RESTORATION Tree.",
+    "talentNote": "Naturalist (1/5) - RESTORATION Tree.",
     "trainerTrain": [
       "Maul (Rank 5)",
       "Shred (Rank 2)",
@@ -1034,12 +1034,12 @@ const DRUID_LEVEL_DATA = {
     "hubs": "Gadgetzan, Feathermoon Stronghold",
     "zoneInstructions": "Quest throughout Tanaris & Feralas operating from Gadgetzan, Feathermoon Stronghold. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     "talent": {
-      "name": "Furor",
-      "rank": "3/5",
+      "name": "Naturalist",
+      "rank": "2/5",
       "tree": "restoration",
-      "why": "Gives you a 20%-100% chance to gain 10 Rage when shifting into Bear Form, or 40 Energy when shifting into Cat Form!"
+      "why": "WoW Forever Restoration Tier 1: Reduces Healing Touch cast time and increases physical damage dealt in all forms by 2%-10%."
     },
-    "talentNote": "Furor (3/5) - RESTORATION Tree.",
+    "talentNote": "Naturalist (2/5) - RESTORATION Tree.",
     "trainerTrain": [],
     "trainerSkip": [],
     "rotation": [
@@ -1057,12 +1057,12 @@ const DRUID_LEVEL_DATA = {
     "hubs": "Gadgetzan, Feathermoon Stronghold",
     "zoneInstructions": "Quest throughout Tanaris & Feralas operating from Gadgetzan, Feathermoon Stronghold. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     "talent": {
-      "name": "Furor",
-      "rank": "4/5",
+      "name": "Naturalist",
+      "rank": "3/5",
       "tree": "restoration",
-      "why": "Gives you a 20%-100% chance to gain 10 Rage when shifting into Bear Form, or 40 Energy when shifting into Cat Form!"
+      "why": "WoW Forever Restoration Tier 1: Reduces Healing Touch cast time and increases physical damage dealt in all forms by 2%-10%."
     },
-    "talentNote": "Furor (4/5) - RESTORATION Tree.",
+    "talentNote": "Naturalist (3/5) - RESTORATION Tree.",
     "trainerTrain": [
       "Barkskin",
       "Rake (Rank 4)",
@@ -1086,12 +1086,12 @@ const DRUID_LEVEL_DATA = {
     "hubs": "Gadgetzan, Feathermoon Stronghold",
     "zoneInstructions": "Quest throughout Tanaris & Feralas operating from Gadgetzan, Feathermoon Stronghold. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     "talent": {
-      "name": "Furor",
-      "rank": "5/5",
+      "name": "Naturalist",
+      "rank": "4/5",
       "tree": "restoration",
-      "why": "Gives you a 20%-100% chance to gain 10 Rage when shifting into Bear Form, or 40 Energy when shifting into Cat Form!"
+      "why": "WoW Forever Restoration Tier 1: Reduces Healing Touch cast time and increases physical damage dealt in all forms by 2%-10%."
     },
-    "talentNote": "Furor (5/5) - RESTORATION Tree.",
+    "talentNote": "Naturalist (4/5) - RESTORATION Tree.",
     "trainerTrain": [],
     "trainerSkip": [],
     "rotation": [
@@ -1117,12 +1117,12 @@ const DRUID_LEVEL_DATA = {
     "hubs": "Aerie Peak, Feathermoon Stronghold",
     "zoneInstructions": "Quest throughout The Hinterlands & Feralas operating from Aerie Peak, Feathermoon Stronghold. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     "talent": {
-      "name": "Nature's Grasp",
-      "rank": "1/1",
-      "tree": "balance",
-      "why": "While active, any enemy striking you has a 35% chance to be afflicted by Entangling Roots. Emergency peel tool!"
+      "name": "Naturalist",
+      "rank": "5/5",
+      "tree": "restoration",
+      "why": "WoW Forever Restoration Tier 1: Reduces Healing Touch cast time and increases physical damage dealt in all forms by 2%-10%."
     },
-    "talentNote": "Nature's Grasp (1/1) - BALANCE Tree.",
+    "talentNote": "Naturalist (5/5) - RESTORATION Tree.",
     "trainerTrain": [
       "Ravage (Rank 2)",
       "Cower (Rank 3)",
@@ -1144,12 +1144,12 @@ const DRUID_LEVEL_DATA = {
     "hubs": "Aerie Peak, Feathermoon Stronghold",
     "zoneInstructions": "Quest throughout The Hinterlands & Feralas operating from Aerie Peak, Feathermoon Stronghold. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     "talent": {
-      "name": "Improved Nature's Grasp",
-      "rank": "1/4",
-      "tree": "balance",
-      "why": "Increases the chance for your Nature's Grasp to entangle an enemy by 15%-65%."
+      "name": "Heart of the Wild",
+      "rank": "1/5",
+      "tree": "restoration",
+      "why": "WoW Forever Restoration Tier 2: Boosts Intellect, Bear Form Stamina, and Cat Form Strength (+2%-10%)."
     },
-    "talentNote": "Improved Nature's Grasp (1/4) - BALANCE Tree.",
+    "talentNote": "Heart of the Wild (1/5) - RESTORATION Tree.",
     "trainerTrain": [],
     "trainerSkip": [],
     "rotation": [
@@ -1167,12 +1167,12 @@ const DRUID_LEVEL_DATA = {
     "hubs": "Aerie Peak, Feathermoon Stronghold",
     "zoneInstructions": "Quest throughout The Hinterlands & Feralas operating from Aerie Peak, Feathermoon Stronghold. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     "talent": {
-      "name": "Improved Nature's Grasp",
-      "rank": "2/4",
-      "tree": "balance",
-      "why": "Increases the chance for your Nature's Grasp to entangle an enemy by 15%-65%."
+      "name": "Heart of the Wild",
+      "rank": "2/5",
+      "tree": "restoration",
+      "why": "WoW Forever Restoration Tier 2: Boosts Intellect, Bear Form Stamina, and Cat Form Strength (+2%-10%)."
     },
-    "talentNote": "Improved Nature's Grasp (2/4) - BALANCE Tree.",
+    "talentNote": "Heart of the Wild (2/5) - RESTORATION Tree.",
     "trainerTrain": [
       "Claw (Rank 4)",
       "Ferocious Bite (Rank 3)",
@@ -1196,12 +1196,12 @@ const DRUID_LEVEL_DATA = {
     "hubs": "Aerie Peak, Feathermoon Stronghold",
     "zoneInstructions": "Quest throughout The Hinterlands & Feralas operating from Aerie Peak, Feathermoon Stronghold. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     "talent": {
-      "name": "Improved Nature's Grasp",
-      "rank": "3/4",
-      "tree": "balance",
-      "why": "Increases the chance for your Nature's Grasp to entangle an enemy by 15%-65%."
+      "name": "Heart of the Wild",
+      "rank": "3/5",
+      "tree": "restoration",
+      "why": "WoW Forever Restoration Tier 2: Boosts Intellect, Bear Form Stamina, and Cat Form Strength (+2%-10%)."
     },
-    "talentNote": "Improved Nature's Grasp (3/4) - BALANCE Tree.",
+    "talentNote": "Heart of the Wild (3/5) - RESTORATION Tree.",
     "trainerTrain": [],
     "trainerSkip": [],
     "rotation": [
@@ -1219,12 +1219,12 @@ const DRUID_LEVEL_DATA = {
     "hubs": "Aerie Peak, Feathermoon Stronghold",
     "zoneInstructions": "Quest throughout The Hinterlands & Feralas operating from Aerie Peak, Feathermoon Stronghold. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     "talent": {
-      "name": "Improved Nature's Grasp",
-      "rank": "4/4",
-      "tree": "balance",
-      "why": "Increases the chance for your Nature's Grasp to entangle an enemy by 15%-65%."
+      "name": "Heart of the Wild",
+      "rank": "4/5",
+      "tree": "restoration",
+      "why": "WoW Forever Restoration Tier 2: Boosts Intellect, Bear Form Stamina, and Cat Form Strength (+2%-10%)."
     },
-    "talentNote": "Improved Nature's Grasp (4/4) - BALANCE Tree.",
+    "talentNote": "Heart of the Wild (4/5) - RESTORATION Tree.",
     "trainerTrain": [
       "Maul (Rank 6)",
       "Shred (Rank 3)",
@@ -1247,12 +1247,12 @@ const DRUID_LEVEL_DATA = {
     "hubs": "Marshal's Refuge, Bloodvenom Post",
     "zoneInstructions": "Quest throughout Un'Goro Crater & Felwood operating from Marshal's Refuge, Bloodvenom Post. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     "talent": {
-      "name": "Natural Weapons",
-      "rank": "1/5",
-      "tree": "balance",
-      "why": "Increases the damage you deal with physical attacks in all forms by 2%-10%!"
+      "name": "Heart of the Wild",
+      "rank": "5/5",
+      "tree": "restoration",
+      "why": "WoW Forever Restoration Tier 2: Boosts Intellect, Bear Form Stamina, and Cat Form Strength (+2%-10%)."
     },
-    "talentNote": "Natural Weapons (1/5) - BALANCE Tree.",
+    "talentNote": "Heart of the Wild (5/5) - RESTORATION Tree.",
     "trainerTrain": [],
     "trainerSkip": [],
     "rotation": [
@@ -1270,12 +1270,12 @@ const DRUID_LEVEL_DATA = {
     "hubs": "Marshal's Refuge, Bloodvenom Post",
     "zoneInstructions": "Quest throughout Un'Goro Crater & Felwood operating from Marshal's Refuge, Bloodvenom Post. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     "talent": {
-      "name": "Natural Weapons",
-      "rank": "2/5",
+      "name": "Nature's Grasp",
+      "rank": "1/1",
       "tree": "balance",
-      "why": "Increases the damage you deal with physical attacks in all forms by 2%-10%!"
+      "why": "WoW Forever Balance Tier 1: Causes attackers to become afflicted by Entangling Roots."
     },
-    "talentNote": "Natural Weapons (2/5) - BALANCE Tree.",
+    "talentNote": "Nature's Grasp (1/1) - BALANCE Tree.",
     "trainerTrain": [
       "Rake (Rank 5)",
       "Bash (Rank 4)",
@@ -1297,12 +1297,12 @@ const DRUID_LEVEL_DATA = {
     "hubs": "Marshal's Refuge, Bloodvenom Post",
     "zoneInstructions": "Quest throughout Un'Goro Crater & Felwood operating from Marshal's Refuge, Bloodvenom Post. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     "talent": {
-      "name": "Natural Weapons",
-      "rank": "3/5",
+      "name": "Improved Nature's Grasp",
+      "rank": "1/4",
       "tree": "balance",
-      "why": "Increases the damage you deal with physical attacks in all forms by 2%-10%!"
+      "why": "WoW Forever Balance Tier 1: Increases Nature's Grasp trigger chance by 15%-65%."
     },
-    "talentNote": "Natural Weapons (3/5) - BALANCE Tree.",
+    "talentNote": "Improved Nature's Grasp (1/4) - BALANCE Tree.",
     "trainerTrain": [],
     "trainerSkip": [],
     "rotation": [
@@ -1320,12 +1320,12 @@ const DRUID_LEVEL_DATA = {
     "hubs": "Marshal's Refuge, Bloodvenom Post",
     "zoneInstructions": "Quest throughout Un'Goro Crater & Felwood operating from Marshal's Refuge, Bloodvenom Post. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     "talent": {
-      "name": "Natural Weapons",
-      "rank": "4/5",
+      "name": "Improved Nature's Grasp",
+      "rank": "2/4",
       "tree": "balance",
-      "why": "Increases the damage you deal with physical attacks in all forms by 2%-10%!"
+      "why": "WoW Forever Balance Tier 1: Increases Nature's Grasp trigger chance by 15%-65%."
     },
-    "talentNote": "Natural Weapons (4/5) - BALANCE Tree.",
+    "talentNote": "Improved Nature's Grasp (2/4) - BALANCE Tree.",
     "trainerTrain": [
       "Demoralizing Roar (Rank 6)",
       "Swipe (Rank 5)",
@@ -1348,12 +1348,12 @@ const DRUID_LEVEL_DATA = {
     "hubs": "Marshal's Refuge, Bloodvenom Post",
     "zoneInstructions": "Quest throughout Un'Goro Crater & Felwood operating from Marshal's Refuge, Bloodvenom Post. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     "talent": {
-      "name": "Natural Weapons",
-      "rank": "5/5",
+      "name": "Improved Nature's Grasp",
+      "rank": "3/4",
       "tree": "balance",
-      "why": "Increases the damage you deal with physical attacks in all forms by 2%-10%!"
+      "why": "WoW Forever Balance Tier 1: Increases Nature's Grasp trigger chance by 15%-65%."
     },
-    "talentNote": "Natural Weapons (5/5) - BALANCE Tree.",
+    "talentNote": "Improved Nature's Grasp (3/4) - BALANCE Tree.",
     "trainerTrain": [],
     "trainerSkip": [],
     "rotation": [
@@ -1371,12 +1371,12 @@ const DRUID_LEVEL_DATA = {
     "hubs": "Everlook, Brill, Light's Hope Chapel",
     "zoneInstructions": "Quest throughout Winterspring & Western/Eastern Plaguelands operating from Everlook, Brill, Light's Hope Chapel. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     "talent": {
-      "name": "Natural Shapeshifter",
-      "rank": "1/3",
+      "name": "Improved Nature's Grasp",
+      "rank": "4/4",
       "tree": "balance",
-      "why": "Reduces the mana cost of all shapeshifting by 10%-30% for smoother powershifting."
+      "why": "WoW Forever Balance Tier 1: Increases Nature's Grasp trigger chance by 15%-65%."
     },
-    "talentNote": "Natural Shapeshifter (1/3) - BALANCE Tree.",
+    "talentNote": "Improved Nature's Grasp (4/4) - BALANCE Tree.",
     "trainerTrain": [
       "Ferocious Bite (Rank 4)",
       "Ravage (Rank 3)",
@@ -1399,12 +1399,12 @@ const DRUID_LEVEL_DATA = {
     "hubs": "Everlook, Brill, Light's Hope Chapel",
     "zoneInstructions": "Quest throughout Winterspring & Western/Eastern Plaguelands operating from Everlook, Brill, Light's Hope Chapel. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     "talent": {
-      "name": "Natural Shapeshifter",
-      "rank": "2/3",
+      "name": "Natural Weapons",
+      "rank": "1/5",
       "tree": "balance",
-      "why": "Reduces the mana cost of all shapeshifting by 10%-30% for smoother powershifting."
+      "why": "WoW Forever Balance Tier 2: Increases physical attack damage in all forms by 2%-10%."
     },
-    "talentNote": "Natural Shapeshifter (2/3) - BALANCE Tree.",
+    "talentNote": "Natural Weapons (1/5) - BALANCE Tree.",
     "trainerTrain": [],
     "trainerSkip": [],
     "rotation": [
@@ -1422,12 +1422,12 @@ const DRUID_LEVEL_DATA = {
     "hubs": "Everlook, Brill, Light's Hope Chapel",
     "zoneInstructions": "Quest throughout Winterspring & Western/Eastern Plaguelands operating from Everlook, Brill, Light's Hope Chapel. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     "talent": {
-      "name": "Natural Shapeshifter",
-      "rank": "3/3",
+      "name": "Natural Weapons",
+      "rank": "2/5",
       "tree": "balance",
-      "why": "Reduces the mana cost of all shapeshifting by 10%-30% for smoother powershifting."
+      "why": "WoW Forever Balance Tier 2: Increases physical attack damage in all forms by 2%-10%."
     },
-    "talentNote": "Natural Shapeshifter (3/3) - BALANCE Tree.",
+    "talentNote": "Natural Weapons (2/5) - BALANCE Tree.",
     "trainerTrain": [
       "Claw (Rank 5)",
       "Shred (Rank 4)",
@@ -1451,12 +1451,12 @@ const DRUID_LEVEL_DATA = {
     "hubs": "Everlook, Brill, Light's Hope Chapel",
     "zoneInstructions": "Quest throughout Winterspring & Western/Eastern Plaguelands operating from Everlook, Brill, Light's Hope Chapel. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     "talent": {
-      "name": "Thick Hide",
-      "rank": "1/5",
-      "tree": "feral",
-      "why": "Increases your Armor contribution from cloth and leather items by 2%-10%."
+      "name": "Natural Weapons",
+      "rank": "3/5",
+      "tree": "balance",
+      "why": "WoW Forever Balance Tier 2: Increases physical attack damage in all forms by 2%-10%."
     },
-    "talentNote": "Thick Hide (1/5) - FERAL Tree.",
+    "talentNote": "Natural Weapons (3/5) - BALANCE Tree.",
     "trainerTrain": [],
     "trainerSkip": [],
     "rotation": [
@@ -1474,12 +1474,12 @@ const DRUID_LEVEL_DATA = {
     "hubs": "Everlook, Brill, Light's Hope Chapel",
     "zoneInstructions": "Quest throughout Winterspring & Western/Eastern Plaguelands operating from Everlook, Brill, Light's Hope Chapel. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     "talent": {
-      "name": "Thick Hide",
-      "rank": "2/5",
-      "tree": "feral",
-      "why": "Increases your Armor contribution from cloth and leather items by 2%-10%."
+      "name": "Natural Weapons",
+      "rank": "4/5",
+      "tree": "balance",
+      "why": "WoW Forever Balance Tier 2: Increases physical attack damage in all forms by 2%-10%."
     },
-    "talentNote": "Thick Hide (2/5) - FERAL Tree.",
+    "talentNote": "Natural Weapons (4/5) - BALANCE Tree.",
     "trainerTrain": [
       "Ferocious Bite (Rank 5)",
       "Rake (Rank 6)",
@@ -1506,119 +1506,119 @@ const DRUID_TALENTS_CONFIG = [
     "name": "Ferocity",
     "max": 5,
     "tree": "feral",
-    "desc": "Reduces the Rage cost of Maul and Swipe by 1-5, and the Energy cost of Claw and Rake by 1-5."
+    "desc": "WoW Forever Feral Tier 1: Reduces the Rage/Energy cost of Maul, Primal Bite, Swipe, Claw, and Rake by 1-5."
   },
   {
-    "id": "feral_aggression",
-    "name": "Feral Aggression",
+    "id": "furor",
+    "name": "Furor",
     "max": 5,
     "tree": "feral",
-    "desc": "Increases attack power reduction of Demoralizing Roar by 8%-40% and damage of Ferocious Bite by 3%-15%."
+    "desc": "WoW Forever Feral Tier 1: Retains energy when shifting into Cat Form and grants Rage when shifting into Bear Form."
   },
   {
     "id": "feral_swiftness",
     "name": "Feral Swiftness",
     "max": 2,
     "tree": "feral",
-    "desc": "Increases your movement speed by 15%/30% while in Cat Form outdoors. HUGE LEVELING MOBILITY!"
-  },
-  {
-    "id": "sharpened_claws",
-    "name": "Sharpened Claws",
-    "max": 3,
-    "tree": "feral",
-    "desc": "Increases your critical strike chance while in Bear, Dire Bear, or Cat Form by 2%/4%/6%."
-  },
-  {
-    "id": "predatory_strikes",
-    "name": "Predatory Strikes",
-    "max": 3,
-    "tree": "feral",
-    "desc": "Increases your melee attack power in Cat, Bear, and Dire Bear Forms by 50%/100%/150% of your level."
-  },
-  {
-    "id": "blood_frenzy",
-    "name": "Blood Frenzy",
-    "max": 2,
-    "tree": "feral",
-    "desc": "Your critical strikes from Cat Form abilities that add combo points have a 50%/100% chance to add an additional combo point."
-  },
-  {
-    "id": "faerie_fire_feral",
-    "name": "Faerie Fire (Feral)",
-    "max": 1,
-    "tree": "feral",
-    "desc": "Allows casting Faerie Fire in Cat and Bear Form! Reduces enemy armor and prevents stealth with ZERO mana cost!"
-  },
-  {
-    "id": "heart_of_the_wild",
-    "name": "Heart of the Wild",
-    "max": 5,
-    "tree": "feral",
-    "desc": "WoW Forever: Increases Intellect by 4%-20%, Bear Form Stamina by 4%-20%, and Cat Form Strength by 2%-10% (scales in WoW Forever)."
-  },
-  {
-    "id": "leader_of_the_pack",
-    "name": "Leader of the Pack",
-    "max": 1,
-    "tree": "feral",
-    "desc": "WoW Forever Feral Capstone: Increases physical critical strike chance by 3% for you and your raid/party while in Cat or Bear Form."
-  },
-  {
-    "id": "furor",
-    "name": "Furor",
-    "max": 5,
-    "tree": "restoration",
-    "desc": "Gives you a 20%-100% chance to gain 10 Rage when shifting into Bear Form, or 40 Energy when shifting into Cat Form!"
-  },
-  {
-    "id": "nature_grasp",
-    "name": "Nature's Grasp",
-    "max": 1,
-    "tree": "balance",
-    "desc": "While active, any enemy striking you has a 35% chance to be afflicted by Entangling Roots. Emergency peel tool!"
-  },
-  {
-    "id": "thick_hide",
-    "name": "Thick Hide",
-    "max": 5,
-    "tree": "feral",
-    "desc": "Increases your Armor contribution from cloth and leather items by 2%-10%."
+    "desc": "WoW Forever Feral Tier 2: Increases Cat and Travel Form movement speed by 15%/30% and increases Dodge by 2%/4%."
   },
   {
     "id": "savage_fury",
     "name": "Savage Fury",
     "max": 2,
     "tree": "feral",
-    "desc": "Increases the damage caused by your Claw, Rake, Maul, and Swipe abilities by 10%/20%."
+    "desc": "WoW Forever Feral Tier 3: Increases the damage caused by Claw, Rake, Maul, and Swipe by 10%/20%."
   },
   {
-    "id": "primal_fury",
-    "name": "Primal Fury",
+    "id": "shredding_attacks",
+    "name": "Shredding Attacks",
     "max": 2,
     "tree": "feral",
-    "desc": "Gives you a 50%/100% chance to gain an additional 5 Rage anytime you score a critical strike in Bear Form."
+    "desc": "WoW Forever Feral Tier 3: Reduces the Energy cost of Shred and Rage cost of Bear maneuvers."
+  },
+  {
+    "id": "predatory_strikes",
+    "name": "Predatory Strikes",
+    "max": 3,
+    "tree": "feral",
+    "desc": "WoW Forever Feral Tier 4: Increases melee attack power in Cat, Bear, and Dire Bear Forms by 50%/100%/150% of your level."
+  },
+  {
+    "id": "blood_frenzy",
+    "name": "Blood Frenzy",
+    "max": 2,
+    "tree": "feral",
+    "desc": "WoW Forever Feral Tier 4: Enhances Bleed/critical combo point generation in Cat Form."
+  },
+  {
+    "id": "sharpened_claws",
+    "name": "Sharpened Claws",
+    "max": 3,
+    "tree": "feral",
+    "desc": "WoW Forever Feral Tier 4: Increases your critical strike chance in Bear, Dire Bear, and Cat Form by 2%/4%/6%."
+  },
+  {
+    "id": "leader_of_the_pack",
+    "name": "Leader of the Pack",
+    "max": 1,
+    "tree": "feral",
+    "desc": "WoW Forever Feral Tier 5: Increases physical critical strike chance by 3% for your entire raid/party in Cat or Bear Form."
+  },
+  {
+    "id": "faerie_fire_feral",
+    "name": "Faerie Fire (Feral)",
+    "max": 1,
+    "tree": "feral",
+    "desc": "WoW Forever Feral: Reduces enemy armor and prevents stealth in Cat/Bear Form with zero mana cost."
+  },
+  {
+    "id": "rend_and_tear",
+    "name": "Rend and Tear",
+    "max": 5,
+    "tree": "feral",
+    "desc": "WoW Forever Feral Tier 6: Increases damage done by your melee abilities against bleeding targets (synergizes with Rake/Rip)."
+  },
+  {
+    "id": "shifting_power",
+    "name": "Shifting Power",
+    "max": 1,
+    "tree": "feral",
+    "desc": "WoW Forever Feral Capstone (Tier 7): Converts spare mana directly into +40 Energy on an 8-second cooldown!"
+  },
+  {
+    "id": "naturalist",
+    "name": "Naturalist",
+    "max": 5,
+    "tree": "restoration",
+    "desc": "WoW Forever Restoration Tier 1: Reduces Healing Touch cast time and increases physical damage dealt in all forms by 2%-10%."
+  },
+  {
+    "id": "heart_of_the_wild",
+    "name": "Heart of the Wild",
+    "max": 5,
+    "tree": "restoration",
+    "desc": "WoW Forever Restoration Tier 2: Boosts Intellect, Bear Form Stamina, and Cat Form Strength (+2%-10%)."
+  },
+  {
+    "id": "nature_grasp",
+    "name": "Nature's Grasp",
+    "max": 1,
+    "tree": "balance",
+    "desc": "WoW Forever Balance Tier 1: Causes attackers to become afflicted by Entangling Roots."
   },
   {
     "id": "improved_natures_grasp",
     "name": "Improved Nature's Grasp",
     "max": 4,
     "tree": "balance",
-    "desc": "Increases the chance for your Nature's Grasp to entangle an enemy by 15%-65%."
+    "desc": "WoW Forever Balance Tier 1: Increases Nature's Grasp trigger chance by 15%-65%."
   },
   {
     "id": "natural_weapons",
     "name": "Natural Weapons",
     "max": 5,
     "tree": "balance",
-    "desc": "Increases the damage you deal with physical attacks in all forms by 2%-10%!"
-  },
-  {
-    "id": "natural_shapeshifter",
-    "name": "Natural Shapeshifter",
-    "max": 3,
-    "tree": "balance",
-    "desc": "Reduces the mana cost of all shapeshifting by 10%-30% for smoother powershifting."
+    "desc": "WoW Forever Balance Tier 2: Increases physical attack damage in all forms by 2%-10%."
   }
 ];
 
@@ -1628,37 +1628,43 @@ const DRUID_TALENT_ORDER = [
   "ferocity",
   "ferocity",
   "ferocity",
-  "feral_aggression",
-  "feral_aggression",
-  "feral_aggression",
-  "feral_aggression",
-  "feral_aggression",
+  "furor",
+  "furor",
+  "furor",
+  "furor",
+  "furor",
   "feral_swiftness",
   "feral_swiftness",
-  "sharpened_claws",
-  "sharpened_claws",
-  "sharpened_claws",
+  "savage_fury",
+  "savage_fury",
+  "shredding_attacks",
+  "shredding_attacks",
   "predatory_strikes",
   "predatory_strikes",
   "predatory_strikes",
   "blood_frenzy",
-  "blood_frenzy",
-  "faerie_fire_feral",
-  "savage_fury",
-  "savage_fury",
-  "primal_fury",
-  "primal_fury",
-  "heart_of_the_wild",
-  "heart_of_the_wild",
-  "heart_of_the_wild",
-  "heart_of_the_wild",
-  "heart_of_the_wild",
   "leader_of_the_pack",
-  "furor",
-  "furor",
-  "furor",
-  "furor",
-  "furor",
+  "blood_frenzy",
+  "sharpened_claws",
+  "sharpened_claws",
+  "sharpened_claws",
+  "rend_and_tear",
+  "rend_and_tear",
+  "rend_and_tear",
+  "rend_and_tear",
+  "rend_and_tear",
+  "shifting_power",
+  "faerie_fire_feral",
+  "naturalist",
+  "naturalist",
+  "naturalist",
+  "naturalist",
+  "naturalist",
+  "heart_of_the_wild",
+  "heart_of_the_wild",
+  "heart_of_the_wild",
+  "heart_of_the_wild",
+  "heart_of_the_wild",
   "nature_grasp",
   "improved_natures_grasp",
   "improved_natures_grasp",
@@ -1667,13 +1673,7 @@ const DRUID_TALENT_ORDER = [
   "natural_weapons",
   "natural_weapons",
   "natural_weapons",
-  "natural_weapons",
-  "natural_weapons",
-  "natural_shapeshifter",
-  "natural_shapeshifter",
-  "natural_shapeshifter",
-  "thick_hide",
-  "thick_hide"
+  "natural_weapons"
 ];
 
 const DRUID_GEAR_PRESETS = {
