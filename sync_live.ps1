@@ -215,9 +215,12 @@ try {
     Write-Host "[$(Get-Date -Format 'HH:mm:ss')] [!] Gist PATCH returned $($_.Exception.Message) — pushing directly via git..." -ForegroundColor Yellow
     try {
         Push-Location $ScriptDir
+        git rebase --abort 2>$null
+        git fetch origin main --quiet 2>$null
+        git reset --hard origin/main --quiet 2>$null
+        [System.IO.File]::WriteAllText((Join-Path $ScriptDir "synced_character.json"), $jsonOut, (New-Object System.Text.UTF8Encoding $false))
         git add synced_character.json 2>$null
         git commit -m "Live character sync from Computer B" 2>$null
-        git pull --rebase origin main --quiet 2>$null
         git push origin main --quiet 2>$null
         if ($LASTEXITCODE -eq 0) {
             $newState | ConvertTo-Json | Set-Content -Path $StateFile -Encoding UTF8
