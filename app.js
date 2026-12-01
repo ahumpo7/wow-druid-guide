@@ -71,10 +71,9 @@ const ROGUE_CHECKLIST = [
   { id: "r11", text: "Level 35: Max 5/5 Hack and Slash (extra swings with Swords/Axes, crit with Daggers, armor pen with Maces)" },
   { id: "r12", text: "Level 40: Unlock ADRENALINE RUSH (100% increased energy regen) & buy Level 40 Mount!" },
   { id: "r13", text: "Level 45: Complete 'Corruption of Earth and Seed' in Maraudon for the legendary THRASH BLADE" },
-  { id: "r14", text: "Level 51: Unlock Relentless Strikes (100% 25-energy refund on 5-point finishers)" }
-];
-  { id: "r16", text: "Level 57: Complete Scholomance quest for MIRAH'S SONG (BiS off-hand sword)" },
-  { id: "r17", text: "Level 60: Complete Devilsaur 2-piece set (+2% Hit, +74 AP) & step into Molten Core!" }
+  { id: "r14", text: "Level 51: Unlock Relentless Strikes (100% 25-energy refund on 5-point finishers)" },
+  { id: "r15", text: "Level 57: Complete Scholomance quest for MIRAH'S SONG (BiS off-hand sword)" },
+  { id: "r16", text: "Level 60: Complete Devilsaur 2-piece set (+2% Hit, +74 AP) & step into Molten Core!" }
 ];
 
 // Gear Presets for Armor Mockup (Warlock & Rogue)
