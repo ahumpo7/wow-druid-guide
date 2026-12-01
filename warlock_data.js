@@ -612,7 +612,7 @@ const WARLOCK_LEVEL_DATA = {
     "title": "NIGHTFALL (2/2) & Gravestone Scepter Prep",
     "zone": "Duskwood (Darkshire) & Ashenvale (Astranaar)",
     "zoneRange": "25-30",
-    "hubs": "Thalanaar / Shimmering Flats, Astranaar",
+    "hubs": "Darkshire, Astranaar",
     "zoneInstructions": "Max out Nightfall to 2/2 (4% proc chance per tick). With Corruption and Drain Life ticking simultaneously, Nightfall procs frequently! Pick up 'Blackfathom Villainy' for Blackfathom Deeps—the quest reward is the legendary GRAVESTONE SCEPTER (29.0 DPS Shadow Wand!).",
     "talent": {
       "name": "Nightfall",
@@ -644,8 +644,8 @@ const WARLOCK_LEVEL_DATA = {
     "title": "Grim Reach (1/2) & Shimmering Flats Entrance",
     "zone": "Duskwood (Darkshire) & Wetlands (Menethil Harbor)",
     "zoneRange": "25-30",
-    "hubs": "Thalanaar / Shimmering Flats",
-    "zoneInstructions": "Clear the Galak Centaur camps in the Duskwood / Wetlands basin. Complete 'Assault on Thalanaar / Shimmering Flats'. Turn in 'Alien Egg'.",
+    "hubs": "Darkshire, Menethil Harbor",
+    "zoneInstructions": "Clear the Worgen and undead camps in Duskwood and Dragonmaw Orcs in Wetlands. Complete 'The Legend of Stalvan' and 'Nek'rosh's Gambit'.",
     "talent": {
       "name": "Nightfall",
       "rank": "2/2",
@@ -666,7 +666,7 @@ const WARLOCK_LEVEL_DATA = {
     "zone": "Hillsbrad Foothills (Syndicate Camps)",
     "zoneRange": "25-30",
     "hubs": "Southshore",
-    "zoneInstructions": "Travel back to Hillsbrad Foothills. Clear Durnholde Keep and the Syndicate camps for 'The Battle for Hillsbrad' finale and 'Prison Break in Durnholde'.",
+    "zoneInstructions": "Travel to Hillsbrad Foothills (Southshore). Clear the Syndicate camps and Hillsbrad Yeti caves for 'Syndicate Assassins', 'Costly Menace', and 'Foreboding Plans'.",
     "talent": {
       "name": "Grim Reach",
       "rank": "1/2",
@@ -714,7 +714,7 @@ const WARLOCK_LEVEL_DATA = {
     "title": "SIPHON LIFE UNLOCKED (1/1) & FELHUNTER MINION!",
     "zone": "Duskwood -> Wetlands -> Stormwind (The Slaughtered Lamb)",
     "zoneRange": "30-35",
-    "hubs": "Thalanaar / Shimmering Flats, Mirage Raceway, Stormwind (The Slaughtered Lamb)",
+    "hubs": "Southshore, Mirage Raceway, Stormwind (The Slaughtered Lamb)",
     "zoneInstructions": "MASSIVE MILESTONE! 1) Train SIPHON LIFE—a permanent 30-second heal-over-time that damages the enemy while continually healing you! 2) Accept 'Tome of the Cabal' (Felhunter Class Quest) from Strahad Farsan / Gakin in Stormwind (The Slaughtered Lamb). Travel to Ratchet, Hillsbrad, and Duskwood / Wetlands to gather the pages and summon your Felhunter (magic devourer and caster slayer)!",
     "talent": {
       "name": "Siphon Life",
@@ -799,10 +799,10 @@ const WARLOCK_LEVEL_DATA = {
   },
   "33": {
     "title": "Shadow Mastery (3/5) & Desolace (Nijel's Point)",
-    "zone": "Desolace (Nijel's Point / Nijel's Point)",
+    "zone": "Desolace (Nijel's Point)",
     "zoneRange": "30-35",
-    "hubs": "Nijel's Point, Nijel's Point",
-    "zoneInstructions": "Travel west from Stonetalon into Desolace. Grab Nijel's Point and Nijel's Point flight paths. Complete 'Gelkis Alliance' (kill Magram centaur) and 'Bone Collector'.",
+    "hubs": "Nijel's Point",
+    "zoneInstructions": "Travel to Desolace via Ashenvale. Grab the Nijel's Point flight path. Complete 'Bone Collector' and 'Reagents for Reclaimers Inc.'.",
     "talent": {
       "name": "Suppression",
       "rank": "3/5",
@@ -1240,9 +1240,9 @@ const WARLOCK_LEVEL_DATA = {
   },
   "49": {
     "title": "Fel Intellect (4/5) & Blasted Lands Initiation",
-    "zone": "Blasted Lands (Bloodvenom / Nethergarde)",
+    "zone": "Blasted Lands (Nethergarde Keep)",
     "zoneRange": "45-50",
-    "hubs": "Nethergarde Keep -> Bloodvenom Post",
+    "hubs": "Nethergarde Keep, Morgan's Vigil",
     "zoneInstructions": "Travel south from Swamp of Sorrows into the crimson wastes of Blasted Lands. Speak to Bloodmage Lynnore and Kum'isha the Collector. Complete 'A Boar's Vitality', 'Snickerfang Jowls', and 'The Decisive Strife'.",
     "talent": {
       "name": "Fel Intellect",
@@ -1313,11 +1313,11 @@ const WARLOCK_LEVEL_DATA = {
     "dungeonGear": []
   },
   "52": {
-    "title": "Master Summoner (2/2) & Felwood (Bloodvenom Post)",
-    "zone": "Felwood (Bloodvenom Post)",
+    "title": "Master Summoner (2/2) & Felwood (Emerald Sanctuary)",
+    "zone": "Felwood (Emerald Sanctuary)",
     "zoneRange": "50-55",
-    "hubs": "Bloodvenom Post (Flight Master)",
-    "zoneInstructions": "Travel north into the corrupted forests of Felwood. Claim the Bloodvenom Post Flight Path. Pick up 'Forces of Jaedenar', 'Well of Corruption', and 'Cleansing Felwood'.",
+    "hubs": "Emerald Sanctuary, Talonbranch Glade",
+    "zoneInstructions": "Travel north into the corrupted forests of Felwood. Claim the Emerald Sanctuary and Talonbranch Glade Flight Paths. Pick up 'Forces of Jaedenar', 'Well of Corruption', and 'Cleansing Felwood'.",
     "talent": {
       "name": "Fel Intellect",
       "rank": "3/5",
@@ -1341,7 +1341,7 @@ const WARLOCK_LEVEL_DATA = {
     "title": "Fel Stamina (1/5) & Jaedenar Cultists",
     "zone": "Felwood (Jaedenar & Shadow Hold)",
     "zoneRange": "50-55",
-    "hubs": "Bloodvenom Post",
+    "hubs": "Emerald Sanctuary, Talonbranch Glade",
     "zoneInstructions": "Descend into Jaedenar and clear Shadow Council Warlocks and Infernals. Complete 'A Husband's Revenge' and collect Corrupted Soul Shards.",
     "talent": {
       "name": "Fel Intellect",
@@ -1361,11 +1361,11 @@ const WARLOCK_LEVEL_DATA = {
     "dungeonGear": []
   },
   "54": {
-    "title": "Fel Stamina (2/5) & Western Plaguelands (The Bulwark)",
-    "zone": "Western Plaguelands (The Bulwark)",
+    "title": "Fel Stamina (2/5) & Western Plaguelands (Chillwind Camp)",
+    "zone": "Western Plaguelands (Chillwind Camp)",
     "zoneRange": "50-55",
-    "hubs": "The Bulwark (Elwynn Forest/WPL border, Flight Master)",
-    "zoneInstructions": "Fly to Goldshire and run east through The Bulwark into Western Plaguelands! Pick up the Cauldron quest chain: 'A Plague Upon Thee', 'Target: Felstone Field', and 'Target: Dalson's Tears'. Clear the undead scythemen and ghouls.",
+    "hubs": "Chillwind Camp (Flight Master)",
+    "zoneInstructions": "Fly to Southshore and ride north to Chillwind Camp in Western Plaguelands! Pick up the Cauldron quest chain: 'A Plague Upon Thee', 'Target: Felstone Field', and 'Target: Dalson's Tears'. Clear the undead scythemen and ghouls.",
     "talent": {
       "name": "Fel Intellect",
       "rank": "5/5",
@@ -1440,11 +1440,11 @@ const WARLOCK_LEVEL_DATA = {
     "dungeonGear": []
   },
   "57": {
-    "title": "15% PET STAMINA (5/5) & Burning Steppes (Flame Crest)",
-    "zone": "Burning Steppes (Flame Crest)",
+    "title": "15% PET STAMINA (5/5) & Burning Steppes (Morgan's Vigil)",
+    "zone": "Burning Steppes (Morgan's Vigil)",
     "zoneRange": "55-60",
-    "hubs": "Flame Crest (Flight Master)",
-    "zoneInstructions": "Travel south of Blackrock Mountain into Burning Steppes. Secure Flame Crest flight path. Complete 'Marrow Fiend', 'Broodling Essence', and 'Tablet of the Seven'.",
+    "hubs": "Morgan's Vigil (Flight Master)",
+    "zoneInstructions": "Travel south of Blackrock Mountain into Burning Steppes. Secure the Morgan's Vigil flight path. Complete 'Dragonkin Menace', 'Broodling Essence', and 'Tablet of the Seven'.",
     "talent": {
       "name": "Master Summoner",
       "rank": "2/2",
@@ -1466,7 +1466,7 @@ const WARLOCK_LEVEL_DATA = {
     "title": "Improved Healthstone (1/2) & Dungeon Pre-BIS Runs",
     "zone": "Blackrock Depths & Stratholme",
     "zoneRange": "55-60",
-    "hubs": "Flame Crest, Light's Hope Chapel",
+    "hubs": "Morgan's Vigil, Light's Hope Chapel",
     "zoneInstructions": "Start running high-level 5-man dungeons! Complete Blackrock Depths (Emperor Dagran Thaurissan), Scholomance, and Stratholme. Complete the Onyxia attunement chain starting in Thelsamar / Thorium Point.",
     "talent": {
       "name": "Fel Stamina",

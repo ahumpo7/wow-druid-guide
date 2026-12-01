@@ -630,11 +630,11 @@ const ROGUE_LEVEL_DATA = {
     ]
   },
   "26": {
-    "title": "Dual Wield Spec (2/5) & Thalanaar / Shimmering Flats Quests",
+    "title": "Dual Wield Spec (2/5) & Duskwood / Wetlands Quests",
     "zone": "Duskwood (Darkshire) & Wetlands (Menethil Harbor)",
     "zoneRange": "25-30",
-    "hubs": "Thalanaar / Shimmering Flats",
-    "zoneInstructions": "Complete 'Alien Egg', 'Wind Rider', and 'A Different Approach'. Clear the canyon cougars and wind serpents.",
+    "hubs": "Darkshire, Menethil Harbor",
+    "zoneInstructions": "Complete 'Worgen in the Woods', 'The Legend of Stalvan', and 'The Green Hills of Stranglethorn' prep. Clear Worgen and Undead camps in Duskwood.",
     "talent": {
       "name": "Dual Wield Specialization",
       "rank": "1/5",
@@ -680,11 +680,11 @@ const ROGUE_LEVEL_DATA = {
     "dungeonGear": []
   },
   "28": {
-    "title": "Dual Wield Spec (4/5) & Durnholde Keep Infiltration",
-    "zone": "Hillsbrad Foothills (Durnholde Keep)",
+    "title": "Dual Wield Spec (4/5) & Hillsbrad Syndicate Quests",
+    "zone": "Hillsbrad Foothills (Southshore)",
     "zoneRange": "25-30",
     "hubs": "Southshore",
-    "zoneInstructions": "Return to Hillsbrad. Infiltrate Durnholde Keep and clear Syndicate Rogue camps for 'Prison Break in Durnholde'. Pickpocket Syndicate members for lockboxes.",
+    "zoneInstructions": "Quest from Southshore in Hillsbrad Foothills. Clear Syndicate camps and Hillsbrad Yeti caves for 'Syndicate Assassins', 'Costly Menace', and 'Soothing Turtle Bisque'. Pickpocket Syndicate members for lockboxes.",
     "talent": {
       "name": "Dual Wield Specialization",
       "rank": "3/5",
@@ -820,7 +820,7 @@ const ROGUE_LEVEL_DATA = {
     "zone": "Desolace (Nijel's Point)",
     "zoneRange": "30-35",
     "hubs": "Nijel's Point, Nijel's Point",
-    "zoneInstructions": "Travel into Desolace. Secure flight paths. Complete 'Gelkis Alliance' and 'Bone Collector'. Clear Magram centaur camps with Blade Flurry cleave.",
+    "zoneInstructions": "Travel into Desolace. Secure the Nijel's Point flight path. Complete 'Bone Collector' and 'Reagents for Reclaimers Inc.'. Clear Magram centaur camps with Blade Flurry cleave.",
     "talent": {
       "name": "Hack and Slash",
       "rank": "3/5",
@@ -991,10 +991,10 @@ const ROGUE_LEVEL_DATA = {
   },
   "40": {
     "title": "ADRENALINE RUSH UNLOCKED (1/1) & LEVEL 40 MOUNT!",
-    "zone": "Stormwind (The Slaughtered Lamb) / Stormwind / Ironforge -> Tanaris (Gadgetzan)",
+    "zone": "Stormwind (SI:7) / Ironforge -> Tanaris (Gadgetzan)",
     "zoneRange": "40-45",
-    "hubs": "Stormwind (The Slaughtered Lamb), Gadgetzan",
-    "zoneInstructions": "THE GREATEST ROGUE MILESTONE! 1) Learn ADRENALINE RUSH! Increases your energy regeneration rate by 100% (20 energy every second!) for 15 seconds on a 5-minute cooldown! You can spam Sinister Strike non-stop like a machine gun! 2) Purchase your Level 40 Mount (Undead Skeletal Warhorse) for 60% faster movement! 3) Ride into Tanaris!",
+    "hubs": "Stormwind (SI:7), Gadgetzan",
+    "zoneInstructions": "THE GREATEST ROGUE MILESTONE! 1) Learn ADRENALINE RUSH! Increases your energy regeneration rate by 100% (20 energy every second!) for 15 seconds on a 5-minute cooldown! You can spam Sinister Strike non-stop like a machine gun! 2) Purchase your Level 40 Mount (Mechanostrider / Steed) for 60% faster movement! 3) Ride into Tanaris!",
     "talent": {
       "name": "Adrenaline Rush",
       "rank": "1/1",
@@ -1013,7 +1013,7 @@ const ROGUE_LEVEL_DATA = {
       "Sinister Strike + weave Shank on cooldown -> keep Slice and Dice active 100% of the time",
       "Hit Riposte on Parry -> 5-CP Eviscerate (Hack and Slash procs extra swings with Swords/Axes!)"
     ],
-    "gearTip": "Equip your skeletal warhorse mount. Head immediately to Gadgetzan.",
+    "gearTip": "Equip your Mechanostrider / Steed mount. Head immediately to Gadgetzan.",
     "dungeonGear": [
       {
         "name": "Vanquisher's Sword",
@@ -1207,9 +1207,9 @@ const ROGUE_LEVEL_DATA = {
   },
   "48": {
     "title": "Ruthlessness (2/3) & Blasted Lands Initiation",
-    "zone": "Blasted Lands (Bloodvenom / Nethergarde)",
+    "zone": "Blasted Lands (Nethergarde Keep)",
     "zoneRange": "45-50",
-    "hubs": "Nethergarde Keep -> Bloodvenom Post",
+    "hubs": "Nethergarde Keep, Aerie Peak",
     "zoneInstructions": "Head to the Blasted Lands. Complete 'A Boar's Vitality', 'Snickerfang Jowls', and 'The Decisive Strife' for permanent +25 Agility stat food buffs!",
     "talent": {
       "name": "Ruthlessness",
@@ -1313,11 +1313,11 @@ const ROGUE_LEVEL_DATA = {
     "dungeonGear": []
   },
   "52": {
-    "title": "Murder (2/2) & Felwood (Bloodvenom Post)",
-    "zone": "Felwood (Bloodvenom Post)",
+    "title": "Murder (2/2) & Felwood (Emerald Sanctuary)",
+    "zone": "Felwood (Emerald Sanctuary)",
     "zoneRange": "50-55",
-    "hubs": "Bloodvenom Post (Flight Master)",
-    "zoneInstructions": "Travel north into the tainted forests of Felwood. Claim Bloodvenom Post Flight Path. Complete 'Forces of Jaedenar' and 'Well of Corruption'.",
+    "hubs": "Emerald Sanctuary, Talonbranch Glade",
+    "zoneInstructions": "Travel north into the tainted forests of Felwood. Claim Emerald Sanctuary and Talonbranch Glade Flight Paths. Complete 'Forces of Jaedenar' and 'Cleansing Felwood'.",
     "talent": {
       "name": "Improved Slice and Dice",
       "rank": "1/3",
@@ -1343,7 +1343,7 @@ const ROGUE_LEVEL_DATA = {
     "title": "Lethality (1/5) & Jaedenar Shadow Hold",
     "zone": "Felwood (Jaedenar)",
     "zoneRange": "50-55",
-    "hubs": "Bloodvenom Post",
+    "hubs": "Emerald Sanctuary, Talonbranch Glade",
     "zoneInstructions": "Infiltrate Shadow Hold in Jaedenar. Clear Shadow Council warlocks and cultists. Kick demonic summoners.",
     "talent": {
       "name": "Improved Slice and Dice",
@@ -1363,11 +1363,11 @@ const ROGUE_LEVEL_DATA = {
     "dungeonGear": []
   },
   "54": {
-    "title": "Lethality (2/5) & Western Plaguelands (The Bulwark)",
-    "zone": "Western Plaguelands (The Bulwark)",
+    "title": "Lethality (2/5) & Western Plaguelands (Chillwind Camp)",
+    "zone": "Western Plaguelands (Chillwind Camp)",
     "zoneRange": "50-55",
-    "hubs": "The Bulwark (Elwynn Forest/WPL border, Flight Master)",
-    "zoneInstructions": "Fly to Goldshire and ride east into The Bulwark! Accept Cauldron quests: 'Target: Felstone Field', 'Target: Dalson's Tears', and 'A Plague Upon Thee'. Clear Sorrow Hill and Sorrow Hill crypts.",
+    "hubs": "Chillwind Camp (Flight Master)",
+    "zoneInstructions": "Fly to Southshore and ride north into Chillwind Camp! Accept Cauldron quests: 'Target: Felstone Field', 'Target: Dalson's Tears', and 'A Plague Upon Thee'. Clear Sorrow Hill and Sorrow Hill crypts.",
     "talent": {
       "name": "Improved Slice and Dice",
       "rank": "3/3",
@@ -1443,7 +1443,7 @@ const ROGUE_LEVEL_DATA = {
     "title": "+30% CRIT DAMAGE (5/5) & Mirah's Song Quest",
     "zone": "Western Plaguelands (Scholomance / Caer Darrow)",
     "zoneRange": "55-60",
-    "hubs": "The Bulwark, Caer Darrow",
+    "hubs": "Chillwind Camp, Caer Darrow",
     "zoneInstructions": "MAX LETHALITY! +30% Critical Strike Damage bonus to Sinister Strike and Riposte! Complete the Caer Darrow quest chain for Scholomance ('Kirtonos the Herald') to receive MIRAH'S SONG (Speed 1.80, +9 Agi, +9 Str)—the premier off-hand sword in Classic WoW!",
     "talent": {
       "name": "Lethality",
@@ -1474,7 +1474,7 @@ const ROGUE_LEVEL_DATA = {
     "title": "Improved Slice and Dice (1/3) & Blackrock Depths",
     "zone": "Blackrock Depths (BRD)",
     "zoneRange": "55-60",
-    "hubs": "Thelsamar / Thorium Point, Flame Crest",
+    "hubs": "Thorium Point, Morgan's Vigil",
     "zoneInstructions": "Start running Blackrock Depths! Clear the Ring of Law, General Angerforge, and Emperor Dagran Thaurissan. Target: Hand of Justice (+20 AP, 2% extra attack chance!). Complete Onyxia attunement chain.",
     "talent": {
       "name": "Lethality",
@@ -1540,7 +1540,7 @@ const ROGUE_LEVEL_DATA = {
     "title": "LEVEL 60 ACHIEVED - RAID READY COMBAT SWORD ROGUE!",
     "zone": "Stormwind / Ironforge / Blackrock Spire / Stratholme",
     "zoneRange": "60",
-    "hubs": "Stormwind, Stormwind (The Slaughtered Lamb)",
+    "hubs": "Stormwind (SI:7), Ironforge",
     "zoneInstructions": "CONGRATULATIONS! You have conquered Classic WoW and reached Level 60 as a Combat Swords Rogue! 1) Train max rank abilities: Sinister Strike Rank 9, Eviscerate Rank 8, Instant Poison VI. 2) Equip the iconic Thrash Blade (Main Hand) and Mirah's Song (Off-Hand). 3) Complete Devilsaur 2-piece set (+2% Hit, +74 AP!). 4) Get attuned for Molten Core and Onyxia's Lair. You are now a top-tier DPS juggernaut for the Alliance!",
     "talent": {
       "name": "Dual Wield Specialization",

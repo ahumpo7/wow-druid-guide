@@ -453,11 +453,11 @@ const DRUID_LEVEL_DATA = {
     "dungeonGear": []
   },
   "21": {
-    "title": "Ashenvale & Stonetalon Mountains Questing & Exploration",
-    "zone": "Ashenvale & Stonetalon Mountains",
+    "title": "Ashenvale & Duskwood Questing & Exploration",
+    "zone": "Ashenvale & Duskwood",
     "zoneRange": "20-25",
-    "hubs": "Astranaar / Thalanaar, Astranaar",
-    "zoneInstructions": "Quest throughout Ashenvale & Stonetalon Mountains operating from Astranaar / Thalanaar, Astranaar. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
+    "hubs": "Astranaar, Darkshire",
+    "zoneInstructions": "Quest throughout Ashenvale & Duskwood operating from Astranaar and Darkshire. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     "talent": {
       "name": "Feral Swiftness",
       "rank": "2/2",
@@ -476,11 +476,11 @@ const DRUID_LEVEL_DATA = {
     "dungeonGear": []
   },
   "22": {
-    "title": "Ashenvale & Stonetalon Mountains Questing & Exploration",
-    "zone": "Ashenvale & Stonetalon Mountains",
+    "title": "Ashenvale & Duskwood Questing & Exploration",
+    "zone": "Ashenvale & Duskwood",
     "zoneRange": "20-25",
-    "hubs": "Astranaar / Thalanaar, Astranaar",
-    "zoneInstructions": "Quest throughout Ashenvale & Stonetalon Mountains operating from Astranaar / Thalanaar, Astranaar. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
+    "hubs": "Astranaar, Darkshire",
+    "zoneInstructions": "Quest throughout Ashenvale & Duskwood operating from Astranaar and Darkshire. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     "talent": {
       "name": "Savage Fury",
       "rank": "1/2",
@@ -503,11 +503,11 @@ const DRUID_LEVEL_DATA = {
     "dungeonGear": []
   },
   "23": {
-    "title": "Ashenvale & Stonetalon Mountains Questing & Exploration",
-    "zone": "Ashenvale & Stonetalon Mountains",
+    "title": "Ashenvale & Duskwood Questing & Exploration",
+    "zone": "Ashenvale & Duskwood",
     "zoneRange": "20-25",
-    "hubs": "Astranaar / Thalanaar, Astranaar",
-    "zoneInstructions": "Quest throughout Ashenvale & Stonetalon Mountains operating from Astranaar / Thalanaar, Astranaar. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
+    "hubs": "Astranaar, Darkshire",
+    "zoneInstructions": "Quest throughout Ashenvale & Duskwood operating from Astranaar and Darkshire. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     "talent": {
       "name": "Savage Fury",
       "rank": "2/2",
@@ -526,11 +526,11 @@ const DRUID_LEVEL_DATA = {
     "dungeonGear": []
   },
   "24": {
-    "title": "Ashenvale & Stonetalon Mountains Questing & Exploration",
-    "zone": "Ashenvale & Stonetalon Mountains",
+    "title": "Ashenvale & Duskwood Questing & Exploration",
+    "zone": "Ashenvale & Duskwood",
     "zoneRange": "20-25",
-    "hubs": "Astranaar / Thalanaar, Astranaar",
-    "zoneInstructions": "Quest throughout Ashenvale & Stonetalon Mountains operating from Astranaar / Thalanaar, Astranaar. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
+    "hubs": "Astranaar, Darkshire",
+    "zoneInstructions": "Quest throughout Ashenvale & Duskwood operating from Astranaar and Darkshire. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     "talent": {
       "name": "Shredding Attacks",
       "rank": "1/2",
@@ -556,11 +556,11 @@ const DRUID_LEVEL_DATA = {
     "dungeonGear": []
   },
   "25": {
-    "title": "Ashenvale & Stonetalon Mountains Questing & Exploration",
-    "zone": "Ashenvale & Stonetalon Mountains",
+    "title": "Ashenvale & Duskwood Questing & Exploration",
+    "zone": "Ashenvale & Duskwood",
     "zoneRange": "20-25",
-    "hubs": "Astranaar / Thalanaar, Astranaar",
-    "zoneInstructions": "Quest throughout Ashenvale & Stonetalon Mountains operating from Astranaar / Thalanaar, Astranaar. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
+    "hubs": "Astranaar, Darkshire",
+    "zoneInstructions": "Quest throughout Ashenvale & Duskwood operating from Astranaar and Darkshire. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     "talent": {
       "name": "Shredding Attacks",
       "rank": "2/2",
@@ -610,7 +610,7 @@ const DRUID_LEVEL_DATA = {
     "title": "Duskwood & Wetlands Questing & Exploration",
     "zone": "Duskwood & Wetlands",
     "zoneRange": "25-30",
-    "hubs": "Thalanaar / Shimmering Flats, Darkshire",
+    "hubs": "Darkshire, Menethil Harbor",
     "zoneInstructions": "Quest throughout Duskwood & Wetlands operating from Darkshire (Duskwood) and Menethil Harbor (Wetlands), Darkshire. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     "talent": {
       "name": "Predatory Strikes",
@@ -633,7 +633,7 @@ const DRUID_LEVEL_DATA = {
     "title": "Duskwood & Wetlands Questing & Exploration",
     "zone": "Duskwood & Wetlands",
     "zoneRange": "25-30",
-    "hubs": "Thalanaar / Shimmering Flats, Darkshire",
+    "hubs": "Darkshire, Menethil Harbor",
     "zoneInstructions": "Quest throughout Duskwood & Wetlands operating from Darkshire (Duskwood) and Menethil Harbor (Wetlands), Darkshire. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     "talent": {
       "name": "Predatory Strikes",
@@ -662,7 +662,7 @@ const DRUID_LEVEL_DATA = {
     "title": "Duskwood & Wetlands Questing & Exploration",
     "zone": "Duskwood & Wetlands",
     "zoneRange": "25-30",
-    "hubs": "Thalanaar / Shimmering Flats, Darkshire",
+    "hubs": "Darkshire, Menethil Harbor",
     "zoneInstructions": "Quest throughout Duskwood & Wetlands operating from Darkshire (Duskwood) and Menethil Harbor (Wetlands), Darkshire. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     "talent": {
       "name": "Blood Frenzy",
@@ -693,7 +693,7 @@ const DRUID_LEVEL_DATA = {
     "title": "Duskwood & Wetlands Questing & Exploration",
     "zone": "Duskwood & Wetlands",
     "zoneRange": "25-30",
-    "hubs": "Thalanaar / Shimmering Flats, Darkshire",
+    "hubs": "Darkshire, Menethil Harbor",
     "zoneInstructions": "Quest throughout Duskwood & Wetlands operating from Darkshire (Duskwood) and Menethil Harbor (Wetlands), Darkshire. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     "talent": {
       "name": "Leader of the Pack",
@@ -722,7 +722,7 @@ const DRUID_LEVEL_DATA = {
     "title": "Hillsbrad Foothills (Southshore) & Arathi Highlands (Refuge Pointe) Questing & Exploration",
     "zone": "Hillsbrad Foothills (Southshore) & Arathi Highlands (Refuge Pointe)",
     "zoneRange": "30-35",
-    "hubs": "Mirage Raceway, Thalanaar / Shimmering Flats",
+    "hubs": "Mirage Raceway, Southshore",
     "zoneInstructions": "Quest throughout Hillsbrad Foothills (Southshore) & Arathi Highlands (Refuge Pointe) operating from Southshore (Hillsbrad) and Refuge Pointe (Arathi). Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     "talent": {
       "name": "Blood Frenzy",
@@ -745,7 +745,7 @@ const DRUID_LEVEL_DATA = {
     "title": "Hillsbrad Foothills (Southshore) & Arathi Highlands (Refuge Pointe) Questing & Exploration",
     "zone": "Hillsbrad Foothills (Southshore) & Arathi Highlands (Refuge Pointe)",
     "zoneRange": "30-35",
-    "hubs": "Mirage Raceway, Thalanaar / Shimmering Flats",
+    "hubs": "Mirage Raceway, Southshore",
     "zoneInstructions": "Quest throughout Hillsbrad Foothills (Southshore) & Arathi Highlands (Refuge Pointe) operating from Southshore (Hillsbrad) and Refuge Pointe (Arathi). Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     "talent": {
       "name": "Sharpened Claws",
@@ -773,7 +773,7 @@ const DRUID_LEVEL_DATA = {
     "title": "Hillsbrad Foothills (Southshore) & Arathi Highlands (Refuge Pointe) Questing & Exploration",
     "zone": "Hillsbrad Foothills (Southshore) & Arathi Highlands (Refuge Pointe)",
     "zoneRange": "30-35",
-    "hubs": "Mirage Raceway, Thalanaar / Shimmering Flats",
+    "hubs": "Mirage Raceway, Southshore",
     "zoneInstructions": "Quest throughout Hillsbrad Foothills (Southshore) & Arathi Highlands (Refuge Pointe) operating from Southshore (Hillsbrad) and Refuge Pointe (Arathi). Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     "talent": {
       "name": "Sharpened Claws",
@@ -796,7 +796,7 @@ const DRUID_LEVEL_DATA = {
     "title": "Hillsbrad Foothills (Southshore) & Arathi Highlands (Refuge Pointe) Questing & Exploration",
     "zone": "Hillsbrad Foothills (Southshore) & Arathi Highlands (Refuge Pointe)",
     "zoneRange": "30-35",
-    "hubs": "Mirage Raceway, Thalanaar / Shimmering Flats",
+    "hubs": "Mirage Raceway, Southshore",
     "zoneInstructions": "Quest throughout Hillsbrad Foothills (Southshore) & Arathi Highlands (Refuge Pointe) operating from Southshore (Hillsbrad) and Refuge Pointe (Arathi). Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     "talent": {
       "name": "Sharpened Claws",
@@ -824,7 +824,7 @@ const DRUID_LEVEL_DATA = {
     "title": "Hillsbrad Foothills (Southshore) & Arathi Highlands (Refuge Pointe) Questing & Exploration",
     "zone": "Hillsbrad Foothills (Southshore) & Arathi Highlands (Refuge Pointe)",
     "zoneRange": "30-35",
-    "hubs": "Mirage Raceway, Thalanaar / Shimmering Flats",
+    "hubs": "Mirage Raceway, Southshore",
     "zoneInstructions": "Quest throughout Hillsbrad Foothills (Southshore) & Arathi Highlands (Refuge Pointe) operating from Southshore (Hillsbrad) and Refuge Pointe (Arathi). Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     "talent": {
       "name": "Rend and Tear",
@@ -1244,8 +1244,8 @@ const DRUID_LEVEL_DATA = {
     "title": "Un'Goro Crater & Felwood Questing & Exploration",
     "zone": "Un'Goro Crater & Felwood",
     "zoneRange": "50-55",
-    "hubs": "Marshal's Refuge, Bloodvenom Post",
-    "zoneInstructions": "Quest throughout Un'Goro Crater & Felwood operating from Marshal's Refuge, Bloodvenom Post. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
+    "hubs": "Marshal's Refuge, Emerald Sanctuary",
+    "zoneInstructions": "Quest throughout Un'Goro Crater & Felwood operating from Marshal's Refuge and Emerald Sanctuary. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     "talent": {
       "name": "Heart of the Wild",
       "rank": "5/5",
@@ -1267,8 +1267,8 @@ const DRUID_LEVEL_DATA = {
     "title": "Un'Goro Crater & Felwood Questing & Exploration",
     "zone": "Un'Goro Crater & Felwood",
     "zoneRange": "50-55",
-    "hubs": "Marshal's Refuge, Bloodvenom Post",
-    "zoneInstructions": "Quest throughout Un'Goro Crater & Felwood operating from Marshal's Refuge, Bloodvenom Post. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
+    "hubs": "Marshal's Refuge, Emerald Sanctuary",
+    "zoneInstructions": "Quest throughout Un'Goro Crater & Felwood operating from Marshal's Refuge and Emerald Sanctuary. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     "talent": {
       "name": "Nature's Grasp",
       "rank": "1/1",
@@ -1294,8 +1294,8 @@ const DRUID_LEVEL_DATA = {
     "title": "Un'Goro Crater & Felwood Questing & Exploration",
     "zone": "Un'Goro Crater & Felwood",
     "zoneRange": "50-55",
-    "hubs": "Marshal's Refuge, Bloodvenom Post",
-    "zoneInstructions": "Quest throughout Un'Goro Crater & Felwood operating from Marshal's Refuge, Bloodvenom Post. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
+    "hubs": "Marshal's Refuge, Emerald Sanctuary",
+    "zoneInstructions": "Quest throughout Un'Goro Crater & Felwood operating from Marshal's Refuge and Emerald Sanctuary. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     "talent": {
       "name": "Improved Nature's Grasp",
       "rank": "1/4",
@@ -1317,8 +1317,8 @@ const DRUID_LEVEL_DATA = {
     "title": "Un'Goro Crater & Felwood Questing & Exploration",
     "zone": "Un'Goro Crater & Felwood",
     "zoneRange": "50-55",
-    "hubs": "Marshal's Refuge, Bloodvenom Post",
-    "zoneInstructions": "Quest throughout Un'Goro Crater & Felwood operating from Marshal's Refuge, Bloodvenom Post. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
+    "hubs": "Marshal's Refuge, Emerald Sanctuary",
+    "zoneInstructions": "Quest throughout Un'Goro Crater & Felwood operating from Marshal's Refuge and Emerald Sanctuary. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     "talent": {
       "name": "Improved Nature's Grasp",
       "rank": "2/4",
@@ -1345,8 +1345,8 @@ const DRUID_LEVEL_DATA = {
     "title": "Un'Goro Crater & Felwood Questing & Exploration",
     "zone": "Un'Goro Crater & Felwood",
     "zoneRange": "50-55",
-    "hubs": "Marshal's Refuge, Bloodvenom Post",
-    "zoneInstructions": "Quest throughout Un'Goro Crater & Felwood operating from Marshal's Refuge, Bloodvenom Post. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
+    "hubs": "Marshal's Refuge, Emerald Sanctuary",
+    "zoneInstructions": "Quest throughout Un'Goro Crater & Felwood operating from Marshal's Refuge and Emerald Sanctuary. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     "talent": {
       "name": "Improved Nature's Grasp",
       "rank": "3/4",
