@@ -376,11 +376,11 @@ WoWGuide_Druid.levels = {
     }
   },
   [27] = {
-    title = "Thousand Needles & Southern Westfall / Darkshore Questing & Exploration",
-    zone = "Thousand Needles & Southern Westfall / Darkshore",
+    title = "Duskwood & Wetlands Questing & Exploration",
+    zone = "Duskwood & Wetlands",
     zoneRange = "25-30",
     hubs = "Thalanaar / Shimmering Flats, Darkshire",
-    zoneInstructions = "Quest throughout Thousand Needles & Southern Westfall / Darkshore operating from Thalanaar / Shimmering Flats, Darkshire. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
+    zoneInstructions = "Quest throughout Duskwood & Wetlands operating from Darkshire (Duskwood) and Menethil Harbor (Wetlands), Darkshire. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     talent = { name = "Predatory Strikes", rank = "2/3", tree = "feral", why = "WoW Forever Feral Tier 4: Increases melee attack power in Cat, Bear, and Dire Bear Forms by 50%/100%/150% of your level." },
     talentNote = "Predatory Strikes (2/3) - FERAL Tree.",
     gearTip = "Prioritize Agility (Attack Power, Crit %, Dodge %) > Strength (2 Attack Power per point in Cat Form!) > Stamina.",
@@ -390,11 +390,11 @@ WoWGuide_Druid.levels = {
     }
   },
   [28] = {
-    title = "Thousand Needles & Southern Westfall / Darkshore Questing & Exploration",
-    zone = "Thousand Needles & Southern Westfall / Darkshore",
+    title = "Duskwood & Wetlands Questing & Exploration",
+    zone = "Duskwood & Wetlands",
     zoneRange = "25-30",
     hubs = "Thalanaar / Shimmering Flats, Darkshire",
-    zoneInstructions = "Quest throughout Thousand Needles & Southern Westfall / Darkshore operating from Thalanaar / Shimmering Flats, Darkshire. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
+    zoneInstructions = "Quest throughout Duskwood & Wetlands operating from Darkshire (Duskwood) and Menethil Harbor (Wetlands), Darkshire. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     talent = { name = "Predatory Strikes", rank = "3/3", tree = "feral", why = "WoW Forever Feral Tier 4: Increases melee attack power in Cat, Bear, and Dire Bear Forms by 50%/100%/150% of your level." },
     talentNote = "Predatory Strikes (3/3) - FERAL Tree.",
     gearTip = "Prioritize Agility (Attack Power, Crit %, Dodge %) > Strength (2 Attack Power per point in Cat Form!) > Stamina.",
@@ -404,11 +404,11 @@ WoWGuide_Druid.levels = {
     }
   },
   [29] = {
-    title = "Thousand Needles & Southern Westfall / Darkshore Questing & Exploration",
-    zone = "Thousand Needles & Southern Westfall / Darkshore",
+    title = "Duskwood & Wetlands Questing & Exploration",
+    zone = "Duskwood & Wetlands",
     zoneRange = "25-30",
     hubs = "Thalanaar / Shimmering Flats, Darkshire",
-    zoneInstructions = "Quest throughout Thousand Needles & Southern Westfall / Darkshore operating from Thalanaar / Shimmering Flats, Darkshire. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
+    zoneInstructions = "Quest throughout Duskwood & Wetlands operating from Darkshire (Duskwood) and Menethil Harbor (Wetlands), Darkshire. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     talent = { name = "Blood Frenzy", rank = "1/2", tree = "feral", why = "WoW Forever Feral Tier 4: Enhances Bleed/critical combo point generation in Cat Form." },
     talentNote = "Blood Frenzy (1/2) - FERAL Tree.",
     gearTip = "Prioritize Agility (Attack Power, Crit %, Dodge %) > Strength (2 Attack Power per point in Cat Form!) > Stamina.",
@@ -419,11 +419,11 @@ WoWGuide_Druid.levels = {
     }
   },
   [30] = {
-    title = "Thousand Needles & Southern Westfall / Darkshore Questing & Exploration",
-    zone = "Thousand Needles & Southern Westfall / Darkshore",
+    title = "Duskwood & Wetlands Questing & Exploration",
+    zone = "Duskwood & Wetlands",
     zoneRange = "25-30",
     hubs = "Thalanaar / Shimmering Flats, Darkshire",
-    zoneInstructions = "Quest throughout Thousand Needles & Southern Westfall / Darkshore operating from Thalanaar / Shimmering Flats, Darkshire. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
+    zoneInstructions = "Quest throughout Duskwood & Wetlands operating from Darkshire (Duskwood) and Menethil Harbor (Wetlands), Darkshire. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     talent = { name = "Leader of the Pack", rank = "1/1", tree = "feral", why = "WoW Forever Feral Tier 5: Increases physical critical strike chance by 3% for your entire raid/party in Cat or Bear Form." },
     talentNote = "Leader of the Pack (1/1) - FERAL Tree.",
     gearTip = "Prioritize Agility (Attack Power, Crit %, Dodge %) > Strength (2 Attack Power per point in Cat Form!) > Stamina.",
@@ -433,11 +433,11 @@ WoWGuide_Druid.levels = {
     }
   },
   [31] = {
-    title = "Thousand Needles (Shimmering Flats) Questing & Exploration",
-    zone = "Thousand Needles (Shimmering Flats)",
+    title = "Hillsbrad Foothills (Southshore) & Arathi Highlands (Refuge Pointe) Questing & Exploration",
+    zone = "Hillsbrad Foothills (Southshore) & Arathi Highlands (Refuge Pointe)",
     zoneRange = "30-35",
     hubs = "Mirage Raceway, Thalanaar / Shimmering Flats",
-    zoneInstructions = "Quest throughout Thousand Needles (Shimmering Flats) operating from Mirage Raceway, Thalanaar / Shimmering Flats. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
+    zoneInstructions = "Quest throughout Hillsbrad Foothills (Southshore) & Arathi Highlands (Refuge Pointe) operating from Southshore (Hillsbrad) and Refuge Pointe (Arathi). Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     talent = { name = "Blood Frenzy", rank = "2/2", tree = "feral", why = "WoW Forever Feral Tier 4: Enhances Bleed/critical combo point generation in Cat Form." },
     talentNote = "Blood Frenzy (2/2) - FERAL Tree.",
     gearTip = "Prioritize Agility (Attack Power, Crit %, Dodge %) > Strength (2 Attack Power per point in Cat Form!) > Stamina.",
@@ -447,11 +447,11 @@ WoWGuide_Druid.levels = {
     }
   },
   [32] = {
-    title = "Thousand Needles (Shimmering Flats) Questing & Exploration",
-    zone = "Thousand Needles (Shimmering Flats)",
+    title = "Hillsbrad Foothills (Southshore) & Arathi Highlands (Refuge Pointe) Questing & Exploration",
+    zone = "Hillsbrad Foothills (Southshore) & Arathi Highlands (Refuge Pointe)",
     zoneRange = "30-35",
     hubs = "Mirage Raceway, Thalanaar / Shimmering Flats",
-    zoneInstructions = "Quest throughout Thousand Needles (Shimmering Flats) operating from Mirage Raceway, Thalanaar / Shimmering Flats. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
+    zoneInstructions = "Quest throughout Hillsbrad Foothills (Southshore) & Arathi Highlands (Refuge Pointe) operating from Southshore (Hillsbrad) and Refuge Pointe (Arathi). Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     talent = { name = "Sharpened Claws", rank = "1/3", tree = "feral", why = "WoW Forever Feral Tier 4: Increases your critical strike chance in Bear, Dire Bear, and Cat Form by 2%/4%/6%." },
     talentNote = "Sharpened Claws (1/3) - FERAL Tree.",
     gearTip = "Prioritize Agility (Attack Power, Crit %, Dodge %) > Strength (2 Attack Power per point in Cat Form!) > Stamina.",
@@ -461,11 +461,11 @@ WoWGuide_Druid.levels = {
     }
   },
   [33] = {
-    title = "Thousand Needles (Shimmering Flats) Questing & Exploration",
-    zone = "Thousand Needles (Shimmering Flats)",
+    title = "Hillsbrad Foothills (Southshore) & Arathi Highlands (Refuge Pointe) Questing & Exploration",
+    zone = "Hillsbrad Foothills (Southshore) & Arathi Highlands (Refuge Pointe)",
     zoneRange = "30-35",
     hubs = "Mirage Raceway, Thalanaar / Shimmering Flats",
-    zoneInstructions = "Quest throughout Thousand Needles (Shimmering Flats) operating from Mirage Raceway, Thalanaar / Shimmering Flats. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
+    zoneInstructions = "Quest throughout Hillsbrad Foothills (Southshore) & Arathi Highlands (Refuge Pointe) operating from Southshore (Hillsbrad) and Refuge Pointe (Arathi). Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     talent = { name = "Sharpened Claws", rank = "2/3", tree = "feral", why = "WoW Forever Feral Tier 4: Increases your critical strike chance in Bear, Dire Bear, and Cat Form by 2%/4%/6%." },
     talentNote = "Sharpened Claws (2/3) - FERAL Tree.",
     gearTip = "Prioritize Agility (Attack Power, Crit %, Dodge %) > Strength (2 Attack Power per point in Cat Form!) > Stamina.",
@@ -475,11 +475,11 @@ WoWGuide_Druid.levels = {
     }
   },
   [34] = {
-    title = "Thousand Needles (Shimmering Flats) Questing & Exploration",
-    zone = "Thousand Needles (Shimmering Flats)",
+    title = "Hillsbrad Foothills (Southshore) & Arathi Highlands (Refuge Pointe) Questing & Exploration",
+    zone = "Hillsbrad Foothills (Southshore) & Arathi Highlands (Refuge Pointe)",
     zoneRange = "30-35",
     hubs = "Mirage Raceway, Thalanaar / Shimmering Flats",
-    zoneInstructions = "Quest throughout Thousand Needles (Shimmering Flats) operating from Mirage Raceway, Thalanaar / Shimmering Flats. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
+    zoneInstructions = "Quest throughout Hillsbrad Foothills (Southshore) & Arathi Highlands (Refuge Pointe) operating from Southshore (Hillsbrad) and Refuge Pointe (Arathi). Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     talent = { name = "Sharpened Claws", rank = "3/3", tree = "feral", why = "WoW Forever Feral Tier 4: Increases your critical strike chance in Bear, Dire Bear, and Cat Form by 2%/4%/6%." },
     talentNote = "Sharpened Claws (3/3) - FERAL Tree.",
     gearTip = "Prioritize Agility (Attack Power, Crit %, Dodge %) > Strength (2 Attack Power per point in Cat Form!) > Stamina.",
@@ -489,11 +489,11 @@ WoWGuide_Druid.levels = {
     }
   },
   [35] = {
-    title = "Thousand Needles (Shimmering Flats) Questing & Exploration",
-    zone = "Thousand Needles (Shimmering Flats)",
+    title = "Hillsbrad Foothills (Southshore) & Arathi Highlands (Refuge Pointe) Questing & Exploration",
+    zone = "Hillsbrad Foothills (Southshore) & Arathi Highlands (Refuge Pointe)",
     zoneRange = "30-35",
     hubs = "Mirage Raceway, Thalanaar / Shimmering Flats",
-    zoneInstructions = "Quest throughout Thousand Needles (Shimmering Flats) operating from Mirage Raceway, Thalanaar / Shimmering Flats. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
+    zoneInstructions = "Quest throughout Hillsbrad Foothills (Southshore) & Arathi Highlands (Refuge Pointe) operating from Southshore (Hillsbrad) and Refuge Pointe (Arathi). Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     talent = { name = "Rend and Tear", rank = "1/5", tree = "feral", why = "WoW Forever Feral Tier 6: Increases damage done by your melee abilities against bleeding targets (synergizes with Rake/Rip)." },
     talentNote = "Rend and Tear (1/5) - FERAL Tree.",
     gearTip = "Prioritize Agility (Attack Power, Crit %, Dodge %) > Strength (2 Attack Power per point in Cat Form!) > Stamina.",

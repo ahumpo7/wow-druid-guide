@@ -631,7 +631,7 @@ const ROGUE_LEVEL_DATA = {
   },
   "26": {
     "title": "Dual Wield Spec (2/5) & Thalanaar / Shimmering Flats Quests",
-    "zone": "Thousand Needles (Thalanaar / Shimmering Flats)",
+    "zone": "Duskwood (Darkshire) & Wetlands (Menethil Harbor)",
     "zoneRange": "25-30",
     "hubs": "Thalanaar / Shimmering Flats",
     "zoneInstructions": "Complete 'Alien Egg', 'Wind Rider', and 'A Different Approach'. Clear the canyon cougars and wind serpents.",
@@ -708,7 +708,7 @@ const ROGUE_LEVEL_DATA = {
   },
   "29": {
     "title": "+50% OFF-HAND DAMAGE (5/5) & Mirage Raceway Prep",
-    "zone": "Thousand Needles (Shimmering Flats)",
+    "zone": "Hillsbrad Foothills (Southshore) & Arathi Highlands (Refuge Pointe)",
     "zoneRange": "25-30",
     "hubs": "Mirage Raceway",
     "zoneInstructions": "MAX DUAL WIELD SPECIALIZATION! Your off-hand weapon now deals a full +50% DAMAGE, completely negating the dual-wield damage reduction! Head east into the salt flats of Mirage Raceway. Level 30 Blade Flurry unlocks on next ding!",
@@ -731,7 +731,7 @@ const ROGUE_LEVEL_DATA = {
   },
   "30": {
     "title": "BLADE FLURRY UNLOCKED (1/1) - AOE CLEAVE GOD!",
-    "zone": "Thousand Needles (Shimmering Flats)",
+    "zone": "Hillsbrad Foothills (Southshore) & Arathi Highlands (Refuge Pointe)",
     "zoneRange": "30-35",
     "hubs": "Mirage Raceway",
     "zoneInstructions": "COMBAT MASTERSTROKE! Learn BLADE FLURRY! Increases your attack speed by 20% AND causes your attacks to strike an additional nearby enemy for 15 seconds on a 2-minute cooldown! You can now pull 2 mobs at once, pop Blade Flurry + Slice and Dice, and shred both targets simultaneously!",
@@ -767,7 +767,7 @@ const ROGUE_LEVEL_DATA = {
   },
   "31": {
     "title": "Sword Specialization (1/5) & Shimmering Flats Grind",
-    "zone": "Thousand Needles (Shimmering Flats)",
+    "zone": "Hillsbrad Foothills (Southshore) & Arathi Highlands (Refuge Pointe)",
     "zoneRange": "30-35",
     "hubs": "Mirage Raceway",
     "zoneInstructions": "The salt flats are a paradise for Combat Rogues! Dense turtles, scorpids, and basilisks with no obstructions. Pop Blade Flurry every 2 minutes and cleave pairs of mobs.",

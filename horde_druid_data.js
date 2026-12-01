@@ -607,11 +607,11 @@ const DRUID_LEVEL_DATA = {
     "dungeonGear": []
   },
   "27": {
-    "title": "Thousand Needles & Southern Westfall / Darkshore Questing & Exploration",
-    "zone": "Thousand Needles & Southern Westfall / Darkshore",
+    "title": "Duskwood & Wetlands Questing & Exploration",
+    "zone": "Duskwood & Wetlands",
     "zoneRange": "25-30",
     "hubs": "Thalanaar / Shimmering Flats, Darkshire",
-    "zoneInstructions": "Quest throughout Thousand Needles & Southern Westfall / Darkshore operating from Thalanaar / Shimmering Flats, Darkshire. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
+    "zoneInstructions": "Quest throughout Duskwood & Wetlands operating from Darkshire (Duskwood) and Menethil Harbor (Wetlands), Darkshire. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     "talent": {
       "name": "Predatory Strikes",
       "rank": "2/3",
@@ -630,11 +630,11 @@ const DRUID_LEVEL_DATA = {
     "dungeonGear": []
   },
   "28": {
-    "title": "Thousand Needles & Southern Westfall / Darkshore Questing & Exploration",
-    "zone": "Thousand Needles & Southern Westfall / Darkshore",
+    "title": "Duskwood & Wetlands Questing & Exploration",
+    "zone": "Duskwood & Wetlands",
     "zoneRange": "25-30",
     "hubs": "Thalanaar / Shimmering Flats, Darkshire",
-    "zoneInstructions": "Quest throughout Thousand Needles & Southern Westfall / Darkshore operating from Thalanaar / Shimmering Flats, Darkshire. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
+    "zoneInstructions": "Quest throughout Duskwood & Wetlands operating from Darkshire (Duskwood) and Menethil Harbor (Wetlands), Darkshire. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     "talent": {
       "name": "Predatory Strikes",
       "rank": "3/3",
@@ -659,11 +659,11 @@ const DRUID_LEVEL_DATA = {
     "dungeonGear": []
   },
   "29": {
-    "title": "Thousand Needles & Southern Westfall / Darkshore Questing & Exploration",
-    "zone": "Thousand Needles & Southern Westfall / Darkshore",
+    "title": "Duskwood & Wetlands Questing & Exploration",
+    "zone": "Duskwood & Wetlands",
     "zoneRange": "25-30",
     "hubs": "Thalanaar / Shimmering Flats, Darkshire",
-    "zoneInstructions": "Quest throughout Thousand Needles & Southern Westfall / Darkshore operating from Thalanaar / Shimmering Flats, Darkshire. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
+    "zoneInstructions": "Quest throughout Duskwood & Wetlands operating from Darkshire (Duskwood) and Menethil Harbor (Wetlands), Darkshire. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     "talent": {
       "name": "Blood Frenzy",
       "rank": "1/2",
@@ -690,11 +690,11 @@ const DRUID_LEVEL_DATA = {
     ]
   },
   "30": {
-    "title": "Thousand Needles & Southern Westfall / Darkshore Questing & Exploration",
-    "zone": "Thousand Needles & Southern Westfall / Darkshore",
+    "title": "Duskwood & Wetlands Questing & Exploration",
+    "zone": "Duskwood & Wetlands",
     "zoneRange": "25-30",
     "hubs": "Thalanaar / Shimmering Flats, Darkshire",
-    "zoneInstructions": "Quest throughout Thousand Needles & Southern Westfall / Darkshore operating from Thalanaar / Shimmering Flats, Darkshire. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
+    "zoneInstructions": "Quest throughout Duskwood & Wetlands operating from Darkshire (Duskwood) and Menethil Harbor (Wetlands), Darkshire. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     "talent": {
       "name": "Leader of the Pack",
       "rank": "1/1",
@@ -719,11 +719,11 @@ const DRUID_LEVEL_DATA = {
     "dungeonGear": []
   },
   "31": {
-    "title": "Thousand Needles (Shimmering Flats) Questing & Exploration",
-    "zone": "Thousand Needles (Shimmering Flats)",
+    "title": "Hillsbrad Foothills (Southshore) & Arathi Highlands (Refuge Pointe) Questing & Exploration",
+    "zone": "Hillsbrad Foothills (Southshore) & Arathi Highlands (Refuge Pointe)",
     "zoneRange": "30-35",
     "hubs": "Mirage Raceway, Thalanaar / Shimmering Flats",
-    "zoneInstructions": "Quest throughout Thousand Needles (Shimmering Flats) operating from Mirage Raceway, Thalanaar / Shimmering Flats. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
+    "zoneInstructions": "Quest throughout Hillsbrad Foothills (Southshore) & Arathi Highlands (Refuge Pointe) operating from Southshore (Hillsbrad) and Refuge Pointe (Arathi). Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     "talent": {
       "name": "Blood Frenzy",
       "rank": "2/2",
@@ -742,11 +742,11 @@ const DRUID_LEVEL_DATA = {
     "dungeonGear": []
   },
   "32": {
-    "title": "Thousand Needles (Shimmering Flats) Questing & Exploration",
-    "zone": "Thousand Needles (Shimmering Flats)",
+    "title": "Hillsbrad Foothills (Southshore) & Arathi Highlands (Refuge Pointe) Questing & Exploration",
+    "zone": "Hillsbrad Foothills (Southshore) & Arathi Highlands (Refuge Pointe)",
     "zoneRange": "30-35",
     "hubs": "Mirage Raceway, Thalanaar / Shimmering Flats",
-    "zoneInstructions": "Quest throughout Thousand Needles (Shimmering Flats) operating from Mirage Raceway, Thalanaar / Shimmering Flats. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
+    "zoneInstructions": "Quest throughout Hillsbrad Foothills (Southshore) & Arathi Highlands (Refuge Pointe) operating from Southshore (Hillsbrad) and Refuge Pointe (Arathi). Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     "talent": {
       "name": "Sharpened Claws",
       "rank": "1/3",
@@ -770,11 +770,11 @@ const DRUID_LEVEL_DATA = {
     "dungeonGear": []
   },
   "33": {
-    "title": "Thousand Needles (Shimmering Flats) Questing & Exploration",
-    "zone": "Thousand Needles (Shimmering Flats)",
+    "title": "Hillsbrad Foothills (Southshore) & Arathi Highlands (Refuge Pointe) Questing & Exploration",
+    "zone": "Hillsbrad Foothills (Southshore) & Arathi Highlands (Refuge Pointe)",
     "zoneRange": "30-35",
     "hubs": "Mirage Raceway, Thalanaar / Shimmering Flats",
-    "zoneInstructions": "Quest throughout Thousand Needles (Shimmering Flats) operating from Mirage Raceway, Thalanaar / Shimmering Flats. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
+    "zoneInstructions": "Quest throughout Hillsbrad Foothills (Southshore) & Arathi Highlands (Refuge Pointe) operating from Southshore (Hillsbrad) and Refuge Pointe (Arathi). Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     "talent": {
       "name": "Sharpened Claws",
       "rank": "2/3",
@@ -793,11 +793,11 @@ const DRUID_LEVEL_DATA = {
     "dungeonGear": []
   },
   "34": {
-    "title": "Thousand Needles (Shimmering Flats) Questing & Exploration",
-    "zone": "Thousand Needles (Shimmering Flats)",
+    "title": "Hillsbrad Foothills (Southshore) & Arathi Highlands (Refuge Pointe) Questing & Exploration",
+    "zone": "Hillsbrad Foothills (Southshore) & Arathi Highlands (Refuge Pointe)",
     "zoneRange": "30-35",
     "hubs": "Mirage Raceway, Thalanaar / Shimmering Flats",
-    "zoneInstructions": "Quest throughout Thousand Needles (Shimmering Flats) operating from Mirage Raceway, Thalanaar / Shimmering Flats. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
+    "zoneInstructions": "Quest throughout Hillsbrad Foothills (Southshore) & Arathi Highlands (Refuge Pointe) operating from Southshore (Hillsbrad) and Refuge Pointe (Arathi). Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     "talent": {
       "name": "Sharpened Claws",
       "rank": "3/3",
@@ -821,11 +821,11 @@ const DRUID_LEVEL_DATA = {
     "dungeonGear": []
   },
   "35": {
-    "title": "Thousand Needles (Shimmering Flats) Questing & Exploration",
-    "zone": "Thousand Needles (Shimmering Flats)",
+    "title": "Hillsbrad Foothills (Southshore) & Arathi Highlands (Refuge Pointe) Questing & Exploration",
+    "zone": "Hillsbrad Foothills (Southshore) & Arathi Highlands (Refuge Pointe)",
     "zoneRange": "30-35",
     "hubs": "Mirage Raceway, Thalanaar / Shimmering Flats",
-    "zoneInstructions": "Quest throughout Thousand Needles (Shimmering Flats) operating from Mirage Raceway, Thalanaar / Shimmering Flats. Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
+    "zoneInstructions": "Quest throughout Hillsbrad Foothills (Southshore) & Arathi Highlands (Refuge Pointe) operating from Southshore (Hillsbrad) and Refuge Pointe (Arathi). Maintain your Feral Cat Form speed outdoors. Prioritize Agility and Strength for high physical burst and fast kills.",
     "talent": {
       "name": "Rend and Tear",
       "rank": "1/5",

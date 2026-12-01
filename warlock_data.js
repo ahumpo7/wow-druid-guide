@@ -587,11 +587,11 @@ const WARLOCK_LEVEL_DATA = {
     "dungeonGear": []
   },
   "25": {
-    "title": "Nightfall (1/2) & Thousand Needles Arrival",
-    "zone": "Thousand Needles (Thalanaar / Shimmering Flats)",
+    "title": "Nightfall (1/2) & Duskwood & Wetlands Quests",
+    "zone": "Duskwood (Darkshire) & Wetlands (Menethil Harbor)",
     "zoneRange": "25-30",
     "hubs": "Thalanaar / Shimmering Flats (Flight Master, Innkeeper)",
-    "zoneInstructions": "Head south through Westfall / Redridge Mountains into Thousand Needles! Climb the elevator and reach Thalanaar / Shimmering Flats on top of the canyon needle. Grab the Flight Path! Pick up 'Alien Egg', 'Wind Rider', and 'A Different Approach'.",
+    "zoneInstructions": "Quest through Duskwood (Darkshire) and Wetlands (Menethil Harbor) and reach Thalanaar / Shimmering Flats on top of the canyon needle. Grab the Flight Path! Pick up 'Alien Egg', 'Wind Rider', and 'A Different Approach'.",
     "talent": {
       "name": "Amplify Curse",
       "rank": "1/1",
@@ -610,7 +610,7 @@ const WARLOCK_LEVEL_DATA = {
   },
   "26": {
     "title": "NIGHTFALL (2/2) & Gravestone Scepter Prep",
-    "zone": "Thousand Needles & Ashenvale (Astranaar)",
+    "zone": "Duskwood (Darkshire) & Ashenvale (Astranaar)",
     "zoneRange": "25-30",
     "hubs": "Thalanaar / Shimmering Flats, Astranaar",
     "zoneInstructions": "Max out Nightfall to 2/2 (4% proc chance per tick). With Corruption and Drain Life ticking simultaneously, Nightfall procs frequently! Pick up 'Blackfathom Villainy' for Blackfathom Deeps—the quest reward is the legendary GRAVESTONE SCEPTER (29.0 DPS Shadow Wand!).",
@@ -642,10 +642,10 @@ const WARLOCK_LEVEL_DATA = {
   },
   "27": {
     "title": "Grim Reach (1/2) & Shimmering Flats Entrance",
-    "zone": "Thousand Needles (Thalanaar / Shimmering Flats)",
+    "zone": "Duskwood (Darkshire) & Wetlands (Menethil Harbor)",
     "zoneRange": "25-30",
     "hubs": "Thalanaar / Shimmering Flats",
-    "zoneInstructions": "Clear the Galak Centaur camps in the Thousand Needles basin. Complete 'Assault on Thalanaar / Shimmering Flats'. Turn in 'Alien Egg'.",
+    "zoneInstructions": "Clear the Galak Centaur camps in the Duskwood / Wetlands basin. Complete 'Assault on Thalanaar / Shimmering Flats'. Turn in 'Alien Egg'.",
     "talent": {
       "name": "Nightfall",
       "rank": "2/2",
@@ -691,7 +691,7 @@ const WARLOCK_LEVEL_DATA = {
   },
   "29": {
     "title": "Improved Drain Life (1/5) & Level 30 Preparation",
-    "zone": "Thousand Needles (Mirage Raceway)",
+    "zone": "Hillsbrad Foothills (Southshore)",
     "zoneRange": "25-30",
     "hubs": "Mirage Raceway (Shimmering Flats)",
     "zoneInstructions": "Head east into the Shimmering Flats! Grab the quests at the Gnomish and Goblin race track: 'Rocket Car Parts', 'Salt Flat Venom', and 'Hardened Shells'. Prepare for Level 30 Felhunter quest!",
@@ -712,10 +712,10 @@ const WARLOCK_LEVEL_DATA = {
   },
   "30": {
     "title": "SIPHON LIFE UNLOCKED (1/1) & FELHUNTER MINION!",
-    "zone": "Thousand Needles -> Ratchet -> Stormwind (The Slaughtered Lamb)",
+    "zone": "Duskwood -> Wetlands -> Stormwind (The Slaughtered Lamb)",
     "zoneRange": "30-35",
     "hubs": "Thalanaar / Shimmering Flats, Mirage Raceway, Stormwind (The Slaughtered Lamb)",
-    "zoneInstructions": "MASSIVE MILESTONE! 1) Train SIPHON LIFE—a permanent 30-second heal-over-time that damages the enemy while continually healing you! 2) Accept 'Tome of the Cabal' (Felhunter Class Quest) from Strahad Farsan / Gakin in Stormwind (The Slaughtered Lamb). Travel to Ratchet, Hillsbrad, and Thousand Needles to gather the pages and summon your Felhunter (magic devourer and caster slayer)!",
+    "zoneInstructions": "MASSIVE MILESTONE! 1) Train SIPHON LIFE—a permanent 30-second heal-over-time that damages the enemy while continually healing you! 2) Accept 'Tome of the Cabal' (Felhunter Class Quest) from Strahad Farsan / Gakin in Stormwind (The Slaughtered Lamb). Travel to Ratchet, Hillsbrad, and Duskwood / Wetlands to gather the pages and summon your Felhunter (magic devourer and caster slayer)!",
     "talent": {
       "name": "Siphon Life",
       "rank": "1/1",
@@ -749,7 +749,7 @@ const WARLOCK_LEVEL_DATA = {
   },
   "31": {
     "title": "Shadow Mastery (1/5) & Shimmering Flats Speedrun",
-    "zone": "Thousand Needles (Shimmering Flats)",
+    "zone": "Hillsbrad Foothills (Southshore) & Arathi Highlands (Refuge Pointe)",
     "zoneRange": "30-35",
     "hubs": "Mirage Raceway",
     "zoneInstructions": "The Shimmering Flats is the single best solo grinding zone in the game! Mobs are densely packed turtles, basilisks, and scorpids with no line of sight obstructions. Dot 2-3 mobs simultaneously and let Siphon Life heal you through everything!",
@@ -1081,7 +1081,7 @@ const WARLOCK_LEVEL_DATA = {
     "zone": "Feralas (Feathermoon Stronghold)",
     "zoneRange": "40-45",
     "hubs": "Feathermoon Stronghold (Flight Master, Innkeeper)",
-    "zoneInstructions": "Travel west through Thousand Needles into Feralas! Reach Feathermoon Stronghold and grab the Flight Path. Pick up 'A New Cloak's Sheen', 'Gordunni Cobalt', and 'The Woodpaw Gnolls'.",
+    "zoneInstructions": "Travel from Desolace / Nijel's Point into Feralas! Reach Feathermoon Stronghold and grab the Flight Path. Pick up 'A New Cloak's Sheen', 'Gordunni Cobalt', and 'The Woodpaw Gnolls'.",
     "talent": {
       "name": "Demonic Embrace",
       "rank": "3/5",
