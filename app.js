@@ -1045,55 +1045,132 @@ function hideItemTooltip() {
   if (tooltipEl) tooltipEl.style.display = "none";
 }
 
-// Upgrade Advisor
+// Upgrade Advisor (Usable Now + Next 2 Levels, with Working Category & Source Filters)
+function getUpgradeCatalog(cls) {
+  if (cls === "warlock") {
+    return [
+      { lvl: 1, name: "Bent Staff / Starter Robe", slot: "Main Hand", cat: "weapon", srcType: "quest", source: "Northshire Starting Quests", stats: "4.5 DPS", why: "Immediate starter weapon & cloth from Northshire Valley quests." },
+      { lvl: 3, name: "Linen Boots & Belt", slot: "Feet / Waist", cat: "acc", srcType: "ah", source: "Tailoring / Auction House", stats: "+22 Armor, +1 Stamina", why: "Cheap Tailoring/AH pieces to fill empty armor slots early." },
+      { lvl: 5, name: "Lesser Magic Wand", slot: "Ranged / Wand", cat: "weapon", srcType: "ah", source: "Enchanting (10) / Auction House", stats: "11.3 DPS Fire", why: "Crucial zero-mana wanding — saves huge mana every pull!" },
+      { lvl: 6, name: "Soft-Soled Linen Boots", slot: "Feet", cat: "acc", srcType: "ah", source: "Tailoring (40) / AH", stats: "24 Armor, +2 Spirit", why: "Easy early cloth boot upgrade in Goldshire / Stormwind." },
+      { lvl: 8, name: "Simple Linen Pants / Gloves", slot: "Legs / Gloves", cat: "core", srcType: "ah", source: "Tailoring / Auction House", stats: "+3 Int, +2 Stam", why: "Look for 'of the Owl' or 'of the Eagle' greens on the AH." },
+      { lvl: 10, name: "Lion's Pride / Westfall Cloth Robes", slot: "Chest", cat: "core", srcType: "quest", source: "Elwynn / Westfall Quests", stats: "+4 Int, +3 Stam", why: "Guaranteed quest robes as you enter Westfall at Level 10." },
+      { lvl: 12, name: "Staff of Westfall / Emberstone", slot: "Main Hand", cat: "weapon", srcType: "quest", source: "Westfall / Deadmines Quest", stats: "+7 Int, +4 Stam, +5 Spirit", why: "Big early caster stat stick from Westfall questline." },
+      { lvl: 13, name: "Greater Magic Wand", slot: "Ranged / Wand", cat: "weapon", srcType: "ah", source: "Enchanting (75) / Auction House", stats: "17.5 DPS Arcane", why: "Massive DPS leap! Out-damages Shadow Bolt without spending mana." },
+      { lvl: 16, name: "Spidersilk Boots & Belt", slot: "Feet / Waist", cat: "acc", srcType: "ah", source: "Tailoring / Auction House", stats: "+4 Stam, +4 Int", why: "Solid Stamina/Intellect pieces for Life Tap sustain." },
+      { lvl: 18, name: "Invoker's / Eagle Cloth Set", slot: "Chest / Legs", cat: "core", srcType: "ah", source: "Auction House ('of the Eagle')", stats: "+6 Stam, +6 Int", why: "Prioritize Stamina + Intellect greens while leveling in Redridge." },
+      { lvl: 21, name: "Azure Silk Hood / Pants", slot: "Head / Legs", cat: "core", srcType: "ah", source: "Tailoring (150) / AH", stats: "+8 Int, +6 Frost/Spell", why: "First strong crafted head & leg options in the 20s." },
+      { lvl: 24, name: "Robes of Arugal", slot: "Chest", cat: "core", srcType: "quest", source: "Baron Silverlaine (SFK)", stats: "+10 Int, +5 Spirit, +3 Agi", why: "Best caster robe until late 30s if grouping." },
+      { lvl: 25, name: "Duskwood 'of Shadow Wrath' Gear", slot: "Wrists / Hands", cat: "acc", srcType: "ah", source: "Auction House", stats: "+9 Shadow Spell Power", why: "Boosts Corruption, Bane of Agony, and Drain Life simultaneously!" },
+      { lvl: 27, name: "Gravestone Scepter", slot: "Ranged / Wand", cat: "weapon", srcType: "quest", source: "Blackfathom Villainy (BFD Quest)", stats: "29.0 DPS Shadow", why: "Best wand in the 27-40 bracket!" },
+      { lvl: 32, name: "Crimson Silk Vest / Gloves", slot: "Chest / Hands", cat: "core", srcType: "ah", source: "Tailoring (195) / AH", stats: "+12 Int, +8 Fire/Spell", why: "Great mid-30s Tailoring upgrades." },
+      { lvl: 39, name: "Robe of the Lich", slot: "Chest", cat: "core", srcType: "quest", source: "Amnennar (RFD)", stats: "+20 Stamina, +14 Shadow Power", why: "Massive shadow power and stamina." },
+      { lvl: 42, name: "Nether Force Wand", slot: "Ranged / Wand", cat: "weapon", srcType: "quest", source: "Tanaris Quest", stats: "40.5 DPS Shadow", why: "High DPS shadow wand." },
+      { lvl: 45, name: "Zum'rah's Vexing Cane", slot: "Main Hand", cat: "weapon", srcType: "quest", source: "Witch Doctor Zum'rah (ZF)", stats: "+21 Shadow Power", why: "Top tier caster staff." },
+      { lvl: 57, name: "Robe of the Void", slot: "Chest", cat: "core", srcType: "ah", source: "Tailoring (300)", stats: "+46 Shadow Power, Heal 1200", why: "Epic Warlock chestpiece." }
+    ];
+  }
+  if (cls === "rogue") {
+    return [
+      { lvl: 1, name: "Worn Shortbow / Starter Dagger", slot: "Main Hand", cat: "weapon", srcType: "quest", source: "Coldridge Valley Quests", stats: "3.9 DPS", why: "Immediate starter weapon from Anvilmar quests." },
+      { lvl: 3, name: "Handcrafted Leather Boots & Belt", slot: "Feet / Waist", cat: "acc", srcType: "ah", source: "Leatherworking / AH", stats: "+22 Armor, +1 Agi", why: "Cheap early leather pieces to fill empty slots." },
+      { lvl: 5, name: "Light Leather Pants & Tunic", slot: "Chest / Legs", cat: "core", srcType: "ah", source: "Leatherworking / AH", stats: "+38 Armor, +2 Agi", why: "Early Kharanos / Ironforge crafted armor." },
+      { lvl: 7, name: "Keen Machete / Vendor 1H Sword", slot: "Main Hand", cat: "weapon", srcType: "ah", source: "Kharanos / Ironforge Vendor", stats: "7.5 DPS Sword", why: "Slow, high-damage main hand hits harder with Sinister Strike!" },
+      { lvl: 10, name: "Dual Wield Off-Hand Dagger", slot: "Off-Hand", cat: "weapon", srcType: "quest", source: "Westfall / Loch Modan Quests", stats: "8.2 DPS Fast Dagger", why: "Train Dual Wield at Level 10 and equip a fast off-hand." },
+      { lvl: 14, name: "Embossed Leather Gloves & Boots", slot: "Hands / Feet", cat: "acc", srcType: "ah", source: "Leatherworking / AH", stats: "+4 Agility, +3 Stamina", why: "Great 'of the Monkey' / 'of the Tiger' Agility leather." },
+      { lvl: 17, name: "Thief's Blade", slot: "Main Hand", cat: "weapon", srcType: "ah", source: "World Drop / Auction House", stats: "16.5 DPS Sword, +3 Agi, +2 Str", why: "Superb Combat sword upgrade." },
+      { lvl: 19, name: "Feet of the Lynx", slot: "Feet", cat: "acc", srcType: "ah", source: "World Drop / Auction House", stats: "63 Armor, +8 Agi, +3 Str", why: "Best physical boots in early game." },
+      { lvl: 25, name: "Triprunner Dungarees", slot: "Legs", cat: "core", srcType: "quest", source: "Rig Wars (Gnomeregan Quest)", stats: "+18 Agility, +6 Stamina", why: "Massive agility pants upgrade!" },
+      { lvl: 30, name: "Sword of Omen", slot: "Main Hand", cat: "weapon", srcType: "quest", source: "Scarlet Monastery Quest", stats: "22.2 DPS, +7 Str, +5 Agi", why: "Premier quest sword (procs Hack and Slash!)." },
+      { lvl: 40, name: "Vanquisher's Sword", slot: "Main Hand", cat: "weapon", srcType: "quest", source: "Bring the Light (RFD Quest)", stats: "30.6 DPS, +28 Attack Power", why: "Guaranteed sword upgrade at 40." },
+      { lvl: 45, name: "Thrash Blade", slot: "Main Hand", cat: "weapon", srcType: "quest", source: "Maraudon Quest", stats: "39.4 DPS, Extra Attack Proc", why: "#1 leveling sword in Classic WoW!" },
+      { lvl: 57, name: "Mirah's Song", slot: "Off-Hand", cat: "weapon", srcType: "quest", source: "Scholomance Quest", stats: "+9 Agi, +9 Str, 39.4 DPS", why: "Premier off-hand sword for Combat Rogues." }
+    ];
+  }
+  return [
+    { lvl: 1, name: "Walking Stick / Starter Leather", slot: "Main Hand", cat: "weapon", srcType: "quest", source: "Zephras Isle / Teldrassil Quests", stats: "5.1 DPS Staff", why: "Starter 2H staff for early Wrath + melee." },
+    { lvl: 5, name: "Light Leather Armor Set", slot: "Chest / Legs", cat: "core", srcType: "ah", source: "Leatherworking / AH", stats: "+3 Agi, +2 Stam", why: "Cheap Agility/Stamina leather for early questing." },
+    { lvl: 10, name: "Crescent Staff", slot: "Main Hand", cat: "weapon", srcType: "quest", source: "Wailing Caverns Quest", stats: "20.3 DPS, +7 Str, +7 Agi, +7 Stam", why: "Best early Feral weapon! Cat Form scales directly with 2H weapon DPS in WoW Forever." },
+    { lvl: 14, name: "Darkshore 'of the Monkey' Belt & Boots", slot: "Waist / Feet", cat: "acc", srcType: "ah", source: "Auction House / Darkshore Quests", stats: "+5 Agi, +5 Stam", why: "Agility & Stamina scale both Cat DPS and Bear survival." },
+    { lvl: 18, name: "Leggings of the Fang", slot: "Legs", cat: "core", srcType: "quest", source: "Lord Cobrahn (Wailing Caverns)", stats: "74 Armor, +5 Agi, +4 Stam, +9 Spirit", why: "Superb dungeon agility leather pants." },
+    { lvl: 19, name: "Feet of the Lynx", slot: "Feet", cat: "acc", srcType: "ah", source: "World Drop / Auction House", stats: "63 Armor, +8 Agi, +3 Str", why: "Premier early physical leather boots." },
+    { lvl: 24, name: "Duskwood 'of the Tiger' Gloves & Bracers", slot: "Hands / Wrists", cat: "acc", srcType: "ah", source: "Auction House / Duskwood Quests", stats: "+7 Agi, +7 Str", why: "Boosts Cat Form Attack Power & Crit right in your mid-20s." },
+    { lvl: 25, name: "Triprunner Dungarees", slot: "Legs", cat: "core", srcType: "quest", source: "Rig Wars (Gnomeregan Quest)", stats: "+18 Agility, +6 Stamina", why: "Top agility pants for Cat Form." },
+    { lvl: 27, name: "Nightscape / Duskwood Leather Chest", slot: "Chest", cat: "core", srcType: "ah", source: "Leatherworking / AH", stats: "+10 Agi, +8 Stam", why: "Great solo chest upgrade usable right now in Duskwood/Wetlands." },
+    { lvl: 28, name: "Heavy 2H Mace / Staff (30+ DPS)", slot: "Main Hand", cat: "weapon", srcType: "ah", source: "Auction House / Wetlands Quests", stats: "28-32 DPS, +Str/+Agi", why: "WoW Forever scales Cat Form damage directly from 2H weapon DPS!" },
+    { lvl: 29, name: "Manual Crowd Pummeler", slot: "Main Hand", cat: "weapon", srcType: "quest", source: "Gnomeregan (Crowd Pummeler 9-60)", stats: "31.5 DPS, +16 Str, +5 Agi, +50% Haste", why: "Legendary Feral weapon — huge burst upgrade within 1-2 levels!" },
+    { lvl: 40, name: "Wolfshead Helm", slot: "Head", cat: "core", srcType: "ah", source: "Leatherworking (225) / AH", stats: "+20 Energy on Cat Shift", why: "BiS forever for Feral shifting!" },
+    { lvl: 43, name: "Warden Staff", slot: "Main Hand", cat: "weapon", srcType: "ah", source: "World Drop / Auction House", stats: "39.9 DPS, +260 Armor, +10 Stam", why: "Epic Feral Bear tanking staff." }
+  ];
+}
+
+function getFilteredUpgrades(lvl, filter = "all") {
+  const catalog = getUpgradeCatalog(activeClass);
+  // Show items usable NOW (within recent bracket up to lvl) + upcoming items within +2 levels (u.lvl <= lvl + 2)
+  const maxLvl = lvl + 2;
+  const matchesFilter = (u) => {
+    if (!filter || filter === "all") return true;
+    if (filter === "weapon") return u.cat === "weapon";
+    if (filter === "chest-legs") return u.cat === "core";
+    if (filter === "accessories") return u.cat === "acc";
+    if (filter === "ah") return u.srcType === "ah";
+    if (filter === "quest") return u.srcType === "quest";
+    return true;
+  };
+
+  const filtered = catalog.filter(matchesFilter);
+  const upcoming = filtered.filter(u => u.lvl > lvl && u.lvl <= maxLvl);
+  const usablePool = filtered.filter(u => u.lvl <= lvl);
+  // Keep recent usable items (within 8 levels) plus the highest-level usable weapon & armor so you always see what you can wear right now
+  const recentUsable = usablePool.filter(u => u.lvl >= Math.max(1, lvl - 8));
+  if (recentUsable.length === 0 && usablePool.length > 0) {
+    recentUsable.push(usablePool[usablePool.length - 1]);
+  }
+  // Combine usable now + upcoming (+1/+2 lvls), sorted by level
+  return [...recentUsable, ...upcoming].sort((a, b) => a.lvl - b.lvl);
+}
+
 function renderUpgradeAdvisor(lvl, filter = currentAdvisorFilter) {
   currentAdvisorFilter = filter;
-  const container = document.getElementById("advisorCardsContainer") || document.getElementById("upgradeAdvisorContainer");
   const badgeEl = document.getElementById("advisorLevelBadge");
   if (badgeEl) badgeEl.textContent = lvl;
-  if (!container) return;
 
-  const isWarlock = activeClass === "warlock";
-  const upgrades = isWarlock ? [
-    { lvl: 5, name: "Lesser Magic Wand", slot: "Ranged / Wand", source: "Enchanting (10) / AH", dps: "11.3 DPS", why: "Crucial zero-mana wanding" },
-    { lvl: 13, name: "Greater Magic Wand", slot: "Ranged / Wand", source: "Enchanting (75) / AH", dps: "17.5 DPS", why: "Massive DPS leap for early leveling" },
-    { lvl: 24, name: "Robes of Arugal", slot: "Chest", source: "Baron Silverlaine (SFK)", stats: "+10 Int, +5 Spirit", why: "Best caster robe until late 30s" },
-    { lvl: 27, name: "Gravestone Scepter", slot: "Ranged / Wand", source: "Blackfathom Villainy quest (BFD)", stats: "29.0 DPS, Shadow Damage", why: "👑 Best wand in the entire 20-40 bracket!" },
-    { lvl: 39, name: "Robe of the Lich", slot: "Chest", source: "Amnennar (RFD)", stats: "+20 Stamina, +14 Shadow Damage", why: "Massive shadow power and stamina" },
-    { lvl: 42, name: "Nether Force Wand", slot: "Ranged / Wand", source: "Tanaris Quest", stats: "40.5 DPS, Shadow Damage", why: "High DPS shadow wand" },
-    { lvl: 45, name: "Zum'rah's Vexing Cane", slot: "Main Hand", source: "Witch Doctor Zum'rah (ZF)", stats: "+21 Shadow Damage", why: "Top tier caster staff" },
-    { lvl: 57, name: "Robe of the Void", slot: "Chest", source: "Tailoring (300)", stats: "+46 Shadow Damage, Heal 1200", why: "Legendary Classic Warlock chestpiece" }
-  ] : (activeClass === "rogue" ? [
-    { lvl: 13, name: "Beholder's Eye", slot: "Main Hand", source: "Wandering Eye of Kilrogg", stats: "11.1 DPS, +2 Agi, +1 Stam", why: "⭐ Currently equipped on Phana!" },
-    { lvl: 15, name: "Grizzly Jerkin", slot: "Chest", source: "World Drop (Barrens)", stats: "88 Armor, +6 Str, +5 Stam", why: "⭐ Currently equipped on Phana!" },
-    { lvl: 17, name: "Thief's Blade", slot: "Main Hand", source: "World Drop / AH", stats: "16.5 DPS, +3 Agi, +2 Str", why: "Superb Combat sword upgrade" },
-    { lvl: 19, name: "Feet of the Lynx", slot: "Feet", source: "World Drop / AH", stats: "63 Armor, +8 Agi, +3 Str", why: "Best physical boots in early game" },
-    { lvl: 25, name: "Triprunner Dungarees", slot: "Legs", source: "Rig Wars (Gnomeregan quest)", stats: "+18 Agility, +6 Stamina", why: "👑 God-tier agility pants!" },
-    { lvl: 30, name: "Sword of Omen", slot: "Main Hand", source: "Scarlet Monastery Quest", stats: "22.2 DPS, +7 Str, +5 Agi", why: "Premier quest sword" },
-    { lvl: 40, name: "Vanquisher's Sword", slot: "Main Hand", source: "Bring the Light (RFD quest)", stats: "30.6 DPS, +28 Attack Power", why: "Guaranteed sword upgrade at 40" },
-    { lvl: 45, name: "Thrash Blade", slot: "Main Hand", source: "Corruption of Earth and Seed (Maraudon)", stats: "39.4 DPS, Extra Attack Proc", why: "👑 Undisputed #1 leveling sword in Classic WoW!" },
-    { lvl: 57, name: "Mirah's Song", slot: "Off-Hand", source: "Kirtonos the Herald (Scholomance)", stats: "+9 Agi, +9 Str, 39.4 DPS", why: "👑 Premier off-hand sword for Combat Rogues" }
-  ] : [
-    { lvl: 10, name: "Crescent Staff", slot: "Main Hand", source: "Leaders of the Fang (Wailing Caverns quest)", stats: "20.3 DPS, +7 Str, +7 Agi, +7 Stam", why: "👑 Single greatest early Feral leveling weapon!" },
-    { lvl: 18, name: "Leggings of the Fang", slot: "Legs", source: "Lord Cobrahn (Wailing Caverns)", stats: "74 Armor, +5 Agi, +4 Stam, +9 Spirit", why: "Superb dungeon agility leather pants" },
-    { lvl: 19, name: "Feet of the Lynx", slot: "Feet", source: "World Drop / AH", stats: "63 Armor, +8 Agi, +3 Str", why: "Premier early physical leather boots" },
-    { lvl: 25, name: "Triprunner Dungarees", slot: "Legs", source: "Rig Wars (Gnomeregan quest)", stats: "+18 Agility, +6 Stamina", why: "👑 God-tier agility pants for Cat Form" },
-    { lvl: 29, name: "Manual Crowd Pummeler", slot: "Main Hand", source: "Crowd Pummeler 9-60 (Gnomeregan)", stats: "+16 Str, +5 Agi, +50% Attack Speed (30s)", why: "👑 Legendary Feral weapon! Stockpile for high DPS bursts!" },
-    { lvl: 40, name: "Wolfshead Helm", slot: "Head", source: "Leatherworking (225)", stats: "+20 Energy on Cat Shift, +5 Rage on Bear Shift", why: "👑 BiS forever for Feral powershifting!" },
-    { lvl: 43, name: "Warden Staff", slot: "Main Hand", source: "World Drop / AH", stats: "+260 Armor, +10 Defense, +10 Stamina", why: "🔥 Legendary BoE Epic Staff for Feral Bear tanking!" }
-  ]);
+  const items = getFilteredUpgrades(lvl, filter);
+  const renderCards = (list) => {
+    if (!list || list.length === 0) {
+      return `<div style="padding:14px; color: var(--text-muted); font-size:0.9rem;">No upgrades in this category between Level ${Math.max(1, lvl - 8)} and Level ${lvl + 2}. Try <strong>All Slots</strong>!</div>`;
+    }
+    return list.map(u => {
+      const isNow = u.lvl <= lvl;
+      const statusTag = isNow
+        ? `<span style="color:#4ade80; font-weight:700; font-size:0.75rem;">✓ Usable Now</span>`
+        : `<span style="color:#fbbf24; font-weight:700; font-size:0.75rem;">⏳ Next (+${u.lvl - lvl} Lvl)</span>`;
+      return `
+        <div class="upgrade-card ${isNow ? 'available-now' : 'upcoming'}">
+          <div class="upgrade-header">
+            <span class="upgrade-lvl">Lvl ${u.lvl}</span>
+            <strong>${u.name}</strong>
+            <span class="upgrade-slot">${u.slot}</span>
+            ${statusTag}
+          </div>
+          <div class="upgrade-source">📍 ${u.source}${u.stats ? ` • <strong>${u.stats}</strong>` : ''}</div>
+          <div class="upgrade-why">${u.why}</div>
+        </div>
+      `;
+    }).join("");
+  };
 
-  container.innerHTML = upgrades.map(u => `
-    <div class="upgrade-card ${u.lvl <= lvl ? 'available-now' : 'upcoming'}">
-      <div class="upgrade-header">
-        <span class="upgrade-lvl">Lvl ${u.lvl}</span>
-        <strong>${u.name}</strong>
-        <span class="upgrade-slot">${u.slot}</span>
-      </div>
-      <div class="upgrade-source">📍 ${u.source}</div>
-      <div class="upgrade-why">${u.why}</div>
-    </div>
-  `).join("");
+  const container = document.getElementById("advisorCardsContainer") || document.getElementById("upgradeAdvisorContainer");
+  if (container) {
+    container.innerHTML = renderCards(items);
+  }
+
+  // Also populate Tab 1 (Level Codex) Optimal Non-Dungeon Gear section
+  const mainGearEl = document.getElementById("nonDungeonGearMainContainer");
+  if (mainGearEl) {
+    const codexItems = getFilteredUpgrades(lvl, "all");
+    mainGearEl.innerHTML = `<div class="advisor-cards-grid">${renderCards(codexItems)}</div>`;
+  }
 }
 window.renderUpgradeAdvisor = renderUpgradeAdvisor;
 
