@@ -1,5 +1,5 @@
 /**
- * WoW Forever - Horde Warlock Leveling Codex (1-60)
+ * WoW Forever - Alliance Warlock Leveling Codex (1-60)
  * Optimal Solo Leveling: Affliction Drain Tank & Wand Spec
  * Comprehensive quest routes, talent paths, trainer spells, rotations, and gear upgrades.
  */
@@ -34,7 +34,7 @@ const WARLOCK_LEVEL_DATA = {
     "zone": "Elwynn Forest (Northshire Valley)",
     "zoneRange": "1-6",
     "hubs": "Northshire Abbey",
-    "zoneInstructions": "Pick up 'Scavenging Northshire Abbey' and 'Night Web's Hollow'. Kill Scavengers and Duskbats around Northshire Abbey. Train Corruption at Level 4 immediately when you return.",
+    "zoneInstructions": "Pick up 'Scavenging Northshire Abbey' and 'Echo Ridge Mine'. Kill Scavengers and Duskbats around Northshire Abbey. Train Corruption at Level 4 immediately when you return.",
     "talent": null,
     "talentNote": "Talents unlock at Level 10.",
     "trainerTrain": [],
@@ -46,11 +46,11 @@ const WARLOCK_LEVEL_DATA = {
     "dungeonGear": []
   },
   "3": {
-    "title": "Night Web's Hollow Spider Clearing",
+    "title": "Echo Ridge Mine Spider Clearing",
     "zone": "Elwynn Forest (Northshire Valley)",
     "zoneRange": "1-6",
     "hubs": "Northshire Abbey",
-    "zoneInstructions": "Enter Night Web's Hollow and kill Young Night Web Spiders and Night Web Spiders. Collect Venom Glands and Ichor. Save cloth for First Aid bandages.",
+    "zoneInstructions": "Enter Echo Ridge Mine and kill Young Kobold Laborers and Kobold Laborers. Collect Venom Glands and Ichor. Save cloth for First Aid bandages.",
     "talent": null,
     "talentNote": "Talents unlock at Level 10.",
     "trainerTrain": [],
@@ -114,7 +114,7 @@ const WARLOCK_LEVEL_DATA = {
     "zone": "Elwynn Forest (Goldshire)",
     "zoneRange": "6-10",
     "hubs": "Goldshire (Innkeeper Renee, Flight Master Karos Razok)",
-    "zoneInstructions": "Set your Hearthstone at the Gallows End Tavern in Goldshire. Speak to Apprentice Aleister and Deathguard Simmer. Learn Life Tap (Rank 1)—your engine of infinite mana. Pick up 'A New Plague', 'A Putrid Task', and 'The Chill Web Spider'.",
+    "zoneInstructions": "Set your Hearthstone at the Gallows End Tavern in Goldshire. Speak to Apprentice Aleister and Deathguard Simmer. Learn Life Tap (Rank 1)—your engine of infinite mana. Pick up 'A New Plague', 'Kobold Candles', and 'The Chill Web Spider'.",
     "talent": null,
     "talentNote": "Talents unlock at Level 10.",
     "trainerTrain": [
@@ -132,11 +132,11 @@ const WARLOCK_LEVEL_DATA = {
     "dungeonGear": []
   },
   "7": {
-    "title": "Garren's Haunt & Fields of Tirisfal",
+    "title": "Jasperlode Mine & Fields of Elwynn Forest",
     "zone": "Elwynn Forest (Goldshire)",
     "zoneRange": "6-10",
     "hubs": "Goldshire",
-    "zoneInstructions": "Head east to Garren's Haunt for 'A Putrid Task' and kill Rotting Dead and Ravaged Corpse. Collect Putrid Claws. Be cautious of wandering Son of Arugal (level 24 elite roaming nearby silverpine border).",
+    "zoneInstructions": "Head east to Jasperlode Mine for 'Kobold Candles' and kill Rotting Dead and Ravaged Corpse. Collect Putrid Claws. Be cautious of wandering Son of Arugal (level 24 elite roaming nearby Westfall border).",
     "talent": null,
     "talentNote": "Talents unlock at Level 10.",
     "trainerTrain": [],
@@ -152,7 +152,7 @@ const WARLOCK_LEVEL_DATA = {
     "zone": "Elwynn Forest (Goldshire)",
     "zoneRange": "6-10",
     "hubs": "Goldshire",
-    "zoneInstructions": "Visit Maximillian Crowe / Gakin the Darkbinder (Warlock Trainer) in Goldshire. Train Bane of Agony (Rank 1) and Fear (Rank 1)—your ultimate crowd control tool. Pick up 'The Haunted Mills' and 'At War with the Scarlet Crusade'.",
+    "zoneInstructions": "Visit Maximillian Crowe / Gakin the Darkbinder (Warlock Trainer) in Goldshire. Train Bane of Agony (Rank 1) and Fear (Rank 1)—your ultimate crowd control tool. Pick up 'Westbrook Garrison Needs Help!' and 'Bounty on Garrick Padfoot'.",
     "talent": null,
     "talentNote": "Talents unlock at Level 10.",
     "trainerTrain": [
@@ -165,15 +165,15 @@ const WARLOCK_LEVEL_DATA = {
       "Cast Fear if mob reaches melee range or if you pull two mobs",
       "Wand down the feared target safely!"
     ],
-    "gearTip": "Keep your Wand equipped and stay topped on Food/Water before venturing into Agamand Mills.",
+    "gearTip": "Keep your Wand equipped and stay topped on Food/Water before venturing into Brackwell Pumpkin Patch.",
     "dungeonGear": []
   },
   "9": {
-    "title": "Agamand Mills & Scarlet Crusade Camp",
-    "zone": "Elwynn Forest (Agamand Mills)",
+    "title": "Brackwell Pumpkin Patch & Defias Brotherhood Camp",
+    "zone": "Elwynn Forest (Brackwell Pumpkin Patch)",
     "zoneRange": "6-10",
     "hubs": "Goldshire",
-    "zoneInstructions": "Head northwest to Agamand Mills. Kill Vicious Night Web Spiders and Scarlet Converts / Initiates for Captain Perrine. Gather Devlin's Remains. Prepare your gold and reagents for Level 10!",
+    "zoneInstructions": "Head northwest to Brackwell Pumpkin Patch. Kill Vicious Kobold Laborers and Defias Thugs / Highwaymen for Captain Perrine. Gather Devlin's Remains. Prepare your gold and reagents for Level 10!",
     "talent": null,
     "talentNote": "First talent point at Level 10! You will choose Improved Corruption.",
     "trainerTrain": [],
@@ -181,15 +181,15 @@ const WARLOCK_LEVEL_DATA = {
     "rotation": [
       "Bane of Agony -> Corruption -> Immolate -> Wand. Use Fear if adds join."
     ],
-    "gearTip": "Sell grays in Brill and prepare 10 silver for trainer skills and grimoires.",
+    "gearTip": "Sell grays in Goldshire and prepare 10 silver for trainer skills and grimoires.",
     "dungeonGear": []
   },
   "10": {
     "title": "VOIDWALKER UNLOCKED & IMPROVED CORRUPTION (1/5)",
-    "zone": "Elwynn Forest (Goldshire) -> Westfall / Redridge Mountains / Silverpine",
+    "zone": "Elwynn Forest (Goldshire) -> Westfall / Redridge Mountains / Westfall",
     "zoneRange": "10-15",
     "hubs": "Goldshire, Stormwind (The Slaughtered Lamb)",
-    "zoneInstructions": "MAJOR MILESTONE! Visit Maximillian Crowe / Gakin the Darkbinder in Goldshire to accept 'The Binding' (Voidwalker Class Quest). Travel to the ruined tower in northern Tirisfal, defeat the summoned Voidwalker, and bind it to your will! Now you have a personal tank minion with Taunt (Torment) and Sacrifice shield!",
+    "zoneInstructions": "MAJOR MILESTONE! Visit Maximillian Crowe / Gakin the Darkbinder in Goldshire to accept 'The Binding' (Voidwalker Class Quest). Travel to the ruined tower in northern Elwynn Forest, defeat the summoned Voidwalker, and bind it to your will! Now you have a personal tank minion with Taunt (Torment) and Sacrifice shield!",
     "talent": {
       "name": "Improved Corruption",
       "rank": "1/5",
@@ -217,14 +217,14 @@ const WARLOCK_LEVEL_DATA = {
       {
         "name": "Staff of the Blessed",
         "quality": "uncommon",
-        "source": "Tirisfal Glades Quest",
+        "source": "Elwynn Forest Quest",
         "stats": "+4 Intellect, +2 Spirit",
         "tip": "Solid starter caster staff."
       }
     ]
   },
   "11": {
-    "title": "Silverpine Incursion & Improved Corruption (2/5)",
+    "title": "Westfall Militia & Improved Corruption (2/5)",
     "zone": "Westfall / Loch Modan (Sentinel Hill / Thelsamar)",
     "zoneRange": "10-15",
     "hubs": "Sentinel Hill / Thelsamar (Flight Master Karos, Innkeeper)",
@@ -245,7 +245,7 @@ const WARLOCK_LEVEL_DATA = {
     "dungeonGear": []
   },
   "12": {
-    "title": "Silverpine Crypts & Improved Corruption (3/5)",
+    "title": "Loch Modan Trogg Camps & Improved Corruption (3/5)",
     "zone": "Westfall / Loch Modan (Sentinel Hill / Thelsamar)",
     "zoneRange": "10-15",
     "hubs": "Sentinel Hill / Thelsamar",
@@ -273,7 +273,7 @@ const WARLOCK_LEVEL_DATA = {
     "zone": "Westfall / Loch Modan -> Westfall / Redridge Mountains (Sentinel Hill / Lakeshire)",
     "zoneRange": "10-15",
     "hubs": "The Sentinel Hill / Lakeshire (Westfall / Redridge Mountains)",
-    "zoneInstructions": "Take the Zeppelin from Goldshire to Durotar, then walk west to The Sentinel Hill / Lakeshire in Westfall / Redridge Mountains! CRUCIAL: Acquire a Greater Magic Wand (req lvl 13, 17.5 DPS). This wand single-handedly obliterates mobs in seconds without spending any mana!",
+    "zoneInstructions": "Take the Flight Path / Boat from Stormwind to Elwynn Forest / Westfall, then walk west to The Sentinel Hill / Lakeshire in Westfall / Redridge Mountains! CRUCIAL: Acquire a Greater Magic Wand (req lvl 13, 17.5 DPS). This wand single-handedly obliterates mobs in seconds without spending any mana!",
     "talent": {
       "name": "Improved Corruption",
       "rank": "4/5",
@@ -299,7 +299,7 @@ const WARLOCK_LEVEL_DATA = {
     ]
   },
   "14": {
-    "title": "INSTANT CORRUPTION UNLOCKED (5/5) & Barrens Quests",
+    "title": "INSTANT CORRUPTION UNLOCKED (5/5) & Westfall & Darkshore Quests",
     "zone": "Westfall / Redridge Mountains (The Sentinel Hill / Lakeshire)",
     "zoneRange": "10-15",
     "hubs": "The Sentinel Hill / Lakeshire",
@@ -327,7 +327,7 @@ const WARLOCK_LEVEL_DATA = {
     "dungeonGear": []
   },
   "15": {
-    "title": "Improved Drain Soul (1/2) & Barrens Oases",
+    "title": "Improved Drain Soul (1/2) & Darkshore & Wetlands",
     "zone": "Westfall / Redridge Mountains (The Sentinel Hill / Lakeshire)",
     "zoneRange": "15-20",
     "hubs": "The Sentinel Hill / Lakeshire",
@@ -375,7 +375,7 @@ const WARLOCK_LEVEL_DATA = {
   },
   "17": {
     "title": "Improved Life Tap (1/2) & Ratchet Quests",
-    "zone": "Westfall / Redridge Mountains (Ratchet & South Barrens)",
+    "zone": "Westfall / Redridge Mountains (Ratchet & South Westfall / Darkshore)",
     "zoneRange": "15-20",
     "hubs": "Ratchet (Gazlowe, Flight Master)",
     "zoneInstructions": "Head to Ratchet and grab the Flight Path. Complete 'Raptor Horns', 'Southsea Freebooters', and 'The Guns of Northwatch'.",
@@ -396,9 +396,9 @@ const WARLOCK_LEVEL_DATA = {
   },
   "18": {
     "title": "Improved Life Tap (2/2) & Wailing Caverns Pre-Quests",
-    "zone": "Westfall / Redridge Mountains (Wailing Caverns & Camp Taurajo)",
+    "zone": "Westfall / Redridge Mountains (Wailing Caverns & Darkshire / Lakeshire)",
     "zoneRange": "15-20",
-    "hubs": "The Sentinel Hill / Lakeshire, Camp Taurajo",
+    "hubs": "The Sentinel Hill / Lakeshire, Darkshire / Lakeshire",
     "zoneInstructions": "Max out Improved Life Tap (+20% mana conversion). Pick up Wailing Caverns quests: 'Leaders of the Fang', 'Deviate Hides', and 'Smart Drinks'. Optionally run Wailing Caverns for Robe of the Moccasin and Deviate Scale Belt.",
     "talent": {
       "name": "Improved Drains",
@@ -430,10 +430,10 @@ const WARLOCK_LEVEL_DATA = {
   },
   "19": {
     "title": "Fel Concentration (1/5) & Wailing Caverns Finale",
-    "zone": "Westfall / Redridge Mountains (Camp Taurajo)",
+    "zone": "Westfall / Redridge Mountains (Darkshire / Lakeshire)",
     "zoneRange": "15-20",
-    "hubs": "Camp Taurajo (Flight Master)",
-    "zoneInstructions": "Kill Thunderhawks and Bristleback Quilboars around Camp Taurajo. Complete 'Tribal Warfare' and 'Betrayal from Within'. Prepare for your Level 20 Succubus class quest!",
+    "hubs": "Darkshire / Lakeshire (Flight Master)",
+    "zoneInstructions": "Kill Thunderhawks and Bristleback Quilboars around Darkshire / Lakeshire. Complete 'Tribal Warfare' and 'Betrayal from Within'. Prepare for your Level 20 Succubus class quest!",
     "talent": {
       "name": "Improved Drains",
       "rank": "3/3",
@@ -451,10 +451,10 @@ const WARLOCK_LEVEL_DATA = {
   },
   "20": {
     "title": "SUCCUBUS UNLOCKED & FEL CONCENTRATION (2/5)",
-    "zone": "Westfall / Redridge Mountains -> Silverpine -> Stormwind (The Slaughtered Lamb)",
+    "zone": "Westfall / Redridge Mountains -> Westfall -> Stormwind (The Slaughtered Lamb)",
     "zoneRange": "20-25",
     "hubs": "Goldshire / Stormwind (The Slaughtered Lamb) / The Sentinel Hill / Lakeshire",
-    "zoneInstructions": "MAJOR MILESTONE! Pick up 'Devourer of Souls' (Succubus Class Quest) from Caretaker Caice in Stormwind (The Slaughtered Lamb) or The Sentinel Hill / Lakeshire. Travel to the Silverpine hills and the wetlands of the Barrens to collect the Hearts of Wood. Summon and defeat the Succubus to bind her! The Succubus brings high DPS, Seduction CC, and Lash of Pain!",
+    "zoneInstructions": "MAJOR MILESTONE! Pick up 'Devourer of Souls' (Succubus Class Quest) from Gakin the Darkbinder in Stormwind (The Slaughtered Lamb) or The Sentinel Hill / Lakeshire. Travel to the Westfall hills and the wetlands of Westfall / Darkshore to collect the Hearts of Wood. Summon and defeat the Succubus to bind her! The Succubus brings high DPS, Seduction CC, and Lash of Pain!",
     "talent": {
       "name": "Improved Bane of Agony",
       "rank": "1/2",
@@ -491,10 +491,10 @@ const WARLOCK_LEVEL_DATA = {
   },
   "21": {
     "title": "Stonetalon Mountains Foot & Fel Concentration (3/5)",
-    "zone": "Stonetalon Mountains (Sun Rock Retreat)",
+    "zone": "Stonetalon Mountains (Astranaar / Thalanaar)",
     "zoneRange": "20-25",
-    "hubs": "Sun Rock Retreat (Flight Master)",
-    "zoneInstructions": "Travel west from Westfall / Redridge Mountains into Stonetalon Mountains. Grab the Flight Path at Sun Rock Retreat. Complete 'Avenge My Village' and kill Grimtotem Tauren.",
+    "hubs": "Astranaar / Thalanaar (Flight Master)",
+    "zoneInstructions": "Travel west from Westfall / Redridge Mountains into Stonetalon Mountains. Grab the Flight Path at Astranaar / Thalanaar. Complete 'Avenge My Village' and kill Grimtotem Tauren.",
     "talent": {
       "name": "Improved Bane of Agony",
       "rank": "2/2",
@@ -588,10 +588,10 @@ const WARLOCK_LEVEL_DATA = {
   },
   "25": {
     "title": "Nightfall (1/2) & Thousand Needles Arrival",
-    "zone": "Thousand Needles (Freewind Post)",
+    "zone": "Thousand Needles (Thalanaar / Shimmering Flats)",
     "zoneRange": "25-30",
-    "hubs": "Freewind Post (Flight Master, Innkeeper)",
-    "zoneInstructions": "Head south through Westfall / Redridge Mountains into Thousand Needles! Climb the elevator and reach Freewind Post on top of the canyon needle. Grab the Flight Path! Pick up 'Alien Egg', 'Wind Rider', and 'A Different Approach'.",
+    "hubs": "Thalanaar / Shimmering Flats (Flight Master, Innkeeper)",
+    "zoneInstructions": "Head south through Westfall / Redridge Mountains into Thousand Needles! Climb the elevator and reach Thalanaar / Shimmering Flats on top of the canyon needle. Grab the Flight Path! Pick up 'Alien Egg', 'Wind Rider', and 'A Different Approach'.",
     "talent": {
       "name": "Amplify Curse",
       "rank": "1/1",
@@ -610,9 +610,9 @@ const WARLOCK_LEVEL_DATA = {
   },
   "26": {
     "title": "NIGHTFALL (2/2) & Gravestone Scepter Prep",
-    "zone": "Thousand Needles & Ashenvale (Splintertree Post)",
+    "zone": "Thousand Needles & Ashenvale (Astranaar)",
     "zoneRange": "25-30",
-    "hubs": "Freewind Post, Splintertree Post",
+    "hubs": "Thalanaar / Shimmering Flats, Astranaar",
     "zoneInstructions": "Max out Nightfall to 2/2 (4% proc chance per tick). With Corruption and Drain Life ticking simultaneously, Nightfall procs frequently! Pick up 'Blackfathom Villainy' for Blackfathom Deeps—the quest reward is the legendary GRAVESTONE SCEPTER (29.0 DPS Shadow Wand!).",
     "talent": {
       "name": "Nightfall",
@@ -642,10 +642,10 @@ const WARLOCK_LEVEL_DATA = {
   },
   "27": {
     "title": "Grim Reach (1/2) & Shimmering Flats Entrance",
-    "zone": "Thousand Needles (Freewind Post)",
+    "zone": "Thousand Needles (Thalanaar / Shimmering Flats)",
     "zoneRange": "25-30",
-    "hubs": "Freewind Post",
-    "zoneInstructions": "Clear the Galak Centaur camps in the Thousand Needles basin. Complete 'Assault on Freewind Post'. Turn in 'Alien Egg'.",
+    "hubs": "Thalanaar / Shimmering Flats",
+    "zoneInstructions": "Clear the Galak Centaur camps in the Thousand Needles basin. Complete 'Assault on Thalanaar / Shimmering Flats'. Turn in 'Alien Egg'.",
     "talent": {
       "name": "Nightfall",
       "rank": "2/2",
@@ -714,8 +714,8 @@ const WARLOCK_LEVEL_DATA = {
     "title": "SIPHON LIFE UNLOCKED (1/1) & FELHUNTER MINION!",
     "zone": "Thousand Needles -> Ratchet -> Stormwind (The Slaughtered Lamb)",
     "zoneRange": "30-35",
-    "hubs": "Freewind Post, Mirage Raceway, Stormwind (The Slaughtered Lamb)",
-    "zoneInstructions": "MASSIVE MILESTONE! 1) Train SIPHON LIFE—a permanent 30-second heal-over-time that damages the enemy while continually healing you! 2) Accept 'Tome of the Cabal' (Felhunter Class Quest) from Mennet Carkiek in Stormwind (The Slaughtered Lamb). Travel to Ratchet, Hillsbrad, and Thousand Needles to gather the pages and summon your Felhunter (magic devourer and caster slayer)!",
+    "hubs": "Thalanaar / Shimmering Flats, Mirage Raceway, Stormwind (The Slaughtered Lamb)",
+    "zoneInstructions": "MASSIVE MILESTONE! 1) Train SIPHON LIFE—a permanent 30-second heal-over-time that damages the enemy while continually healing you! 2) Accept 'Tome of the Cabal' (Felhunter Class Quest) from Strahad Farsan / Gakin in Stormwind (The Slaughtered Lamb). Travel to Ratchet, Hillsbrad, and Thousand Needles to gather the pages and summon your Felhunter (magic devourer and caster slayer)!",
     "talent": {
       "name": "Siphon Life",
       "rank": "1/1",
@@ -798,11 +798,11 @@ const WARLOCK_LEVEL_DATA = {
     "dungeonGear": []
   },
   "33": {
-    "title": "Shadow Mastery (3/5) & Desolace (Ghost Walker Post)",
-    "zone": "Desolace (Ghost Walker Post / Shadowprey)",
+    "title": "Shadow Mastery (3/5) & Desolace (Nijel's Point)",
+    "zone": "Desolace (Nijel's Point / Nijel's Point)",
     "zoneRange": "30-35",
-    "hubs": "Ghost Walker Post, Shadowprey Village",
-    "zoneInstructions": "Travel west from Stonetalon into Desolace. Grab Ghost Walker Post and Shadowprey Village flight paths. Complete 'Gelkis Alliance' (kill Magram centaur) and 'Bone Collector'.",
+    "hubs": "Nijel's Point, Nijel's Point",
+    "zoneInstructions": "Travel west from Stonetalon into Desolace. Grab Nijel's Point and Nijel's Point flight paths. Complete 'Gelkis Alliance' (kill Magram centaur) and 'Bone Collector'.",
     "talent": {
       "name": "Suppression",
       "rank": "3/5",
@@ -817,7 +817,7 @@ const WARLOCK_LEVEL_DATA = {
       "Channel Drain Life (boosted by Improved Drains & Fel Concentration) -> fire instant Shadow Bolt on Nightfall proc",
       "Life Tap + First Aid Bandage / First Aid between pulls for zero downtime!"
     ],
-    "gearTip": "Shadowprey Village has fishing vendors and fish quests.",
+    "gearTip": "Nijel's Point has fishing vendors and fish quests.",
     "dungeonGear": []
   },
   "34": {
@@ -845,7 +845,7 @@ const WARLOCK_LEVEL_DATA = {
       "Channel Drain Life (boosted by Improved Drains & Fel Concentration) -> fire instant Shadow Bolt on Nightfall proc",
       "Life Tap + First Aid Bandage / First Aid between pulls for zero downtime!"
     ],
-    "gearTip": "Keep PvP trinket or healthstone ready on Grom'gol's contested roads.",
+    "gearTip": "Keep PvP trinket or healthstone ready on Rebel Camp / Booty Bay's contested roads.",
     "dungeonGear": []
   },
   "35": {
@@ -881,10 +881,10 @@ const WARLOCK_LEVEL_DATA = {
   },
   "36": {
     "title": "Demonic Embrace (1/5) & Badlands Incursion",
-    "zone": "Badlands (Kargath)",
+    "zone": "Badlands (Thelsamar / Thorium Point)",
     "zoneRange": "35-40",
-    "hubs": "Kargath (Flight Master, Inn)",
-    "zoneInstructions": "Take the flight to Refuge Pointe and run south through Loch Modan into the Badlands! Reach Kargath and claim the Flight Path. Pick up 'Badlands Reagents' and 'Mirages'.",
+    "hubs": "Thelsamar / Thorium Point (Flight Master, Inn)",
+    "zoneInstructions": "Take the flight to Refuge Pointe and run south through Loch Modan into the Badlands! Reach Thelsamar / Thorium Point and claim the Flight Path. Pick up 'Badlands Reagents' and 'Mirages'.",
     "talent": {
       "name": "Shadow Mastery",
       "rank": "2/5",
@@ -906,14 +906,14 @@ const WARLOCK_LEVEL_DATA = {
       "Channel Drain Life (boosted by Improved Drains & Fel Concentration) -> fire instant Shadow Bolt on Nightfall proc",
       "Life Tap + First Aid Bandage / First Aid between pulls for zero downtime!"
     ],
-    "gearTip": "Kargath vendor sells level 35+ food, water, and reagents.",
+    "gearTip": "Thelsamar / Thorium Point vendor sells level 35+ food, water, and reagents.",
     "dungeonGear": []
   },
   "37": {
     "title": "Demonic Embrace (2/5) & Dustbelcher Ogre Caves",
     "zone": "Badlands (Dustbelcher Grotto)",
     "zoneRange": "35-40",
-    "hubs": "Kargath",
+    "hubs": "Thelsamar / Thorium Point",
     "zoneInstructions": "Clear Dustbelcher Ogres and Lesser Rock Elementals in the Badlands for Lotwil Veriatus. Farm Solid Stone and Elemental Earth (sells for big gold on AH!).",
     "talent": {
       "name": "Shadow Mastery",
@@ -934,10 +934,10 @@ const WARLOCK_LEVEL_DATA = {
   },
   "38": {
     "title": "Demonic Embrace (3/5) & Swamp of Sorrows",
-    "zone": "Swamp of Sorrows (Stonard)",
+    "zone": "Swamp of Sorrows (Nethergarde Keep)",
     "zoneRange": "35-40",
-    "hubs": "Stonard (Flight Master)",
-    "zoneInstructions": "Head to Stonard in Swamp of Sorrows. Grab the Flight Path. Complete 'Fall Savage' and kill Swamp Jaguars and Sorrow Spinners.",
+    "hubs": "Nethergarde Keep (Flight Master)",
+    "zoneInstructions": "Head to Nethergarde Keep in Swamp of Sorrows. Grab the Flight Path. Complete 'Fall Savage' and kill Swamp Jaguars and Sorrow Spinners.",
     "talent": {
       "name": "Shadow Mastery",
       "rank": "4/5",
@@ -957,7 +957,7 @@ const WARLOCK_LEVEL_DATA = {
       "Channel Drain Life (boosted by Improved Drains & Fel Concentration) -> fire instant Shadow Bolt on Nightfall proc",
       "Life Tap + First Aid Bandage / First Aid between pulls for zero downtime!"
     ],
-    "gearTip": "Stonard innkeeper and flight path make Swamp of Sorrows easy to traverse.",
+    "gearTip": "Nethergarde Keep innkeeper and flight path make Swamp of Sorrows easy to traverse.",
     "dungeonGear": []
   },
   "39": {
@@ -980,7 +980,7 @@ const WARLOCK_LEVEL_DATA = {
       "Channel Drain Life (boosted by Improved Drains & Fel Concentration) -> fire instant Shadow Bolt on Nightfall proc",
       "Life Tap + First Aid Bandage / First Aid between pulls for zero downtime!"
     ],
-    "gearTip": "Prepare to visit Undercity / Orgrimmar Warlock Trainer at 40.",
+    "gearTip": "Prepare to visit Stormwind (The Slaughtered Lamb) / Stormwind / Ironforge Warlock Trainer at 40.",
     "dungeonGear": []
   },
   "40": {
@@ -1096,7 +1096,7 @@ const WARLOCK_LEVEL_DATA = {
       "Channel Drain Life (boosted by Improved Drains & Fel Concentration) -> fire instant Shadow Bolt on Nightfall proc",
       "Tap Dark Pact / Life Tap to convert pet mana or HP into full mana -> pull next mob with zero drinking!"
     ],
-    "gearTip": "Camp Mojache has leatherworking and tailoring trainers.",
+    "gearTip": "Feathermoon Stronghold has leatherworking and tailoring trainers.",
     "dungeonGear": []
   },
   "44": {
@@ -1206,7 +1206,7 @@ const WARLOCK_LEVEL_DATA = {
       "Channel Drain Life (boosted by Improved Drains & Fel Concentration) -> fire instant Shadow Bolt on Nightfall proc",
       "Tap Dark Pact / Life Tap to convert pet mana or HP into full mana -> pull next mob with zero drinking!"
     ],
-    "gearTip": "Vendor gray drops in Camp Mojache.",
+    "gearTip": "Vendor gray drops in Feathermoon Stronghold.",
     "dungeonGear": []
   },
   "48": {
@@ -1242,7 +1242,7 @@ const WARLOCK_LEVEL_DATA = {
     "title": "Fel Intellect (4/5) & Blasted Lands Initiation",
     "zone": "Blasted Lands (Bloodvenom / Nethergarde)",
     "zoneRange": "45-50",
-    "hubs": "Stonard -> Bloodvenom Post",
+    "hubs": "Nethergarde Keep -> Bloodvenom Post",
     "zoneInstructions": "Travel south from Swamp of Sorrows into the crimson wastes of Blasted Lands. Speak to Bloodmage Lynnore and Kum'isha the Collector. Complete 'A Boar's Vitality', 'Snickerfang Jowls', and 'The Decisive Strife'.",
     "talent": {
       "name": "Fel Intellect",
@@ -1364,7 +1364,7 @@ const WARLOCK_LEVEL_DATA = {
     "title": "Fel Stamina (2/5) & Western Plaguelands (The Bulwark)",
     "zone": "Western Plaguelands (The Bulwark)",
     "zoneRange": "50-55",
-    "hubs": "The Bulwark (Tirisfal/WPL border, Flight Master)",
+    "hubs": "The Bulwark (Elwynn Forest/WPL border, Flight Master)",
     "zoneInstructions": "Fly to Goldshire and run east through The Bulwark into Western Plaguelands! Pick up the Cauldron quest chain: 'A Plague Upon Thee', 'Target: Felstone Field', and 'Target: Dalson's Tears'. Clear the undead scythemen and ghouls.",
     "talent": {
       "name": "Fel Intellect",
@@ -1467,7 +1467,7 @@ const WARLOCK_LEVEL_DATA = {
     "zone": "Blackrock Depths & Stratholme",
     "zoneRange": "55-60",
     "hubs": "Flame Crest, Light's Hope Chapel",
-    "zoneInstructions": "Start running high-level 5-man dungeons! Complete Blackrock Depths (Emperor Dagran Thaurissan), Scholomance, and Stratholme. Complete the Onyxia attunement chain starting in Kargath.",
+    "zoneInstructions": "Start running high-level 5-man dungeons! Complete Blackrock Depths (Emperor Dagran Thaurissan), Scholomance, and Stratholme. Complete the Onyxia attunement chain starting in Thelsamar / Thorium Point.",
     "talent": {
       "name": "Fel Stamina",
       "rank": "2/5",

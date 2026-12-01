@@ -493,7 +493,7 @@ window.WOW_SYNCED_DATA = {
           "icon": "🍖"
         }
       },
-      "syncedAt": "2026-11-30T14:00:25.239Z"
+      "syncedAt": "2026-12-01T00:16:11.366Z"
     },
     "druid": {
       "name": "Chongo",
@@ -999,5 +999,5 @@ window.WOW_SYNCED_DATA = {
       "icon": "??"
     }
   },
-  "syncedAt": "2026-11-30T14:00:25.240Z"
+  "syncedAt": "2026-12-01T00:16:11.366Z"
 };

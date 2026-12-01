@@ -499,7 +499,7 @@ local function CreateMainGuideWindow()
 
   local cqHeader = cqHeaderBar:CreateFontString(nil, "OVERLAY", "GameFontHighlight")
   cqHeader:SetPoint("LEFT", cqHeaderBar, "LEFT", 10, 0)
-  cqHeader:SetText(ColorText("Essential Horde Class Quests & Mount Unlocks", "FCD34D"))
+  cqHeader:SetText(ColorText("Essential Alliance Class Quests & Mount Unlocks", "FCD34D"))
 
   p5.questsText = cqCard:CreateFontString(nil, "OVERLAY", "GameFontHighlight")
   p5.questsText:SetPoint("TOPLEFT", cqCard, "TOPLEFT", 14, -40)
@@ -551,7 +551,7 @@ local function CreateMainGuideWindow()
 
   local mHeadTitle = mHeaderBar:CreateFontString(nil, "OVERLAY", "GameFontNormal")
   mHeadTitle:SetPoint("LEFT", mHeaderBar, "LEFT", 10, 0)
-  mHeadTitle:SetText(ColorText("Essential Horde Leveling Macros", "FF7D0A"))
+  mHeadTitle:SetText(ColorText("Essential Alliance Leveling Macros", "FF7D0A"))
 
   p6.macroText = macroCard:CreateFontString(nil, "OVERLAY", "GameFontHighlight")
   p6.macroText:SetPoint("TOPLEFT", macroCard, "TOPLEFT", 14, -34)
@@ -721,7 +721,7 @@ function WoWGuide:RefreshView()
       if selectedClass == "WARLOCK" then
         statInfo = ColorText("Warlock Primary Stats:\n", "38BDF8") .. "Stamina (Health & Life Tap fuel)\nIntellect (Mana Pool & Spell Crit)\nSpirit (Health/Mana regen between pulls)\n\n"
       elseif selectedClass == "DRUID" then
-        statInfo = ColorText("Horde Druid Primary Stats:\n", "FF7D0A") .. "Agility (Attack Power, Crit %, Dodge %)\nStrength (2 AP per point in Cat Form!)\nStamina (Bear/Cat health pool)\n\n"
+        statInfo = ColorText("Alliance Druid Primary Stats:\n", "FF7D0A") .. "Agility (Attack Power, Crit %, Dodge %)\nStrength (2 AP per point in Cat Form!)\nStamina (Bear/Cat health pool)\n\n"
       else
         statInfo = ColorText("Rogue Primary Stats:\n", "FFF569") .. "Agility (Attack Power, Crit %, Dodge %)\nStrength (Attack Power)\nStamina (Health Pool)\n\n"
       end
@@ -830,7 +830,7 @@ function WoWGuide:RefreshView()
         table.insert(rotLines, ColorText("Infinite Mana / Zero Downtime Rule:", "4ADE80"))
         table.insert(rotLines, "- Never drink water! Kill mob -> Drain Soul for 100% mana regen -> Life Tap -> First Aid Bandage / Cannibalize!")
       elseif selectedClass == "DRUID" then
-        table.insert(rotLines, ColorText("Horde Feral Druid Solo Strategy:", "FF7D0A"))
+        table.insert(rotLines, ColorText("Alliance Feral Druid Solo Strategy:", "FF7D0A"))
         table.insert(rotLines, "- Level 1-9: Wrath pull -> Moonfire -> Melee. Cast Rejuvenation to keep healing.")
         table.insert(rotLines, "- Level 10-19: Bear Form! Enrage for instant rage -> Demoralizing Roar -> Maul spam. Bash + Regrowth for healing.")
         table.insert(rotLines, "- Level 20+: Cat Form! Prowl opener -> Rake DoT -> Claw to 4-5 CP -> Ferocious Bite! Zero mana downtime!")

@@ -1,7 +1,7 @@
 /**
- * WoW Forever - Horde Rogue Leveling Codex (1-60)
+ * WoW Forever - Alliance Rogue Leveling Codex (1-60)
  * Optimal Solo Leveling: Combat Swords / Daggers
- * Tailored for Phana (Undead Rogue) and all Horde Rogues.
+ * Tailored for Peppeppettie (Gnome Rogue) and all Alliance Rogues.
  * Comprehensive quest routes, talent paths, trainer spells, rotations, and gear upgrades.
  */
 
@@ -96,7 +96,7 @@ const ROGUE_LEVEL_DATA = {
     "rotation": [
       "Stealth -> Pickpocket -> Sinister Strike x3 -> Eviscerate."
     ],
-    "gearTip": "Sell trash grays in Brill and buy starter 6-slot bags.",
+    "gearTip": "Sell trash grays in Goldshire and buy starter 6-slot bags.",
     "dungeonGear": []
   },
   "6": {
@@ -202,7 +202,7 @@ const ROGUE_LEVEL_DATA = {
       {
         "name": "Forsaken Dagger",
         "quality": "uncommon",
-        "source": "Tirisfal Glades Quest",
+        "source": "Elwynn Forest Quest",
         "stats": "14-26 Damage, 11.1 DPS, Speed 1.80",
         "tip": "Great early leveling weapon!"
       }
@@ -595,7 +595,7 @@ const ROGUE_LEVEL_DATA = {
       "Weave Shank (learned at 24) on cooldown for off-hand energy return + extra poison procs!",
       "Press Riposte immediately on Parry -> Eviscerate at 4-5 Combo Points (sticky CP carry over to next mob!)"
     ],
-    "gearTip": "Check Tarren Mill vendors for Silk Bandages.",
+    "gearTip": "Check Southshore vendors for Silk Bandages.",
     "dungeonGear": []
   },
   "25": {
@@ -630,10 +630,10 @@ const ROGUE_LEVEL_DATA = {
     ]
   },
   "26": {
-    "title": "Dual Wield Spec (2/5) & Freewind Post Quests",
-    "zone": "Thousand Needles (Freewind Post)",
+    "title": "Dual Wield Spec (2/5) & Thalanaar / Shimmering Flats Quests",
+    "zone": "Thousand Needles (Thalanaar / Shimmering Flats)",
     "zoneRange": "25-30",
-    "hubs": "Freewind Post",
+    "hubs": "Thalanaar / Shimmering Flats",
     "zoneInstructions": "Complete 'Alien Egg', 'Wind Rider', and 'A Different Approach'. Clear the canyon cougars and wind serpents.",
     "talent": {
       "name": "Dual Wield Specialization",
@@ -658,10 +658,10 @@ const ROGUE_LEVEL_DATA = {
   },
   "27": {
     "title": "Dual Wield Spec (3/5) & Ashenvale Outpost",
-    "zone": "Ashenvale (Splintertree Post)",
+    "zone": "Ashenvale (Astranaar)",
     "zoneRange": "25-30",
-    "hubs": "Splintertree Post (Flight Master)",
-    "zoneInstructions": "Head north to Splintertree Post in Ashenvale. Complete 'The Befouled Elementals' and 'Warsong Supplies'. Watch out for Alliance gankers near Astranaar.",
+    "hubs": "Astranaar (Flight Master)",
+    "zoneInstructions": "Head north to Astranaar in Ashenvale. Complete 'Raene's Cleansing' and 'Warsong Supplies'. Watch out for Alliance gankers near Astranaar.",
     "talent": {
       "name": "Dual Wield Specialization",
       "rank": "2/5",
@@ -676,7 +676,7 @@ const ROGUE_LEVEL_DATA = {
       "Weave Shank (learned at 24) on cooldown for off-hand energy return + extra poison procs!",
       "Press Riposte immediately on Parry -> Eviscerate at 4-5 Combo Points (sticky CP carry over to next mob!)"
     ],
-    "gearTip": "Splintertree Post flight path connects to Crossroads and Orgrimmar.",
+    "gearTip": "Astranaar flight path connects to Sentinel Hill / Auberdine and Stormwind / Ironforge.",
     "dungeonGear": []
   },
   "28": {
@@ -790,10 +790,10 @@ const ROGUE_LEVEL_DATA = {
   },
   "32": {
     "title": "Sword Specialization (2/5) & Arathi Highlands",
-    "zone": "Arathi Highlands (Hammerfall)",
+    "zone": "Arathi Highlands (Refuge Pointe)",
     "zoneRange": "30-35",
     "hubs": "Refuge Pointe (Flight Master)",
-    "zoneInstructions": "Travel east from Hillsbrad into Arathi Highlands. Secure Hammerfall Flight Path. Complete 'Foul Magics', 'The Broken Sigil', and clear Boulderfist Ogres.",
+    "zoneInstructions": "Travel east from Hillsbrad into Arathi Highlands. Secure Refuge Pointe Flight Path. Complete 'Foul Magics', 'The Broken Sigil', and clear Boulderfist Ogres.",
     "talent": {
       "name": "Hack and Slash",
       "rank": "2/5",
@@ -812,14 +812,14 @@ const ROGUE_LEVEL_DATA = {
       "Sinister Strike + weave Shank on cooldown -> keep Slice and Dice active 100% of the time",
       "Hit Riposte on Parry -> 5-CP Eviscerate (Hack and Slash procs extra swings with Swords/Axes!)"
     ],
-    "gearTip": "Hammerfall vendors sell level 35+ gear and poison reagents.",
+    "gearTip": "Refuge Pointe vendors sell level 35+ gear and poison reagents.",
     "dungeonGear": []
   },
   "33": {
-    "title": "Sword Specialization (3/5) & Desolace (Shadowprey)",
-    "zone": "Desolace (Shadowprey Village)",
+    "title": "Sword Specialization (3/5) & Desolace (Nijel's Point)",
+    "zone": "Desolace (Nijel's Point)",
     "zoneRange": "30-35",
-    "hubs": "Shadowprey Village, Ghost Walker Post",
+    "hubs": "Nijel's Point, Nijel's Point",
     "zoneInstructions": "Travel into Desolace. Secure flight paths. Complete 'Gelkis Alliance' and 'Bone Collector'. Clear Magram centaur camps with Blade Flurry cleave.",
     "talent": {
       "name": "Hack and Slash",
@@ -840,10 +840,10 @@ const ROGUE_LEVEL_DATA = {
   },
   "34": {
     "title": "BLIND UNLOCKED & Sword Specialization (4/5)",
-    "zone": "Stranglethorn Vale (Grom'gol Base Camp)",
+    "zone": "Stranglethorn Vale (Rebel Camp / Booty Bay)",
     "zoneRange": "30-35",
     "hubs": "Booty Bay / Rebel Camp Base Camp",
-    "zoneInstructions": "MAJOR UTILITY MILESTONE! Visit the Rogue Trainer to learn BLIND! Blinds the target for up to 10 seconds (consumes Blinding Powder). Essential for stopping runners, resetting fights, or controlling adds! Take Zeppelin to Grom'gol.",
+    "zoneInstructions": "MAJOR UTILITY MILESTONE! Visit the Rogue Trainer to learn BLIND! Blinds the target for up to 10 seconds (consumes Blinding Powder). Essential for stopping runners, resetting fights, or controlling adds! Take Zeppelin to Rebel Camp / Booty Bay.",
     "talent": {
       "name": "Hack and Slash",
       "rank": "4/5",
@@ -889,11 +889,11 @@ const ROGUE_LEVEL_DATA = {
     "dungeonGear": []
   },
   "36": {
-    "title": "Weapon Expertise (1/2) & Badlands (Kargath)",
-    "zone": "Badlands (Kargath)",
+    "title": "Weapon Expertise (1/2) & Badlands (Thelsamar / Thorium Point)",
+    "zone": "Badlands (Thelsamar / Thorium Point)",
     "zoneRange": "35-40",
-    "hubs": "Kargath (Flight Master)",
-    "zoneInstructions": "Travel to Kargath in the Badlands. Grab the Flight Path. Pick up 'Badlands Reagents' and 'Mirages'. Kill Coyotes and Lesser Rock Elementals.",
+    "hubs": "Thelsamar / Thorium Point (Flight Master)",
+    "zoneInstructions": "Travel to Thelsamar / Thorium Point in the Badlands. Grab the Flight Path. Pick up 'Badlands Reagents' and 'Mirages'. Kill Coyotes and Lesser Rock Elementals.",
     "talent": {
       "name": "Weapon Expertise",
       "rank": "1/2",
@@ -919,7 +919,7 @@ const ROGUE_LEVEL_DATA = {
     "title": "+5 WEAPON SKILL (2/2) & Dustbelcher Ogres",
     "zone": "Badlands (Dustbelcher Grotto)",
     "zoneRange": "35-40",
-    "hubs": "Kargath",
+    "hubs": "Thelsamar / Thorium Point",
     "zoneInstructions": "MAX WEAPON EXPERTISE! +5 Weapon Skill with all weapons! This virtually eliminates glancing blow penalties and reduces mob dodge/parry by 1%. Clear Dustbelcher Ogres.",
     "talent": {
       "name": "Weapon Expertise",
@@ -940,10 +940,10 @@ const ROGUE_LEVEL_DATA = {
   },
   "38": {
     "title": "Aggression (1/3) & Swamp of Sorrows",
-    "zone": "Swamp of Sorrows (Stonard)",
+    "zone": "Swamp of Sorrows (Nethergarde Keep)",
     "zoneRange": "35-40",
-    "hubs": "Stonard (Flight Master)",
-    "zoneInstructions": "Travel to Stonard in Swamp of Sorrows. Clear Swamp Jaguars and Dragonkin. Prepare for your Level 40 Mount!",
+    "hubs": "Nethergarde Keep (Flight Master)",
+    "zoneInstructions": "Travel to Nethergarde Keep in Swamp of Sorrows. Clear Swamp Jaguars and Dragonkin. Prepare for your Level 40 Mount!",
     "talent": {
       "name": "Aggression",
       "rank": "1/3",
@@ -991,9 +991,9 @@ const ROGUE_LEVEL_DATA = {
   },
   "40": {
     "title": "ADRENALINE RUSH UNLOCKED (1/1) & LEVEL 40 MOUNT!",
-    "zone": "Undercity / Orgrimmar -> Tanaris (Gadgetzan)",
+    "zone": "Stormwind (The Slaughtered Lamb) / Stormwind / Ironforge -> Tanaris (Gadgetzan)",
     "zoneRange": "40-45",
-    "hubs": "Undercity, Gadgetzan",
+    "hubs": "Stormwind (The Slaughtered Lamb), Gadgetzan",
     "zoneInstructions": "THE GREATEST ROGUE MILESTONE! 1) Learn ADRENALINE RUSH! Increases your energy regeneration rate by 100% (20 energy every second!) for 15 seconds on a 5-minute cooldown! You can spam Sinister Strike non-stop like a machine gun! 2) Purchase your Level 40 Mount (Undead Skeletal Warhorse) for 60% faster movement! 3) Ride into Tanaris!",
     "talent": {
       "name": "Adrenaline Rush",
@@ -1048,11 +1048,11 @@ const ROGUE_LEVEL_DATA = {
     "dungeonGear": []
   },
   "42": {
-    "title": "Malice (1/5) & Feralas (Camp Mojache)",
-    "zone": "Feralas (Camp Mojache)",
+    "title": "Malice (1/5) & Feralas (Feathermoon Stronghold)",
+    "zone": "Feralas (Feathermoon Stronghold)",
     "zoneRange": "40-45",
     "hubs": "Feathermoon Stronghold (Flight Master)",
-    "zoneInstructions": "Travel west to Camp Mojache in Feralas. Pick up 'A New Cloak's Sheen', 'Gordunni Cobalt', and 'The Woodpaw Gnolls'.",
+    "zoneInstructions": "Travel west to Feathermoon Stronghold in Feralas. Pick up 'A New Cloak's Sheen', 'Gordunni Cobalt', and 'The Woodpaw Gnolls'.",
     "talent": {
       "name": "Malice",
       "rank": "2/5",
@@ -1071,12 +1071,12 @@ const ROGUE_LEVEL_DATA = {
       "Sinister Strike + weave Shank on cooldown -> keep Slice and Dice active 100% of the time",
       "Hit Riposte on Parry -> 5-CP Eviscerate (Hack and Slash procs extra swings with Swords/Axes!)"
     ],
-    "gearTip": "Camp Mojache vendors sell level 40+ reagents.",
+    "gearTip": "Feathermoon Stronghold vendors sell level 40+ reagents.",
     "dungeonGear": []
   },
   "43": {
     "title": "Malice (2/5) & Woodpaw Gnoll Camps",
-    "zone": "Feralas (Camp Mojache)",
+    "zone": "Feralas (Feathermoon Stronghold)",
     "zoneRange": "40-45",
     "hubs": "Feathermoon Stronghold",
     "zoneInstructions": "Clear Woodpaw Gnoll camps in southern Feralas. Pickpocket gnolls for Heavy Lockboxes (skill 175-200).",
@@ -1098,11 +1098,11 @@ const ROGUE_LEVEL_DATA = {
     "dungeonGear": []
   },
   "44": {
-    "title": "Malice (3/5) & The Hinterlands (Revantusk)",
-    "zone": "The Hinterlands (Revantusk Village)",
+    "title": "Malice (3/5) & The Hinterlands (Aerie Peak)",
+    "zone": "The Hinterlands (Aerie Peak)",
     "zoneRange": "40-45",
-    "hubs": "Revantusk Village (Flight Master)",
-    "zoneInstructions": "Fly to Tarren Mill and ride into The Hinterlands. Claim Revantusk Village Flight Path. Complete 'Cannibalistic Cousins' and 'Message to the Wildhammer'.",
+    "hubs": "Aerie Peak (Flight Master)",
+    "zoneInstructions": "Fly to Southshore and ride into The Hinterlands. Claim Aerie Peak Flight Path. Complete 'Cannibalistic Cousins' and 'Message to the Wildhammer'.",
     "talent": {
       "name": "Malice",
       "rank": "4/5",
@@ -1121,14 +1121,14 @@ const ROGUE_LEVEL_DATA = {
       "Sinister Strike + weave Shank on cooldown -> keep Slice and Dice active 100% of the time",
       "Hit Riposte on Parry -> 5-CP Eviscerate (Hack and Slash procs extra swings with Swords/Axes!)"
     ],
-    "gearTip": "Revantusk troll quests give incredible XP and blue agility rewards.",
+    "gearTip": "Aerie Peak troll quests give incredible XP and blue agility rewards.",
     "dungeonGear": []
   },
   "45": {
     "title": "Malice (4/5) & THRASH BLADE PREPARATION!",
     "zone": "Tanaris (Zul'Farrak) & Desolace (Maraudon)",
     "zoneRange": "45-50",
-    "hubs": "Gadgetzan, Shadowprey Village",
+    "hubs": "Gadgetzan, Nijel's Point",
     "zoneInstructions": "MAJOR WEAPON QUEST ALERT! Pick up 'Corruption of Earth and Seed' in Desolace for Maraudon. The quest reward is the legendary THRASH BLADE (Speed 2.70, chance on hit to grant an EXTRA ATTACK)! Combines with Sword Spec to trigger insane multi-swings!",
     "talent": {
       "name": "Malice",
@@ -1209,7 +1209,7 @@ const ROGUE_LEVEL_DATA = {
     "title": "Ruthlessness (2/3) & Blasted Lands Initiation",
     "zone": "Blasted Lands (Bloodvenom / Nethergarde)",
     "zoneRange": "45-50",
-    "hubs": "Stonard -> Bloodvenom Post",
+    "hubs": "Nethergarde Keep -> Bloodvenom Post",
     "zoneInstructions": "Head to the Blasted Lands. Complete 'A Boar's Vitality', 'Snickerfang Jowls', and 'The Decisive Strife' for permanent +25 Agility stat food buffs!",
     "talent": {
       "name": "Ruthlessness",
@@ -1233,7 +1233,7 @@ const ROGUE_LEVEL_DATA = {
   },
   "49": {
     "title": "Ruthlessness (3/3) & Un'Goro Crater Descent",
-    "zone": "Un'Goro Crater (Marshal's Stand / Horde Camp)",
+    "zone": "Un'Goro Crater (Marshal's Stand / Alliance Camp)",
     "zoneRange": "50-55",
     "hubs": "Marshal's Stand (Un'Goro Crater)",
     "zoneInstructions": "Descend into Un'Goro Crater! Grab all quests: 'Lurking Prowlers', 'Alien Ecology', 'Super Sticky', and 'It's a Secret to Everybody'. Dinos give massive XP!",
@@ -1366,8 +1366,8 @@ const ROGUE_LEVEL_DATA = {
     "title": "Lethality (2/5) & Western Plaguelands (The Bulwark)",
     "zone": "Western Plaguelands (The Bulwark)",
     "zoneRange": "50-55",
-    "hubs": "The Bulwark (Tirisfal/WPL border, Flight Master)",
-    "zoneInstructions": "Fly to Brill and ride east into The Bulwark! Accept Cauldron quests: 'Target: Felstone Field', 'Target: Dalson's Tears', and 'A Plague Upon Thee'. Clear Sorrow Hill and Sorrow Hill crypts.",
+    "hubs": "The Bulwark (Elwynn Forest/WPL border, Flight Master)",
+    "zoneInstructions": "Fly to Goldshire and ride east into The Bulwark! Accept Cauldron quests: 'Target: Felstone Field', 'Target: Dalson's Tears', and 'A Plague Upon Thee'. Clear Sorrow Hill and Sorrow Hill crypts.",
     "talent": {
       "name": "Improved Slice and Dice",
       "rank": "3/3",
@@ -1474,7 +1474,7 @@ const ROGUE_LEVEL_DATA = {
     "title": "Improved Slice and Dice (1/3) & Blackrock Depths",
     "zone": "Blackrock Depths (BRD)",
     "zoneRange": "55-60",
-    "hubs": "Kargath, Flame Crest",
+    "hubs": "Thelsamar / Thorium Point, Flame Crest",
     "zoneInstructions": "Start running Blackrock Depths! Clear the Ring of Law, General Angerforge, and Emperor Dagran Thaurissan. Target: Hand of Justice (+20 AP, 2% extra attack chance!). Complete Onyxia attunement chain.",
     "talent": {
       "name": "Lethality",
@@ -1538,10 +1538,10 @@ const ROGUE_LEVEL_DATA = {
   },
   "60": {
     "title": "LEVEL 60 ACHIEVED - RAID READY COMBAT SWORD ROGUE!",
-    "zone": "Orgrimmar / Blackrock Spire / Stratholme",
+    "zone": "Stormwind / Ironforge / Blackrock Spire / Stratholme",
     "zoneRange": "60",
-    "hubs": "Stormwind, Undercity",
-    "zoneInstructions": "CONGRATULATIONS! You have conquered Classic WoW and reached Level 60 as a Combat Swords Rogue! 1) Train max rank abilities: Sinister Strike Rank 9, Eviscerate Rank 8, Instant Poison VI. 2) Equip the iconic Thrash Blade (Main Hand) and Mirah's Song (Off-Hand). 3) Complete Devilsaur 2-piece set (+2% Hit, +74 AP!). 4) Get attuned for Molten Core and Onyxia's Lair. You are now a top-tier DPS juggernaut for the Horde!",
+    "hubs": "Stormwind, Stormwind (The Slaughtered Lamb)",
+    "zoneInstructions": "CONGRATULATIONS! You have conquered Classic WoW and reached Level 60 as a Combat Swords Rogue! 1) Train max rank abilities: Sinister Strike Rank 9, Eviscerate Rank 8, Instant Poison VI. 2) Equip the iconic Thrash Blade (Main Hand) and Mirah's Song (Off-Hand). 3) Complete Devilsaur 2-piece set (+2% Hit, +74 AP!). 4) Get attuned for Molten Core and Onyxia's Lair. You are now a top-tier DPS juggernaut for the Alliance!",
     "talent": {
       "name": "Dual Wield Specialization",
       "rank": "5/5",

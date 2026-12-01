@@ -40,39 +40,39 @@ const GITHUB_GIST_RAW_URL = `https://gist.githubusercontent.com/ahumpo7/${GITHUB
 
 // Checklists for both classes
 const WARLOCK_CHECKLIST = [
-  { id: "w1", text: "Level 1-4: Complete 'The Mind's Eye' in Deathknell and summon your Imp" },
+  { id: "w1", text: "Level 1-4: Complete 'The Mind's Eye' in Northshire Valley and summon your Imp" },
   { id: "w2", text: "Level 5: Craft or purchase Lesser Magic Wand (11.3 DPS) for zero-mana killing" },
-  { id: "w3", text: "Level 10: Complete 'The Binding' class quest in Brill/Undercity to summon Voidwalker" },
+  { id: "w3", text: "Level 10: Complete 'The Binding' class quest in Stormwind (The Slaughtered Lamb) to summon Voidwalker" },
   { id: "w4", text: "Level 13: Acquire Greater Magic Wand (17.5 DPS) for massive DPS leap" },
-  { id: "w5", text: "Level 14: Max 5/5 Improved Corruption (100% INSTANT CAST Corruption!)" },
-  { id: "w6", text: "Level 16: Max 2/2 Improved Drain Soul (+100% mana regen boost on kill)" },
-  { id: "w7", text: "Level 20: Complete 'Hearts of Wood' quest in Silverpine/Barrens to summon Succubus" },
-  { id: "w8", text: "Level 23: Max 5/5 Fel Concentration (70% pushback immunity on Drain Life)" },
-  { id: "w9", text: "Level 26: Max 2/2 Nightfall (Instant Shadow Bolt procs on Corruption/Drain ticks)" },
+  { id: "w5", text: "Level 14: Max 5/5 Improved Corruption (100% INSTANT CAST Corruption + 10% damage!)" },
+  { id: "w6", text: "Level 16: Max 2/2 Improved Life Tap (+20% mana awarded)" },
+  { id: "w7", text: "Level 20: Complete Succubus quest from Gakin the Darkbinder in Stormwind" },
+  { id: "w8", text: "Level 24: Max 3/3 Fel Concentration (70% pushback immunity on Drain Life & Wrack)" },
+  { id: "w9", text: "Level 27: Max 2/2 Nightfall (Instant Shadow Bolt procs on Corruption/Drain ticks)" },
   { id: "w10", text: "Level 27: Complete Blackfathom Deeps quest for the legendary Gravestone Scepter" },
   { id: "w11", text: "Level 30: Train Siphon Life & complete 'Tome of the Cabal' to summon Felhunter" },
-  { id: "w12", text: "Level 35: Max 5/5 Shadow Mastery (+10% Shadow damage across all spells)" },
+  { id: "w12", text: "Level 39: Max 5/5 Shadow Mastery (+10% Shadow damage across all spells)" },
   { id: "w13", text: "Level 40: Unlock DARK PACT (infinite mana from pet) & learn FREE Summon Felsteed mount!" },
   { id: "w14", text: "Level 50: Max 5/5 Fel Intellect and speedrun Un'Goro Crater dinosaurs" },
   { id: "w15", text: "Level 60: Begin Epic Dreadsteed of Xoroth quest chain & collect Pre-Raid BiS!" }
 ];
 
 const ROGUE_CHECKLIST = [
-  { id: "r1", text: "Level 4: Train Stealth and Gouge for crowd control and mid-fight bandage resets" },
-  { id: "r2", text: "Level 10: Train Dual Wield in Brill and invest in Remorseless Attacks (+40% crit)" },
-  { id: "r3", text: "Level 12: Reduce Sinister Strike energy cost to 40 with 2/2 Improved Sinister Strike" },
-  { id: "r4", text: "Level 13: Obtain Beholder's Eye dagger in The Barrens (equipped on Phana)" },
-  { id: "r5", text: "Level 16: Train Lockpicking and practice picking footlockers off Ratchet pirate ships" },
-  { id: "r6", text: "Level 19: Unlock RIPOSTE (10 energy for 150% weapon damage + 6s disarm on parry!)" },
-  { id: "r7", text: "Level 20: Complete 'The Shattered Hand' poison quest in Sludge Fen (Instant Poison & Thistle Tea)" },
-  { id: "r8", text: "Level 24: Max 5/5 Precision for +5% melee hit chance (eliminating special attack misses)" },
-  { id: "r9", text: "Level 29: Max 5/5 Dual Wield Specialization for +50% off-hand weapon damage" },
-  { id: "r10", text: "Level 30: Unlock BLADE FLURRY (+20% attack speed & 2-target cleave!)" },
-  { id: "r11", text: "Level 34: Train Blind & craft Blinding Powder for emergency combat resets" },
-  { id: "r12", text: "Level 35: Max 5/5 Sword Specialization (5% extra instant attack chance per swing)" },
-  { id: "r13", text: "Level 40: Unlock ADRENALINE RUSH (100% increased energy regen) & buy Level 40 Mount!" },
-  { id: "r14", text: "Level 45: Complete 'Corruption of Earth and Seed' in Maraudon for the legendary THRASH BLADE" },
-  { id: "r15", text: "Level 50: Unlock Relentless Strikes (100% 25-energy refund on 5-point finishers)" },
+  { id: "r1", text: "Level 4: Train Stealth and Gouge in Kharanos / Stormwind for crowd control and bandage resets" },
+  { id: "r2", text: "Level 10: Train Dual Wield in Ironforge / Stormwind and max 2/2 Improved Sinister Strike" },
+  { id: "r3", text: "Level 14: Max 3/3 Improved Gouge (+1.5s Gouge duration for safer bandage resets)" },
+  { id: "r4", text: "Level 16: Train Lockpicking and practice picking lockboxes at Alther's Mill (Redridge)" },
+  { id: "r5", text: "Level 20: Unlock RIPOSTE (150% weapon damage + 6s disarm on parry!) & complete Klaven's Tower Poisons!" },
+  { id: "r6", text: "Level 24: Learn SHANK (WoW Forever off-hand energy generator) & weave on cooldown!" },
+  { id: "r7", text: "Level 25: Max 5/5 Precision for +5% melee hit chance" },
+  { id: "r8", text: "Level 29: Invest 4/5 Dual Wield Specialization for +40% off-hand weapon damage" },
+  { id: "r9", text: "Level 30: Unlock BLADE FLURRY (+20% attack speed & 2-target cleave!)" },
+  { id: "r10", text: "Level 34: Train Blind & craft Blinding Powder for emergency combat resets" },
+  { id: "r11", text: "Level 35: Max 5/5 Hack and Slash (extra swings with Swords/Axes, crit with Daggers, armor pen with Maces)" },
+  { id: "r12", text: "Level 40: Unlock ADRENALINE RUSH (100% increased energy regen) & buy Level 40 Mount!" },
+  { id: "r13", text: "Level 45: Complete 'Corruption of Earth and Seed' in Maraudon for the legendary THRASH BLADE" },
+  { id: "r14", text: "Level 51: Unlock Relentless Strikes (100% 25-energy refund on 5-point finishers)" }
+];
   { id: "r16", text: "Level 57: Complete Scholomance quest for MIRAH'S SONG (BiS off-hand sword)" },
   { id: "r17", text: "Level 60: Complete Devilsaur 2-piece set (+2% Hit, +74 AP) & step into Molten Core!" }
 ];
@@ -448,33 +448,33 @@ function renderLevel(lvl) {
   const zoneInstructions = document.getElementById("zoneInstructions");
   if (zoneInstructions) zoneInstructions.textContent = data.zoneInstructions;
 
-  // Class Quest Callout (Dynamic per class & level)
+  // Class Quest Callout (Dynamic per class & level - Alliance)
   const calloutEl = document.getElementById("classQuestCallout");
   if (calloutEl) {
     let calloutHtml = "";
     if (activeClass === "warlock") {
       if (lvl <= 10) {
-        calloutHtml = `<strong>Level 10 Class Quest:</strong> Speak to <strong>Luther Pickman</strong> in Brill to start <em>"The Binding"</em> and summon your <strong>Voidwalker</strong> personal tank!`;
+        calloutHtml = `<strong>Level 10 Class Quest:</strong> Speak to <strong>Gakin the Darkbinder</strong> in Stormwind (The Slaughtered Lamb) for <em>"The Binding"</em> to summon your <strong>Voidwalker</strong> tank!`;
       } else if (lvl <= 20) {
-        calloutHtml = `<strong>Upcoming Level 20 Class Quest:</strong> Visit <strong>Caretaker Caice</strong> in Undercity for <em>"Hearts of Wood"</em> to bind your <strong>Succubus</strong> (massive solo DPS!).`;
+        calloutHtml = `<strong>Upcoming Level 20 Class Quest:</strong> Visit <strong>Gakin the Darkbinder</strong> in Stormwind to bind your <strong>Succubus</strong> (massive solo DPS!).`;
       } else if (lvl <= 30) {
-        calloutHtml = `<strong>Upcoming Level 30 Class Quest:</strong> Visit <strong>Mennet Carkiek</strong> in Undercity for <em>"Tome of the Cabal"</em> to unlock your <strong>Felhunter</strong>.`;
+        calloutHtml = `<strong>Upcoming Level 30 Class Quest:</strong> Visit <strong>Strahad Farsan / Gakin</strong> for <em>"Tome of the Cabal"</em> to unlock your <strong>Felhunter</strong>.`;
       } else if (lvl <= 40) {
-        calloutHtml = `<strong>Level 40 Free Mount:</strong> Visit any Warlock Trainer at Level 40 to receive <strong>Summon Felsteed</strong> completely free!`;
+        calloutHtml = `<strong>Level 40 Free Mount:</strong> Visit any Warlock Trainer in Stormwind/Ironforge at Level 40 to receive <strong>Summon Felsteed</strong> completely free!`;
       }
     } else if (activeClass === "rogue") {
       if (lvl <= 10) {
-        calloutHtml = `<strong>Level 10 Milestone:</strong> Train <strong>Dual Wielding</strong> at your Rogue Trainer (Marion Call in Brill) to equip an off-hand weapon!`;
+        calloutHtml = `<strong>Level 10 Milestone:</strong> Train <strong>Dual Wielding</strong> at your Rogue Trainer (Hogral Bakkan in Kharanos / Osborne in Stormwind) to equip an off-hand weapon!`;
       } else if (lvl <= 20) {
-        calloutHtml = `<strong>Level 20 Crucial Quest:</strong> Visit <strong>Shenthul</strong> in Orgrimmar for <em>"The Shattered Hand"</em> at Sludge Fen Tower to unlock <strong>Poisons</strong> and <strong>Thistle Tea</strong>!`;
+        calloutHtml = `<strong>Level 20 Crucial Quest:</strong> Visit <strong>Master Mathias Shaw</strong> at Stormwind SI:7 for <em>"Klaven's Tower"</em> in Westfall to unlock <strong>Poisons</strong> and <strong>Thistle Tea</strong>!`;
       }
     } else {
       if (lvl <= 10) {
-        calloutHtml = `<strong>Level 10 Bear Form:</strong> Speak to <strong>Gart Mistrunner</strong> in Bloodhoof Village for <em>"Heeding the Call"</em> (Moonglade) to unlock <strong>Bear Form & Enrage</strong>!`;
+        calloutHtml = `<strong>Level 10 Bear Form:</strong> Speak to <strong>Mathrengyl Bearwalker / Lotheluum Starbreeze</strong> for <em>"The Great Bear Spirit"</em> (Moonglade) to unlock <strong>Bear Form & Enrage</strong>!`;
       } else if (lvl <= 16) {
-        calloutHtml = `<strong>Level 16 Aquatic Form:</strong> Visit <strong>Dendrite Starblaze</strong> in Moonglade for <em>"Trial of the Sea Lion"</em>!`;
+        calloutHtml = `<strong>Level 16 Aquatic Form:</strong> Visit <strong>Dendrite Starblaze</strong> in Moonglade for <em>"Trial of the Sea Lion"</em> (Darkshore & Westfall)!`;
       } else if (lvl <= 20) {
-        calloutHtml = `<strong>Level 20 Cat Form:</strong> Visit your Druid Trainer at Level 20 to train <strong>Cat Form, Prowl, Claw, and Rake</strong>!`;
+        calloutHtml = `<strong>Level 20 Cat Form:</strong> Visit your Druid Trainer in Darnassus / Moonglade at Level 20 to train <strong>Cat Form, Prowl, Claw, and Rake</strong>!`;
       }
     }
     if (calloutHtml) {

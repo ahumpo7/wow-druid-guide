@@ -92,11 +92,11 @@ function generateWarlockLua() {
   out += `}\n\n`;
 
   out += `WoWGuide_Warlock.classQuests = {\n`;
-  out += `  { lvl = 1, title = "The Mind's Eye (Summon Imp)", zone = "Deathknell (Tirisfal Glades)", npc = "Shadow Priest Sarvis", desc = "Collect the Scarlet Initiate head and complete the summoning ritual to bind your first demon minion, the Imp." },\n`;
-  out += `  { lvl = 10, title = "The Binding (Summon Voidwalker)", zone = "Brill / Ruined Tower (Tirisfal Glades)", npc = "Luther Pickman", desc = "Retrieve the glyph, defeat the summoned Voidwalker in the ruined tower, and bind it to your will as your personal tank minion!" },\n`;
-  out += `  { lvl = 20, title = "Hearts of Wood (Summon Succubus)", zone = "Undercity / Silverpine / Barrens", npc = "Caretaker Caice", desc = "Venture through the southern wetlands of the Barrens and the hills of Silverpine to gather the Hearts of Wood and bind the seductive Succubus." },\n`;
-  out += `  { lvl = 30, title = "Tome of the Cabal (Summon Felhunter)", zone = "Undercity / Ratchet / Thousand Needles", npc = "Mennet Carkiek", desc = "Gather the scattered pages of the Tome of the Cabal and summon the devourer of magic, your Felhunter minion!" },\n`;
-  out += `  { lvl = 40, title = "Summon Felsteed (FREE 60% Mount!)", zone = "Undercity / Orgrimmar Caster Trainers", npc = "Warlock Trainers", desc = "Visit your Warlock trainer to receive your Level 40 Felsteed mount directly - completely free with zero gold cost!" },\n`;
+  out += `  { lvl = 1, title = "The Mind's Eye (Summon Imp)", zone = "Northshire Valley (Elwynn Forest)", npc = "Drusilla La Salle", desc = "Complete the summoning ritual in Northshire Abbey to bind your first demon minion, the Imp." },\n`;
+  out += `  { lvl = 10, title = "The Binding (Summon Voidwalker)", zone = "Stormwind (The Slaughtered Lamb)", npc = "Gakin the Darkbinder", desc = "Speak to Gakin the Darkbinder in Stormwind's Mage Quarter, summon and defeat the Voidwalker, and bind it as your personal tank minion!" },\n`;
+  out += `  { lvl = 20, title = "The Binding (Summon Succubus)", zone = "Stormwind / Wetlands / Ashenvale", npc = "Gakin the Darkbinder", desc = "Gather the Hearts of Wood and bind the Succubus for high solo DPS." },\n`;
+  out += `  { lvl = 30, title = "Tome of the Cabal (Summon Felhunter)", zone = "Stormwind / Ratchet / Thousand Needles", npc = "Strahad Farsan / Gakin", desc = "Gather the scattered pages of the Tome of the Cabal and summon your Felhunter minion!" },\n`;
+  out += `  { lvl = 40, title = "Summon Felsteed (FREE 60% Mount!)", zone = "Stormwind / Ironforge Trainers", npc = "Warlock Trainers", desc = "Visit your Warlock trainer to receive your Level 40 Felsteed mount directly - completely free with zero gold cost!" },\n`;
   out += `  { lvl = 50, title = "Infernal Minion & Niby the Almighty", zone = "Felwood (Jaedenar)", npc = "Niby the Almighty", desc = "Complete the infernal core retrieval in Jaedenar to learn how to call down a blazing Infernal from the sky!" },\n`;
   out += `  { lvl = 60, title = "Dreadsteed of Xoroth (Epic 100% Mount)", zone = "Burning Steppes / Dire Maul / Scholomance", npc = "Mor'zul Bloodbringer", desc = "Epic multi-dungeon quest line to summon and defeat the Dreadsteed of Xoroth for your 100% speed fiery epic mount." }\n`;
   out += `}\n\n`;
@@ -168,11 +168,11 @@ function generateRogueLua() {
   out += `}\n\n`;
 
   out += `WoWGuide_Rogue.classQuests = {\n`;
-  out += `  { lvl = 10, title = "Dual Wielding Training", zone = "Brill / Undercity", npc = "Marion Call", desc = "Train Dual Wielding at level 10 to equip an off-hand dagger or sword, doubling your auto-attack output!" },\n`;
-  out += `  { lvl = 16, title = "Lockpicking Mastery & Pirate Footlockers", zone = "Ratchet (Pirate Ships)", npc = "Wrenix the Wrench", desc = "Acquire your Thieves' Tools and practice picking the Buccaneer's Footlockers aboard the Southsea pirate vessel off Ratchet." },\n`;
-  out += `  { lvl = 20, title = "The Shattered Hand & Sludge Fen Poisons", zone = "The Barrens (Sludge Fen Tower)", npc = "Shenthul (Orgrimmar)", desc = "CRUCIAL QUEST! Infiltrate the Venture Co. tower, pickpocket the Gallywix Key, crack the chest, craft antitoxin, and learn Instant Poison, Deadly Poison, and Thistle Tea!" },\n`;
-  out += `  { lvl = 24, title = "Detect Traps & Disarm", zone = "Undercity (Rogues' Quarter)", npc = "Rogue Trainers", desc = "Learn to detect stealth traps and disarm enemy defenses." },\n`;
-  out += `  { lvl = 34, title = "Blind & Blinding Powder", zone = "Undercity / Orgrimmar", npc = "Rogue Trainers", desc = "Learn Blind to disorient targets for 10 seconds. Always carry Fadeleaf to craft Blinding Powder." }\n`;
+  out += `  { lvl = 10, title = "Dual Wielding Training", zone = "Kharanos / Ironforge / Stormwind", npc = "Hogral Bakkan / Osborne", desc = "Train Dual Wielding at level 10 to equip an off-hand dagger or sword, doubling your auto-attack output!" },\n`;
+  out += `  { lvl = 16, title = "Lockpicking Mastery (Alther's Mill)", zone = "Redridge Mountains (Alther's Mill)", npc = "Renzik 'The Shiv' (SI:7)", desc = "Acquire your Thieves' Tools and practice picking the practice lockboxes at Alther's Mill in northern Redridge!" },\n`;
+  out += `  { lvl = 20, title = "Klaven's Tower (SI:7 Poisons & Thistle Tea!)", zone = "Westfall (Klaven's Tower) / Stormwind SI:7", npc = "Master Mathias Shaw", desc = "CRUCIAL QUEST! Infiltrate Klaven's Tower in Westfall, cure the Touch of Zanzil, and unlock Instant Poison, Deadly Poison, and Thistle Tea!" },\n`;
+  out += `  { lvl = 24, title = "Shank & Detect Traps", zone = "Stormwind (SI:7) / Ironforge", npc = "Rogue Trainers", desc = "Train Shank (Rank 1) for off-hand energy regen and learn to detect stealth traps!" },\n`;
+  out += `  { lvl = 34, title = "Blind & Blinding Powder", zone = "Stormwind / Ironforge", npc = "Rogue Trainers", desc = "Learn Blind to disorient targets for 10 seconds. Always carry Fadeleaf to craft Blinding Powder." }\n`;
   out += `}\n\n`;
 
   out += `WoWGuide_Rogue.macros = {\n`;
@@ -242,11 +242,11 @@ function generateDruidLua() {
   out += `}\n\n`;
 
   out += `WoWGuide_Druid.classQuests = {\n`;
-  out += `  { lvl = 10, title = "Body and Heart (Bear Form Unlock)", zone = "Thunder Bluff / Moonglade / Mulgore", npc = "Turak Runetotem", desc = "Teleport to Moonglade to commune with the Great Bear Spirit, then summon Lunaclaw in Mulgore to learn Bear Form, Maul, and Demoralizing Roar!" },\n`;
-  out += `  { lvl = 16, title = "Trial of the Sea Lion (Aquatic Form)", zone = "Moonglade / Silverpine / Barrens", npc = "Dendrite Starblaze", desc = "Retrieve the two halves of the Sea Lion Pendant from the depths of Silverpine and the Barrens coast to unlock Aquatic Form for +50% swim speed and infinite underwater breath!" },\n`;
-  out += `  { lvl = 20, title = "Cat Form & Predator Mastery", zone = "Thunder Bluff / Camp Taurajo", npc = "Druid Trainers", desc = "Learn Cat Form, Claw, Rake, and Prowl! Pair with Feral Swiftness talents for permanent +30% movement speed outdoors!" },\n`;
-  out += `  { lvl = 30, title = "Travel Form (40% Speed!)", zone = "Moonglade / Thunder Bluff", npc = "Loganaar", desc = "Learn Travel Form for instant-cast +40% speed outdoors. Huge questing speedup before your 40 mount!" },\n`;
-  out += `  { lvl = 40, title = "Dire Bear Form & Kodo Riding", zone = "Thunder Bluff / Bloodhoof Village", npc = "Turak Runetotem", desc = "Unlock Dire Bear Form with massive armor and health multipliers. Train Riding in Bloodhoof Village for your Kodo mount." }\n`;
+  out += `  { lvl = 10, title = "The Great Bear Spirit (Bear Form Unlock)", zone = "Darnassus / Moonglade / Darkshore", npc = "Mathrengyl Bearwalker", desc = "Teleport to Moonglade to commune with the Great Bear Spirit, then defeat Lunaclaw in Darkshore to learn Bear Form, Maul, and Enrage!" },\n`;
+  out += `  { lvl = 16, title = "Trial of the Sea Lion (Aquatic Form)", zone = "Moonglade / Darkshore / Westfall", npc = "Dendrite Starblaze", desc = "Retrieve the two halves of the Sea Lion Pendant from Darkshore and Westfall to unlock Aquatic Form for +50% swim speed!" },\n`;
+  out += `  { lvl = 20, title = "Cat Form & Predator Mastery", zone = "Darnassus / Moonglade", npc = "Druid Trainers", desc = "Learn Cat Form, Claw, Rake, and Prowl! Baseline Omen of Clarity also unlocks at Level 20!" },\n`;
+  out += `  { lvl = 30, title = "Travel Form (40% Speed!)", zone = "Moonglade / Darnassus", npc = "Loganaar", desc = "Learn Travel Form for instant-cast +40% speed outdoors. Huge questing speedup before your 40 mount!" },\n`;
+  out += `  { lvl = 40, title = "Dire Bear Form & Mount Riding", zone = "Darnassus / Stormwind", npc = "Mathrengyl Bearwalker", desc = "Unlock Dire Bear Form with massive armor and health multipliers, and train Riding for your 60% mount." }\n`;
   out += `}\n\n`;
 
   out += `WoWGuide_Druid.macros = {\n`;
