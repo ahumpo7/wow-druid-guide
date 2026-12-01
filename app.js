@@ -1270,6 +1270,48 @@ function renderRotations() {
       </div>
     `;
   }
+
+  const statMechEl = document.getElementById("statMechanicsContainer");
+  if (statMechEl) {
+    if (isWarlock) {
+      statMechEl.innerHTML = `
+        <div style="background: rgba(168, 85, 247, 0.08); padding: 18px; border-radius: var(--radius-md); border: 1px solid rgba(168, 85, 247, 0.3);">
+          <h4 style="color: #c084fc; font-size: 1.1rem; margin-bottom: 10px;">🔮 Warlock Stat Priority &amp; WoW Forever Mechanics</h4>
+          <p style="font-size: 0.88rem; color: #cbd5e1; line-height: 1.7;">
+            <strong>1. Wand DPS &amp; Shadow Spell Power:</strong> Your wand is your #1 zero-mana finisher early on (Lesser Magic Wand at 5, Greater Magic Wand at 13). Spell Power boosts Corruption, Bane of Agony, Siphon Life, and Drain Life!<br>
+            <strong>2. Stamina:</strong> Stamina = Mana because <em>Life Tap</em> converts HP into mana.<br>
+            <strong>3. Intellect &amp; Spell Crit:</strong> Expands your mana pool and scales DoT critical strikes (DoTs can crit in WoW Forever!).<br>
+            <strong>4. Spirit:</strong> Boosts out-of-combat regen between pulls.
+          </p>
+        </div>
+      `;
+    } else if (activeClass === "rogue") {
+      statMechEl.innerHTML = `
+        <div style="background: rgba(245, 158, 11, 0.08); padding: 18px; border-radius: var(--radius-md); border: 1px solid rgba(245, 158, 11, 0.3);">
+          <h4 style="color: #fbbf24; font-size: 1.1rem; margin-bottom: 10px;">🗡️ Rogue Stat Priority &amp; Weapon Speeds</h4>
+          <p style="font-size: 0.88rem; color: #cbd5e1; line-height: 1.7;">
+            <strong>1. Agility:</strong> 1 Agility = 1 Attack Power, +Armor, +Dodge, and Melee Crit.<br>
+            <strong>2. Strength &amp; Stamina:</strong> 1 Strength = 1 AP; Stamina keeps you healthy on double pulls.<br>
+            <strong>3. Weapon Speed &amp; WoW Forever Mechanics:</strong><br>
+            • <strong>Main Hand: SLOW (2.6 – 2.8 speed):</strong> Sinister Strike scales off top-end weapon damage!<br>
+            • <strong>Off-Hand: FAST (1.3 – 1.6 speed):</strong> Maximizes Instant Poison &amp; <em>Shank</em> procs (poisons stack with sharpening stones in WoW Forever, and Combo Points stick across target swaps!).
+          </p>
+        </div>
+      `;
+    } else {
+      statMechEl.innerHTML = `
+        <div style="background: rgba(249, 115, 22, 0.08); padding: 18px; border-radius: var(--radius-md); border: 1px solid rgba(249, 115, 22, 0.3);">
+          <h4 style="color: #fb923c; font-size: 1.1rem; margin-bottom: 10px;">🐾 Feral Druid Stat Priority &amp; WoW Forever Mechanics</h4>
+          <p style="font-size: 0.88rem; color: #cbd5e1; line-height: 1.7;">
+            <strong>1. Slow High-DPS 2H Weapon:</strong> In WoW Forever, Cat Form attacks scale directly with your equipped 2H Staff or Mace DPS (Crescent Staff, Manual Crowd Pummeler, Warden Staff)!<br>
+            <strong>2. Agility &amp; Strength:</strong> Agility gives Cat AP, Crit %, and Dodge; Strength gives 2 melee AP per point.<br>
+            <strong>3. Stamina &amp; Intellect/Spirit:</strong> Bear survivability plus mana pool for <em>Shifting Power</em> (+40 Energy) and self-heals.<br>
+            <strong>4. Baseline Omen of Clarity (Lvl 20+):</strong> Spend free Clearcasting procs on Shred or Rip!
+          </p>
+        </div>
+      `;
+    }
+  }
 }
 
 // Checklist Tracker View
