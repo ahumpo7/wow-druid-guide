@@ -804,9 +804,7 @@ async function runSync() {
     return c.faction === 'Alliance' || r.includes('gnome') || r.includes('human') || r.includes('dwarf') || r.includes('night elf') || r.includes('skyborne');
   }
 
-  const allWarlocks = allParsedChars.filter(c => c.class === 'WARLOCK').sort(sortCandidates);
-  const allianceWarlocks = allWarlocks.filter(isAllianceChar);
-  const localWarlocks = allianceWarlocks.length > 0 ? allianceWarlocks : allWarlocks;
+  const localWarlocks = allParsedChars.filter(c => c.class === 'WARLOCK' && isAllianceChar(c)).sort(sortCandidates);
   const localRogues = allParsedChars.filter(c => c.class === 'ROGUE' && isAllianceChar(c)).sort(sortCandidates);
   const localDruids = allParsedChars.filter(c => c.class === 'DRUID' && isAllianceChar(c)).sort(sortCandidates);
 
@@ -845,7 +843,8 @@ async function runSync() {
       professions: warlockProfessions,
       syncedAt: new Date().toISOString()
     };
-  } else if (remoteWarlock && remoteWarlock.name !== 'Malakor') {
+  } else if (remoteWarlock && remoteWarlock.name !== 'Malakor' && remoteWarlock.name !== 'Levevevice') {
+    if (!isAllianceChar(remoteWarlock)) remoteWarlock.race = 'Alliance';
     console.log(`\n[4] Preserving Newer Remote Alliance Warlock: ${remoteWarlock.name} (Lvl ${remoteWarlock.level})`);
     warlockProfile = remoteWarlock;
   } else {

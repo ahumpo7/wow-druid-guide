@@ -1,9 +1,9 @@
 /**
  * World of Warcraft: Forever - Client Sync Bridge (Horde Multi-Character Edition)
  * Auto-generated from live WTF game files.
- * Default Character: Warlock (Jendy, Level 5)
+ * Default Character: Warlock (Jendy, Level 8)
  * Secondary Character: Rogue (Peppeppettie, Level 2)
- * Tertiary Character:  Druid (Chongo, Level 27)
+ * Tertiary Character:  Druid (Chongo, Level 28)
  */
 window.WOW_SYNCED_DATA = {
   "activeCharacter": "warlock",
@@ -13,9 +13,9 @@ window.WOW_SYNCED_DATA = {
       "realm": "Stonebrow (WoW Forever)",
       "class": "Warlock",
       "race": "Alliance",
-      "level": 5,
-      "money": 50,
-      "updatedAt": 1796046973,
+      "level": 8,
+      "money": 0,
+      "updatedAt": 1796128814,
       "spec": "Affliction Drain Tank / Wand Spec",
       "liveGear": {
         "head": {
@@ -254,7 +254,7 @@ window.WOW_SYNCED_DATA = {
           "icon": "??"
         }
       },
-      "syncedAt": "2026-11-30T13:56:28.6024296Z"
+      "syncedAt": "2026-12-01T13:13:48.1926119Z"
     },
     "rogue": {
       "name": "Peppeppettie",
@@ -466,9 +466,9 @@ window.WOW_SYNCED_DATA = {
       "professions": {
         "primary1": {
           "name": "Skinning",
-          "level": 4,
-          "rank": "Apprentice",
-          "max": 75,
+          "level": 167,
+          "rank": "Expert",
+          "max": 225,
           "icon": "🗡️"
         },
         "primary2": {
@@ -487,22 +487,22 @@ window.WOW_SYNCED_DATA = {
         },
         "cooking": {
           "name": "Cooking",
-          "level": 69,
-          "rank": "Apprentice",
-          "max": 75,
+          "level": 135,
+          "rank": "Journeyman",
+          "max": 150,
           "icon": "🍖"
         }
       },
-      "syncedAt": "2026-12-01T00:16:11.366Z"
+      "syncedAt": "2026-12-01T13:18:22.680Z"
     },
     "druid": {
       "name": "Chongo",
       "realm": "Darkwind (WoW Forever)",
       "class": "Druid",
       "race": "High Order Skyborne",
-      "level": 27,
+      "level": 28,
       "money": 0,
-      "updatedAt": 1796041336,
+      "updatedAt": 1796127669,
       "spec": "Feral Cat / Bear Leveling",
       "liveGear": {
         "head": {
@@ -510,7 +510,7 @@ window.WOW_SYNCED_DATA = {
           "type": "Empty",
           "name": "None Equipped",
           "quality": "common",
-          "source": "Not yet equipped (Level 27)",
+          "source": "Not yet equipped (Level 28)",
           "armor": "0 Armor",
           "stats": [
             "Head armor unlocks around level 20+"
@@ -539,7 +539,7 @@ window.WOW_SYNCED_DATA = {
             "+6 Strength (+12 AP in Cat)",
             "+6 Stamina (+60 HP)"
           ],
-          "req": "Item Level 27"
+          "req": "Item Level 28"
         },
         "back": {
           "slot": "Back",
@@ -547,13 +547,13 @@ window.WOW_SYNCED_DATA = {
           "name": "Item #2316",
           "quality": "uncommon",
           "source": "Currently Equipped on Chongo",
-          "armor": "30 Armor",
+          "armor": "31 Armor",
           "stats": [
             "+6 Agility (+6 AP)",
             "+6 Strength (+12 AP in Cat)",
             "+6 Stamina (+60 HP)"
           ],
-          "req": "Item Level 27"
+          "req": "Item Level 28"
         },
         "chest": {
           "slot": "Chest",
@@ -561,27 +561,27 @@ window.WOW_SYNCED_DATA = {
           "name": "Item #3431",
           "quality": "uncommon",
           "source": "Currently Equipped on Chongo",
-          "armor": "122 Armor",
+          "armor": "126 Armor",
           "stats": [
             "+6 Agility (+6 AP)",
             "+6 Strength (+12 AP in Cat)",
             "+6 Stamina (+60 HP)"
           ],
-          "req": "Item Level 27"
+          "req": "Item Level 28"
         },
         "wrists": {
           "slot": "Wrists",
           "type": "Leather",
-          "name": "Item #15403",
+          "name": "Item #9829",
           "quality": "uncommon",
           "source": "Currently Equipped on Chongo",
-          "armor": "76 Armor",
+          "armor": "78 Armor",
           "stats": [
             "+6 Agility (+6 AP)",
             "+6 Strength (+12 AP in Cat)",
             "+6 Stamina (+60 HP)"
           ],
-          "req": "Item Level 27"
+          "req": "Item Level 28"
         },
         "hands": {
           "slot": "Hands",
@@ -589,13 +589,13 @@ window.WOW_SYNCED_DATA = {
           "name": "Item #1302",
           "quality": "uncommon",
           "source": "Currently Equipped on Chongo",
-          "armor": "76 Armor",
+          "armor": "78 Armor",
           "stats": [
             "+6 Agility (+6 AP)",
             "+6 Strength (+12 AP in Cat)",
             "+6 Stamina (+60 HP)"
           ],
-          "req": "Item Level 27"
+          "req": "Item Level 28"
         },
         "waist": {
           "slot": "Waist",
@@ -603,13 +603,13 @@ window.WOW_SYNCED_DATA = {
           "name": "Item #6558",
           "quality": "uncommon",
           "source": "Currently Equipped on Chongo",
-          "armor": "76 Armor",
+          "armor": "78 Armor",
           "stats": [
             "+6 Agility (+6 AP)",
             "+6 Strength (+12 AP in Cat)",
             "+6 Stamina (+60 HP)"
           ],
-          "req": "Item Level 27"
+          "req": "Item Level 28"
         },
         "legs": {
           "slot": "Legs",
@@ -617,13 +617,13 @@ window.WOW_SYNCED_DATA = {
           "name": "Item #1310",
           "quality": "uncommon",
           "source": "Currently Equipped on Chongo",
-          "armor": "108 Armor",
+          "armor": "112 Armor",
           "stats": [
             "+6 Agility (+6 AP)",
             "+6 Strength (+12 AP in Cat)",
             "+6 Stamina (+60 HP)"
           ],
-          "req": "Item Level 27"
+          "req": "Item Level 28"
         },
         "feet": {
           "slot": "Feet",
@@ -631,13 +631,13 @@ window.WOW_SYNCED_DATA = {
           "name": "Item #6582",
           "quality": "uncommon",
           "source": "Currently Equipped on Chongo",
-          "armor": "76 Armor",
+          "armor": "78 Armor",
           "stats": [
             "+6 Agility (+6 AP)",
             "+6 Strength (+12 AP in Cat)",
             "+6 Stamina (+60 HP)"
           ],
-          "req": "Item Level 27"
+          "req": "Item Level 28"
         },
         "ring1": {
           "slot": "Finger",
@@ -698,7 +698,7 @@ window.WOW_SYNCED_DATA = {
             "+6 Strength (+12 AP in Cat)",
             "+6 Stamina (+60 HP)"
           ],
-          "req": "Item Level 27"
+          "req": "Item Level 28"
         },
         "offHand": {
           "slot": "Off-Hand",
@@ -726,9 +726,9 @@ window.WOW_SYNCED_DATA = {
       "professions": {
         "primary1": {
           "name": "Skinning",
-          "level": 1,
-          "rank": "Apprentice",
-          "max": 75,
+          "level": 167,
+          "rank": "Expert",
+          "max": 225,
           "icon": "??"
         },
         "primary2": {
@@ -747,21 +747,21 @@ window.WOW_SYNCED_DATA = {
         },
         "cooking": {
           "name": "Cooking",
-          "level": 69,
-          "rank": "Apprentice",
-          "max": 75,
+          "level": 135,
+          "rank": "Journeyman",
+          "max": 150,
           "icon": "??"
         }
       },
-      "syncedAt": "2026-11-30T13:56:28.5981174Z"
+      "syncedAt": "2026-12-01T13:13:48.1886058Z"
     }
   },
   "name": "Jendy",
   "realm": "Stonebrow (WoW Forever)",
   "class": "Warlock",
   "race": "Alliance",
-  "level": 5,
-  "money": 50,
+  "level": 8,
+  "money": 0,
   "liveGear": {
     "head": {
       "slot": "Head",
@@ -999,5 +999,5 @@ window.WOW_SYNCED_DATA = {
       "icon": "??"
     }
   },
-  "syncedAt": "2026-12-01T00:16:11.366Z"
+  "syncedAt": "2026-12-01T13:18:22.681Z"
 };
