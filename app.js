@@ -58,22 +58,22 @@ const WARLOCK_CHECKLIST = [
 ];
 
 const ROGUE_CHECKLIST = [
-  { id: "r1", text: "Level 4: Train Stealth, Backstab & Gouge in Kharanos / Stormwind for stealth openers and Gouge -> Backstab resets" },
-  { id: "r2", text: "Level 10: Train Dual Wield in Ironforge / Stormwind, equip Double Daggers & take Remorseless Attacks (2/2)" },
-  { id: "r3", text: "Level 16: Max 5/5 Malice (+5% Melee Crit) & train Lockpicking at Alther's Mill (Redridge)" },
-  { id: "r4", text: "Level 18: Train Ambush & farm Shadowfang Keep / AH for Assassin's Blade & Meteor Shard!" },
-  { id: "r5", text: "Level 19: Grab Feet of the Lynx (+8 Agi boots) & Blackened Defias Armor (Deadmines)" },
-  { id: "r6", text: "Level 20: Complete Klaven's Tower Poison Quest for Instant Poison on BOTH daggers!" },
-  { id: "r7", text: "Level 24: Learn SHANK (WoW Forever off-hand energy generator) & weave on cooldown with your fast OH dagger!" },
-  { id: "r8", text: "Level 25: Unlock Relentless Strikes (100% 25-energy refund on 5-CP finishers) & Triprunner Dungarees (+18 Agi)" },
-  { id: "r9", text: "Level 30: Max 5/5 Lethality (+30% Backstab & Sinister Strike Crit Damage!)" },
-  { id: "r10", text: "Level 34: Unlock COLD BLOOD (100% Crit on Ambush or 5-CP Eviscerate!) & Blind" },
-  { id: "r11", text: "Level 39: Max 5/5 Seal Fate (every Ambush/Backstab/SS crit grants an extra Combo Point!)" },
-  { id: "r12", text: "Level 40: Unlock VIGOR (110 Max Energy), equip Gut Ripper & buy Level 40 Mount!" },
-  { id: "r13", text: "Level 45: Max 5/5 Improved Poisons & grab Julie's Dagger (1.30 speed off-hand poison proc machine)" },
-  { id: "r14", text: "Level 52: Farm Plugger Spazzring (BRD) for BARMAN SHANKER (2.00 slow MH Backstab monster!)" },
-  { id: "r15", text: "Level 57: Grab Distracting Dagger (DM West, +6 Dagger Skill) or Bonescraper (Strat, +30 AP) off-hand" },
-  { id: "r16", text: "Level 60: Complete Devilsaur 2-piece set (+2% Hit, +74 AP) & step into Molten Core!" }
+  { id: "r1", text: "Level 4: Train Stealth and Gouge in Kharanos / Stormwind for crowd control and bandage resets" },
+  { id: "r2", text: "Level 10: Train Dual Wield in Ironforge / Stormwind and max 2/2 Efficient Strikes (40-energy Sinister Strike!)" },
+  { id: "r3", text: "Level 16: Train Lockpicking and practice picking lockboxes at Alther's Mill (Redridge)" },
+  { id: "r4", text: "Level 17–19: Duo Deadmines for Thief's Blade (1.70 OH, +4 Agi) & Cruel Barb (2.80 MH, +12 AP) + Feet of the Lynx!" },
+  { id: "r5", text: "Level 20: Unlock RIPOSTE (150% weapon dmg + 6s disarm on parry!) & complete Klaven's Tower Poisons!" },
+  { id: "r6", text: "Level 24: Learn SHANK (WoW Forever off-hand energy generator) & weave on cooldown!" },
+  { id: "r7", text: "Level 25: Max 5/5 Precision (+5% melee hit) & complete Rig Wars for Triprunner Dungarees (+18 Agi)" },
+  { id: "r8", text: "Level 30: Unlock BLADE FLURRY (+20% attack speed & 2-target cleave — #1 Duo pulling cooldown!)" },
+  { id: "r9", text: "Level 34: Complete Alliance SM quest 'In the Name of the Light' for Sword of Serenity (30.0 DPS)" },
+  { id: "r10", text: "Level 35: Max 5/5 Hack and Slash (5% extra attack chance with Swords!)" },
+  { id: "r11", text: "Level 36: Complete Alliance RFD quest 'Bring the End' for Vanquisher's Sword (30.0 DPS, +28 AP)" },
+  { id: "r12", text: "Level 40: Unlock ADRENALINE RUSH (100% increased energy regen) & buy Level 40 Mount!" },
+  { id: "r13", text: "Level 45: Complete 'Corruption of Earth and Seed' in Maraudon for THRASH BLADE (35.2 DPS, Extra Attack proc)" },
+  { id: "r14", text: "Level 50–51: Watch AH for Hanzo Sword (1.50 OH) / Krol Blade (40.9 DPS Epic MH) & unlock Relentless Strikes!" },
+  { id: "r15", text: "Level 58: Complete Scholomance ('Kirtonos the Herald') for MIRAH'S SONG (40.0 DPS, +9 Str, +9 Agi OH)" },
+  { id: "r16", text: "Level 60: Farm UBRS for Dal'Rend's Sacred Charge + Tribal Guardian & craft Devilsaur 2-piece (+2% Hit, +74 AP)!" }
 ];
 
 // Gear Presets for Armor Mockup (Warlock & Rogue)
@@ -152,46 +152,46 @@ const ROGUE_GEAR_PRESETS = {
     items: {}
   },
   lvl20: {
-    label: "Level 20 Milestone (Assassination Double Daggers)",
-    desc: "High-Agility leather with Assassin's Blade + Meteor Shard Double Daggers.",
+    label: "Level 20 Milestone (Cruel Barb & Thief's Blade)",
+    desc: "Deadmines Dual-Sword setup with Riposte and Instant Poison.",
     items: {
       chest: { slot: "Chest", name: "Blackened Defias Armor", quality: "rare", stats: ["92 Armor", "+11 Stamina", "+4 Strength", "+3 Agility"], tip: "Edwin VanCleef (Deadmines)." },
-      waist: { slot: "Waist", name: "Belt of the Fang", quality: "rare", stats: ["47 Armor", "+5 Agility", "+4 Stamina"], tip: "Wailing Caverns / AH." },
+      waist: { slot: "Waist", name: "Deviate Scale Belt", quality: "uncommon", stats: ["43 Armor", "+5 Stamina", "+4 Agility"], tip: "Crafted LW 115 / AH." },
       legs: { slot: "Legs", name: "Leggings of the Fang", quality: "rare", stats: ["74 Armor", "+5 Agility", "+4 Stamina", "+9 Spirit"], tip: "Lord Cobrahn (WC)." },
       feet: { slot: "Feet", name: "Feet of the Lynx", quality: "rare", stats: ["63 Armor", "+8 Agility", "+3 Strength"], tip: "Best early physical DPS boots!" },
       wrists: { slot: "Wrists", name: "Black Wolf Bracers", quality: "uncommon", stats: ["31 Armor", "+2 Agility", "+1 Stamina"], tip: "Early agility wrists." },
       back: { slot: "Back", name: "Sentry Cloak", quality: "uncommon", stats: ["22 Armor", "+4 Agility", "+2 Stamina"], tip: "BoE Agility cloak." },
-      mainHand: { slot: "Main Hand", name: "Assassin's Blade", quality: "rare", stats: ["16.3 DPS", "Speed 1.90", "+3 Agility", "+4 Strength"], tip: "Top Level 19 MH Ambush/Backstab dagger!" },
-      offHand: { slot: "Off-Hand", name: "Meteor Shard", quality: "rare", stats: ["16.8 DPS", "Speed 1.80", "Chance: Fireball"], tip: "Archmage Arugal (SFK)." },
+      mainHand: { slot: "Main Hand", name: "Cruel Barb", quality: "rare", stats: ["30-57 Dmg (15.5 DPS)", "Speed 2.80", "+12 Attack Power"], tip: "Edwin VanCleef (Deadmines) — slow 2.80 speed MH!" },
+      offHand: { slot: "Off-Hand", name: "Thief's Blade", quality: "rare", stats: ["17-32 Dmg (14.4 DPS)", "Speed 1.70", "+4 Agility"], tip: "Mr. Smite (Deadmines) — fast 1.70 speed OH!" },
       ranged: { slot: "Ranged / Bow", name: "Venomstrike", quality: "rare", stats: ["15.1 DPS", "Speed 2.40", "Chance: Poison"], tip: "Lord Serpentis (WC)." }
     }
   },
   lvl30: {
-    label: "Level 30 Milestone (Lethality +30% Crit Damage)",
-    desc: "Double Daggers & high-Agility leather from Gnomeregan and Scarlet Monastery.",
+    label: "Level 30–36 Milestone (Blade Flurry Duo Cleave)",
+    desc: "Alliance Scarlet Monastery & RFD quest swords with Triprunner Dungarees.",
     items: {
       head: { slot: "Head", name: "Humbert's Helm", quality: "uncommon", stats: ["76 Armor", "+7 Agility", "+8 Stamina"], tip: "Dun Garok Riflemen drop." },
-      chest: { slot: "Chest", name: "Tunic of Westfall", quality: "rare", stats: ["92 Armor", "+11 Agility", "+5 Stamina"], tip: "Quest reward." },
-      legs: { slot: "Legs", name: "Triprunner Dungarees", quality: "rare", stats: ["101 Armor", "+18 Agility", "+6 Stamina", "+3 Strength"], tip: "Rig Wars quest reward." },
+      chest: { slot: "Chest", name: "Tunic of Westfall", quality: "rare", stats: ["92 Armor", "+11 Agility", "+5 Stamina"], tip: "Deadmines quest reward." },
+      legs: { slot: "Legs", name: "Triprunner Dungarees", quality: "rare", stats: ["101 Armor", "+18 Agility", "+6 Stamina", "+3 Strength"], tip: "Rig Wars (Gnomeregan) quest reward." },
       feet: { slot: "Feet", name: "Feet of the Lynx", quality: "rare", stats: ["63 Armor", "+8 Agility", "+3 Strength"], tip: "Still strong through 30s!" },
-      mainHand: { slot: "Main Hand", name: "Torturing Poker", quality: "rare", stats: ["22.8 DPS", "Speed 1.70", "+16 Attack Power"], tip: "Interrogator Vishas (SM GY)." },
-      offHand: { slot: "Off-Hand", name: "Toxic Revenger", quality: "rare", stats: ["21.6 DPS", "Speed 1.60", "Chance: Poison"], tip: "Viscous Fallout (Gnomeregan)." }
+      mainHand: { slot: "Main Hand", name: "Sword of Serenity", quality: "rare", stats: ["46-86 Dmg (30.0 DPS)", "Speed 2.20", "+9 Stamina", "+4 Spirit"], tip: "In the Name of the Light (Alliance SM quest)." },
+      offHand: { slot: "Off-Hand", name: "Vanquisher's Sword", quality: "rare", stats: ["46-86 Dmg (30.0 DPS)", "Speed 2.20", "+28 Attack Power"], tip: "Bring the End (Alliance RFD quest)." }
     }
   },
   lvl40: {
-    label: "Level 40 Milestone (Cold Blood & Seal Fate)",
-    desc: "Gut Ripper + Coldrage Dagger with Nightscape Agility leather.",
+    label: "Level 40–45 Milestone (Adrenaline Rush & Thrash Blade)",
+    desc: "Thrash Blade + Vanquisher's Sword with Nightscape Agility leather.",
     items: {
       head: { slot: "Head", name: "Nightscape Headband", quality: "uncommon", stats: ["85 Armor", "+12 Agility", "+11 Stamina"], tip: "Crafted LW 205." },
       chest: { slot: "Chest", name: "Nightscape Tunic", quality: "uncommon", stats: ["113 Armor", "+15 Agility", "+6 Stamina"], tip: "Crafted LW 205." },
       legs: { slot: "Legs", name: "Nightscape Pants", quality: "uncommon", stats: ["106 Armor", "+14 Agility", "+7 Stamina"], tip: "Crafted LW 210." },
-      mainHand: { slot: "Main Hand", name: "Gut Ripper", quality: "rare", stats: ["30.8 DPS", "Speed 1.80", "Chance: 95 Bleed"], tip: "Hard-hitting MH Ambush/Backstab dagger!" },
-      offHand: { slot: "Off-Hand", name: "Coldrage Dagger", quality: "rare", stats: ["29.0 DPS", "Speed 1.50", "Chance: Frostbolt"], tip: "Amnennar (RFD)." }
+      mainHand: { slot: "Main Hand", name: "Thrash Blade", quality: "rare", stats: ["66-124 Dmg (35.2 DPS)", "Speed 2.70", "Chance: 1 Extra Attack"], tip: "Corruption of Earth and Seed (Maraudon quest)." },
+      offHand: { slot: "Off-Hand", name: "Vanquisher's Sword", quality: "rare", stats: ["46-86 Dmg (30.0 DPS)", "Speed 2.20", "+28 Attack Power"], tip: "Bring the End (RFD quest)." }
     }
   },
   lvl60: {
-    label: "Level 60 Pre-Raid BiS (Barman Shanker & Distracting Dagger)",
-    desc: "Assassination Double-Daggers Pre-Raid BiS with 2-piece Devilsaur set.",
+    label: "Level 60 Pre-Raid BiS (Dal'Rend's / Thrash Blade & Mirah's Song)",
+    desc: "Iconic Combat Swords pre-raid BiS setup with 2-piece Devilsaur set.",
     items: {
       head: { slot: "Head", name: "Mask of the Unforgiven", quality: "rare", stats: ["123 Armor", "+12 Stamina", "+2% Hit", "+1% Crit"], tip: "The Unforgiven (Strat)." },
       neck: { slot: "Neck", name: "Mark of Fordring", quality: "rare", stats: ["+26 Attack Power", "+1% Crit"], tip: "In Dreams quest." },
@@ -207,8 +207,8 @@ const ROGUE_GEAR_PRESETS = {
       ring2: { slot: "Finger", name: "Tarnished Elven Ring", quality: "rare", stats: ["+15 Agility", "+1% Hit"], tip: "Dire Maul Tribute." },
       trinket1: { slot: "Trinket", name: "Hand of Justice", quality: "rare", stats: ["+20 Attack Power", "2% Chance on hit for 1 extra attack"], tip: "Emperor Dagran Thaurissan (BRD)." },
       trinket2: { slot: "Trinket", name: "Blackhand's Breadth", quality: "rare", stats: ["+2% Critical Strike"], tip: "General Drakkisath's Demise quest." },
-      mainHand: { slot: "Main Hand", name: "Barman Shanker", quality: "rare", stats: ["51-95 Dmg (41.5 DPS)", "Speed 2.00", "Chance: 100 Bleed"], tip: "Plugger Spazzring (BRD) — slow 2.00 speed Backstab monster!" },
-      offHand: { slot: "Off-Hand", name: "Distracting Dagger", quality: "rare", stats: ["40.0 DPS", "Speed 1.30", "+6 Dagger Skill"], tip: "Prince Tortheldrin (DM West) — BiS fast OH dagger!" },
+      mainHand: { slot: "Main Hand", name: "Dal'Rend's Sacred Charge", quality: "rare", stats: ["81-151 Dmg (41.4 DPS)", "Speed 2.80", "+4 Str", "+1% Crit", "2pc: +50 AP"], tip: "Warchief Rend Blackhand (UBRS) — or Thrash Blade!" },
+      offHand: { slot: "Off-Hand", name: "Mirah's Song", quality: "rare", stats: ["57-87 Dmg (40.0 DPS)", "Speed 1.80", "+9 Strength", "+9 Agility"], tip: "Kirtonos the Herald (Scholo) — or Dal'Rend's Tribal Guardian!" },
       ranged: { slot: "Ranged / Bow", name: "Blackcrow", quality: "rare", stats: ["40.8 DPS", "Speed 3.20", "+3 Agility", "+1% Hit"], tip: "Shadow Hunter Vosh'gajin (LBRS)." }
     }
   }
@@ -316,7 +316,7 @@ function updateHeaderBranding(charProfile) {
   if (activeClass === "rogue") {
     defaultName = "Peppeppettie";
     defaultLvl = 2;
-    classTitle = "Assassination Rogue";
+    classTitle = "Combat Rogue (Duo)";
     classCss = "class-text rogue-text";
     raceText = (charProfile && charProfile.race) ? charProfile.race : "Alliance Gnome (Dun Morogh)";
   } else if (activeClass === "druid") {
@@ -365,7 +365,7 @@ function updateHeaderBranding(charProfile) {
   if (typeof window !== "undefined" && window.WOW_SYNCED_DATA && window.WOW_SYNCED_DATA.characters && window.WOW_SYNCED_DATA.characters.rogue) {
     const rChar = window.WOW_SYNCED_DATA.characters.rogue;
     if (rTitle) rTitle.textContent = `${rChar.name} (Rogue)`;
-    if (rSub) rSub.textContent = `Lvl ${rChar.level} • Assassination`;
+    if (rSub) rSub.textContent = `Lvl ${rChar.level} • Combat`;
   }
   const dTitle = document.getElementById("druidSwitchTitle");
   const dSub = document.getElementById("druidSwitchSub");
@@ -621,7 +621,7 @@ function renderLevel(lvl) {
   if (gearTip) {
     gearTip.textContent = data.gearTip || (activeClass === "warlock"
       ? "Prioritize Stamina, Intellect, Shadow Spell Power, and keep your Wand upgraded."
-      : (activeClass === "rogue" ? "Prioritize slow high-damage MH Dagger (Ambush/Backstab) + fast OH Dagger (Poisons/Shank) + Agility/Crit leather." : "Prioritize Agility/Strength leather and high-stat Feral staves/maces."));
+      : (activeClass === "rogue" ? "Prioritize slow high-damage MH Sword (2.6–2.8 spd) + fast OH Sword (1.5–1.8 spd) + Agility/Stamina leather." : "Prioritize Agility/Strength leather and high-stat Feral staves/maces."));
   }
 
   // Milestone Strip (Dynamic per class)
@@ -845,11 +845,11 @@ function renderPaperdoll(presetKey = currentPresetKey) {
   if (crestEl) crestEl.textContent = activeClass === "warlock" ? "🔮" : (activeClass === "rogue" ? "🗡️" : "🐾");
 
   const heroNameEl = document.getElementById("paperdollHeroName");
-  if (heroNameEl) heroNameEl.textContent = activeClass === "warlock" ? "Affliction Warlock" : (activeClass === "rogue" ? "Assassination Rogue" : "Feral Druid");
+  if (heroNameEl) heroNameEl.textContent = activeClass === "warlock" ? "Affliction Warlock" : (activeClass === "rogue" ? "Combat Rogue (Duo)" : "Feral Druid");
 
   const specBadgeEl = document.getElementById("paperdollSpecBadge");
   if (specBadgeEl) {
-    specBadgeEl.textContent = activeClass === "warlock" ? "Affliction Drain Tank" : (activeClass === "rogue" ? "Assassination Double Daggers" : "Feral Cat / Bear Leveling");
+    specBadgeEl.textContent = activeClass === "warlock" ? "Affliction Drain Tank" : (activeClass === "rogue" ? "Combat Swords (Duo Cleave)" : "Feral Cat / Bear Leveling");
     specBadgeEl.style.color = activeClass === "warlock" ? "#c084fc" : (activeClass === "rogue" ? "#fbbf24" : "#ff7d0a");
     specBadgeEl.style.borderColor = activeClass === "warlock" ? "#c084fc" : (activeClass === "rogue" ? "#fbbf24" : "#ff7d0a");
   }
@@ -1075,25 +1075,25 @@ function getUpgradeCatalog(cls) {
   }
   if (cls === "rogue") {
     return [
-      { lvl: 1, name: "Worn Dagger / Starter Leather", slot: "Main Hand", cat: "weapon", srcType: "quest", source: "Coldridge Valley Quests", stats: "3.9 DPS Dagger", why: "Immediate starter dagger from Anvilmar quests." },
+      { lvl: 1, name: "Bent Shortsword / Worn Dagger", slot: "Main Hand", cat: "weapon", srcType: "quest", source: "Coldridge Valley Quests", stats: "3.9+ DPS", why: "Immediate starter weapon from Anvilmar quests." },
       { lvl: 3, name: "Handcrafted Leather Boots & Belt", slot: "Feet / Waist", cat: "acc", srcType: "ah", source: "Leatherworking / AH", stats: "+22 Armor, +1 Agi", why: "Cheap early leather pieces to fill empty slots." },
       { lvl: 5, name: "Light Leather Pants & Tunic", slot: "Chest / Legs", cat: "core", srcType: "ah", source: "Leatherworking / AH", stats: "+38 Armor, +2 Agi", why: "Early Kharanos / Ironforge crafted armor." },
-      { lvl: 7, name: "Keen Dirk / Heavy Vendor Dagger", slot: "Main Hand", cat: "weapon", srcType: "ah", source: "Kharanos / Ironforge Vendor", stats: "7.4 DPS Dagger (1.8-2.0 spd)", why: "Slow, high-damage MH dagger makes Backstab & Ambush hit like a truck!" },
-      { lvl: 10, name: "Dual Wield Off-Hand Dagger", slot: "Off-Hand", cat: "weapon", srcType: "quest", source: "Westfall / Loch Modan Quests", stats: "8.2 DPS Fast Dagger", why: "Train Dual Wield at Level 10 and equip Double Daggers!" },
+      { lvl: 7, name: "Keen Machete / Vendor 1H Sword", slot: "Main Hand", cat: "weapon", srcType: "ah", source: "Kharanos / Ironforge Vendor", stats: "7.5 DPS Slow 1H Sword", why: "Slow, high-damage main hand makes Sinister Strike hit harder!" },
+      { lvl: 10, name: "Westfall / Loch Modan 1H Swords", slot: "Main / Off-Hand", cat: "weapon", srcType: "quest", source: "Westfall / Loch Modan Quests", stats: "8.5+ DPS Swords", why: "Train Dual Wield at Level 10: slow 1H Sword MH + fast Sword/Dagger OH." },
       { lvl: 14, name: "Embossed Leather Gloves & Boots", slot: "Hands / Feet", cat: "acc", srcType: "ah", source: "Leatherworking / AH", stats: "+4 Agility, +3 Stamina", why: "Great 'of the Monkey' / 'of the Tiger' Agility leather." },
-      { lvl: 17, name: "Shadowfang / Stiletto of the Tiger", slot: "Main Hand", cat: "weapon", srcType: "ah", source: "World Drop / Auction House", stats: "15.5+ DPS Dagger, +Agi/+Crit", why: "Strong Level 17-18 AH dagger while prepping for SFK & Deadmines." },
-      { lvl: 18, name: "Assassin's Blade & Meteor Shard", slot: "Main / Off-Hand", cat: "weapon", srcType: "quest", source: "Shadowfang Keep / Auction House", stats: "16.3-16.8 DPS Rare Daggers", why: "Premier Double-Dagger combo for Ambush + Instant Poison!" },
+      { lvl: 17, name: "Thief's Blade", slot: "Off-Hand", cat: "weapon", srcType: "quest", source: "Mr. Smite (The Deadmines)", stats: "14.4 DPS, Speed 1.70, +4 Agi", why: "Fast 1.70 speed Deadmines off-hand sword!" },
+      { lvl: 18, name: "Protector's Sword", slot: "Main Hand", cat: "weapon", srcType: "quest", source: "Silverwing Sentinels (WSG)", stats: "15.0 DPS, Speed 2.70, +4 Str, +2 Stam", why: "Strong slow Alliance PvP sword if you run WSG." },
+      { lvl: 19, name: "Cruel Barb", slot: "Main Hand", cat: "weapon", srcType: "quest", source: "Edwin VanCleef (The Deadmines)", stats: "15.5 DPS, Speed 2.80, +12 AP", why: "#1 early MH sword! Slow 2.80 speed crushes with Sinister Strike & Riposte." },
       { lvl: 19, name: "Feet of the Lynx", slot: "Feet", cat: "acc", srcType: "ah", source: "World Drop / Auction House", stats: "63 Armor, +8 Agi, +3 Str", why: "Best physical boots in early game." },
-      { lvl: 19, name: "Blackened Defias Armor", slot: "Chest", cat: "core", srcType: "quest", source: "Edwin VanCleef (Deadmines)", stats: "92 Armor, +11 Stam, +4 Str, +3 Agi", why: "BiS Level 19 Rogue chestpiece." },
-      { lvl: 25, name: "Triprunner Dungarees", slot: "Legs", cat: "core", srcType: "quest", source: "Rig Wars (Gnomeregan Quest)", stats: "+18 Agility, +6 Stamina", why: "Massive agility pants upgrade!" },
-      { lvl: 28, name: "Toxic Revenger", slot: "Off-Hand", cat: "weapon", srcType: "quest", source: "Gnomeregan (Viscous Fallout)", stats: "21.6 DPS, 1.60 Spd, Poison Proc", why: "Fast Gnomeregan dagger for Double-Dagger poison synergy." },
-      { lvl: 33, name: "Torturing Poker", slot: "Main Hand", cat: "weapon", srcType: "quest", source: "Scarlet Monastery (Graveyard)", stats: "22.8 DPS, +16 Attack Power", why: "Reliable SM dagger upgrade." },
-      { lvl: 38, name: "Coldrage Dagger", slot: "Off-Hand", cat: "weapon", srcType: "quest", source: "Razorfen Downs (Amnennar)", stats: "29.0 DPS, 1.50 Spd, Frost Proc", why: "Fast RFD off-hand dagger." },
-      { lvl: 40, name: "Gut Ripper", slot: "Main Hand", cat: "weapon", srcType: "ah", source: "World Drop / Auction House", stats: "30.8 DPS, 1.80 Spd, Bleed Proc", why: "Hard-hitting MH dagger for Cold Blood + Seal Fate!" },
-      { lvl: 45, name: "Julie's Dagger", slot: "Off-Hand", cat: "weapon", srcType: "ah", source: "World Drop / Auction House", stats: "38.2 DPS, 1.30 Spd, Haste Proc", why: "Ultra-fast 1.30 speed off-hand for Improved Poisons!" },
-      { lvl: 52, name: "Barman Shanker", slot: "Main Hand", cat: "weapon", srcType: "quest", source: "Plugger Spazzring (BRD)", stats: "41.5 DPS, 2.00 Spd, Bleed Proc", why: "#1 pre-raid slow MH dagger for massive Backstab & Ambush crits!" },
-      { lvl: 57, name: "Distracting Dagger / Bonescraper", slot: "Off-Hand", cat: "weapon", srcType: "quest", source: "DM West / Stratholme", stats: "40.0 DPS, 1.30-1.40 Spd, +6 Dag / +30 AP", why: "BiS pre-raid fast off-hand dagger!" },
-      { lvl: 58, name: "Heartseeker", slot: "Main Hand", cat: "weapon", srcType: "ah", source: "Blacksmithing (300) / AH", stats: "42.3 DPS, +4 Str, +1% Crit", why: "High-crit Seal Fate dagger." },
+      { lvl: 19, name: "Blackened Defias Armor", slot: "Chest", cat: "core", srcType: "quest", source: "Edwin VanCleef (The Deadmines)", stats: "92 Armor, +11 Stam, +4 Str, +3 Agi", why: "BiS Level 19 Rogue chestpiece." },
+      { lvl: 25, name: "Triprunner Dungarees", slot: "Legs", cat: "core", srcType: "quest", source: "Rig Wars (Gnomeregan Quest)", stats: "+18 Agility, +6 Stamina, +3 Str", why: "Massive agility pants upgrade!" },
+      { lvl: 34, name: "Sword of Serenity", slot: "Main Hand", cat: "weapon", srcType: "quest", source: "In the Name of the Light (Alliance SM)", stats: "30.0 DPS, Speed 2.20, +9 Stam, +4 Spi", why: "Guaranteed Alliance Scarlet Monastery quest sword!" },
+      { lvl: 36, name: "Vanquisher's Sword", slot: "Main / Off-Hand", cat: "weapon", srcType: "quest", source: "Bring the End (Alliance RFD)", stats: "30.0 DPS, Speed 2.20, +28 AP", why: "Guaranteed RFD quest sword! Dual wield with Sword of Serenity!" },
+      { lvl: 45, name: "Thrash Blade", slot: "Main Hand", cat: "weapon", srcType: "quest", source: "Corruption of Earth and Seed (Maraudon)", stats: "35.2 DPS, Speed 2.70, Extra Attack Proc", why: "#1 leveling MH sword in Classic — procs Hack and Slash extra swings!" },
+      { lvl: 50, name: "Hanzo Sword", slot: "Off-Hand", cat: "weapon", srcType: "ah", source: "World Drop / Auction House", stats: "36.3 DPS, Speed 1.50, 75 Dmg Proc", why: "Ultra-fast 1.50 speed OH sword for Instant Poison & Shank!" },
+      { lvl: 51, name: "Krol Blade", slot: "Main Hand", cat: "weapon", srcType: "ah", source: "World Drop / Auction House", stats: "40.9 DPS, Speed 2.80, +7 Str, +5 Stam, +1% Crit", why: "Epic AH Main-Hand sword upgrade!" },
+      { lvl: 58, name: "Mirah's Song", slot: "Off-Hand", cat: "weapon", srcType: "quest", source: "Kirtonos the Herald (Scholomance)", stats: "40.0 DPS, Speed 1.80, +9 Str, +9 Agi", why: "Guaranteed Pre-Raid BiS off-hand sword!" },
+      { lvl: 58, name: "Dal'Rend's Sacred Charge", slot: "Main Hand", cat: "weapon", srcType: "quest", source: "Warchief Rend Blackhand (UBRS)", stats: "41.4 DPS, Speed 2.80, +4 Str, +1% Crit", why: "Pre-Raid BiS Main-Hand (+50 AP set bonus with Tribal Guardian)!" },
       { lvl: 60, name: "Devilsaur Gauntlets & Leggings", slot: "Hands / Legs", cat: "core", srcType: "ah", source: "Leatherworking (290-300) / AH", stats: "+74 AP, +2% Crit, 2pc: +2% Hit", why: "Mandatory pre-raid Rogue BiS armor set!" }
     ];
   }
@@ -1251,16 +1251,16 @@ function renderRotations() {
   } else if (activeClass === "rogue") {
     container.innerHTML = `
       <div class="guide-card">
-        <h3>🗡️ Master WoW Forever Assassination Double-Dagger Rotation (Level 10–60)</h3>
-        <p style="color: var(--text-muted); margin-bottom: 12px;">High-crit stealth openers, double-dagger poison procs, Shank energy weave, and Cold Blood finishers:</p>
+        <h3>🗡️ Master WoW Forever Duo Combat Rotation (Level 10–60)</h3>
+        <p style="color: var(--text-muted); margin-bottom: 12px;">Built for Partner Leveling — 2-target Blade Flurry cleave, 40-Energy Sinister Strike, Shank weave, and Hack and Slash Swords:</p>
         <ol style="padding-left: 20px; line-height: 1.8;">
-          <li><strong>Poisons &amp; Stones:</strong> ALWAYS coat BOTH daggers with Instant Poison / Deadly Poison (stacks with sharpening stones in WoW Forever!).</li>
-          <li><strong>Stealth Opener:</strong> Open from behind with <strong>Ambush</strong> (or <strong>Backstab</strong> early on) — fueled by <em>Remorseless Attacks</em> (+40% crit) &amp; <em>Seal Fate</em>!</li>
-          <li><strong>Slice and Dice:</strong> Keep Slice and Dice active 100% of the time so your fast off-hand dagger triggers nonstop poison procs!</li>
-          <li><strong>Gouge &rarr; Backstab:</strong> Use <strong>Gouge</strong> (5.5s with <em>Improved Gouge</em>), step behind the mob, and land a massive <strong>Backstab</strong> (+30% crit damage from <em>Lethality</em>!).</li>
-          <li><strong>Shank (Level 24+):</strong> Weave <strong>Shank</strong> on cooldown with your fast off-hand dagger for bonus energy and poison procs!</li>
-          <li><strong>Cold Blood + Finisher:</strong> Spend 5 Combo Points on <strong>Eviscerate</strong> (refunds 25 energy with <em>Relentless Strikes</em>; pair with <strong>Cold Blood</strong> for a 100% crit!).</li>
-          <li><strong>Face-to-Face Backup:</strong> When unable to get behind a mob, use 40-Energy <strong>Sinister Strike</strong> (<em>Efficient Strikes 2/2</em>).</li>
+          <li><strong>Poisons &amp; Stones:</strong> ALWAYS keep Instant Poison on BOTH swords (stacks with sharpening stones in WoW Forever!).</li>
+          <li><strong>Opener:</strong> Open with 40-Energy <strong>Sinister Strike</strong> (<em>Efficient Strikes 2/2</em>) or <strong>Cheap Shot</strong> on elites.</li>
+          <li><strong>Slice and Dice:</strong> Spend 1-2 Combo Points on <strong>Slice and Dice</strong> (+20% to +30% attack speed). KEEP IT UP 100%!</li>
+          <li><strong>Shank (Level 24+):</strong> Weave <strong>Shank</strong> on cooldown for off-hand energy generation and extra Instant Poison procs!</li>
+          <li><strong>Riposte on Parry (Level 20+):</strong> Whenever you parry, press <strong>Riposte</strong> immediately (10 energy, 150% weapon dmg + 6s disarm!).</li>
+          <li><strong>Finisher:</strong> Spend 4-5 Combo Points on <strong>Eviscerate</strong> (unused Combo Points stick across target swaps in WoW Forever!).</li>
+          <li><strong>Duo Multi-Pulls:</strong> Have your partner pull 2–3 mobs together and pop <strong>Blade Flurry</strong> (Lvl 30) + <strong>Adrenaline Rush</strong> (Lvl 40) with <em>Hack and Slash</em> Swords!</li>
         </ol>
       </div>
     `;
@@ -1298,13 +1298,13 @@ function renderRotations() {
     } else if (activeClass === "rogue") {
       statMechEl.innerHTML = `
         <div style="background: rgba(245, 158, 11, 0.08); padding: 18px; border-radius: var(--radius-md); border: 1px solid rgba(245, 158, 11, 0.3);">
-          <h4 style="color: #fbbf24; font-size: 1.1rem; margin-bottom: 10px;">🗡️ Assassination Double-Dagger Stat Priority &amp; Mechanics</h4>
+          <h4 style="color: #fbbf24; font-size: 1.1rem; margin-bottom: 10px;">🗡️ Duo Combat Swords Stat Priority &amp; Weapon Speeds</h4>
           <p style="font-size: 0.88rem; color: #cbd5e1; line-height: 1.7;">
-            <strong>1. Agility &amp; Critical Strike:</strong> Agility gives Attack Power, Crit %, Armor, and Dodge. Crit fuels <em>Seal Fate</em> (bonus Combo Points) and <em>Lethality</em> (+30% Backstab/SS crit damage)!<br>
-            <strong>2. Hit % &amp; Attack Power:</strong> Keep +Hit gear (Precision + Devilsaur 2pc) to land white hits and poison procs.<br>
-            <strong>3. Double Dagger Speeds &amp; WoW Forever Mechanics:</strong><br>
-            • <strong>Main Hand: SLOW Dagger (1.8 – 2.0 speed):</strong> <em>Ambush</em> &amp; <em>Backstab</em> scale off top-end weapon damage (e.g., Assassin's Blade, Gut Ripper, Barman Shanker)!<br>
-            • <strong>Off-Hand: FAST Dagger (1.3 – 1.6 speed):</strong> Maximizes Instant/Deadly Poison (<em>Improved Poisons</em>) &amp; <em>Shank</em> procs!
+            <strong>1. Agility &amp; Hit %:</strong> 1 Agility = 1 Attack Power, +Armor, +Dodge, and Melee Crit. <em>Precision (5/5)</em> + +Hit gear eliminates dual-wield misses.<br>
+            <strong>2. Attack Power, Strength &amp; Stamina:</strong> 1 Strength = 1 AP; Stamina keeps you healthy on 2–3 mob Blade Flurry pulls.<br>
+            <strong>3. Sword Speeds &amp; WoW Forever Mechanics:</strong><br>
+            • <strong>Main Hand: SLOW Sword (2.2 – 2.8 speed):</strong> <em>Sinister Strike</em> &amp; <em>Riposte</em> scale off top-end weapon damage (Cruel Barb &rarr; Sword of Serenity / Vanquisher's &rarr; Thrash Blade &rarr; Dal'Rend's)!<br>
+            • <strong>Off-Hand: FAST Sword (1.5 – 1.8 speed):</strong> Maximizes Instant Poison &amp; <em>Shank</em> procs (Thief's Blade &rarr; Vanquisher's &rarr; Hanzo Sword &rarr; Mirah's Song)!
           </p>
         </div>
       `;
@@ -2009,7 +2009,7 @@ function handleDirectLevelSync() {
       level: lvl,
       class: activeClass === "warlock" ? "Warlock" : (activeClass === "rogue" ? "Rogue" : "Druid"),
       race: activeClass === "druid" ? "Alliance Skyborne" : (activeClass === "rogue" ? "Alliance Gnome" : "Alliance Human"),
-      spec: activeClass === "warlock" ? "Affliction Drain Tank / Wand Spec" : (activeClass === "rogue" ? "Assassination Double Daggers" : "Feral Cat / Bear Leveling"),
+      spec: activeClass === "warlock" ? "Affliction Drain Tank / Wand Spec" : (activeClass === "rogue" ? "Combat Swords (Duo Cleave)" : "Feral Cat / Bear Leveling"),
       liveGear: {},
       professions: {}
     };

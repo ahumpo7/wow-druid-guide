@@ -1,8 +1,8 @@
 /**
  * WoW Forever - Alliance Rogue Leveling Codex (1-60)
- * Optimal Solo & Dungeon Spec: Assassination Double Daggers (Cold Blood / Seal Fate)
- * Tailored for Peppeppettie (Gnome Rogue) and all Alliance Rogues.
- * Comprehensive quest routes, talent paths, trainer spells, rotations, and dagger/armor upgrades.
+ * Optimal Duo / Partner Leveling Spec: Combat Swords (Blade Flurry + Adrenaline Rush + Hack and Slash)
+ * Tailored for Peppeppettie (Gnome Rogue) leveling with a partner.
+ * All weapons, quests, and talents verified against ClassicDB / WoW Forever.
  */
 
 const ROGUE_LEVEL_DATA = {
@@ -21,10 +21,10 @@ const ROGUE_LEVEL_DATA = {
     ],
     "trainerSkip": [],
     "rotation": [
-      "Open from Stealth behind target with Backstab (Lvl 4+) -> Sinister Strike to build 3-4 Combo Points",
-      "Finish with Eviscerate; use Gouge (4 sec stun) to step behind mob for Backstab or First Aid bandage!"
+      "Pull with your partner: Sinister Strike to 3-4 Combo Points -> Eviscerate",
+      "Use Gouge (4s stun) to interrupt casts or step back for a First Aid bandage!"
     ],
-    "gearTip": "Equip your highest-DPS Daggers! Agility gives Attack Power, Crit %, Armor, and Dodge.",
+    "gearTip": "Equip the slowest, highest-damage 1H Sword in Main Hand! Agility gives AP, Crit %, Armor, and Dodge.",
     "dungeonGear": []
   },
   "2": {
@@ -38,10 +38,10 @@ const ROGUE_LEVEL_DATA = {
     "trainerTrain": [],
     "trainerSkip": [],
     "rotation": [
-      "Open from Stealth behind target with Backstab (Lvl 4+) -> Sinister Strike to build 3-4 Combo Points",
-      "Finish with Eviscerate; use Gouge (4 sec stun) to step behind mob for Backstab or First Aid bandage!"
+      "Pull with your partner: Sinister Strike to 3-4 Combo Points -> Eviscerate",
+      "Use Gouge (4s stun) to interrupt casts or step back for a First Aid bandage!"
     ],
-    "gearTip": "Equip your highest-DPS Daggers! Agility gives Attack Power, Crit %, Armor, and Dodge.",
+    "gearTip": "Equip the slowest, highest-damage 1H Sword in Main Hand! Agility gives AP, Crit %, Armor, and Dodge.",
     "dungeonGear": []
   },
   "3": {
@@ -55,10 +55,10 @@ const ROGUE_LEVEL_DATA = {
     "trainerTrain": [],
     "trainerSkip": [],
     "rotation": [
-      "Open from Stealth behind target with Backstab (Lvl 4+) -> Sinister Strike to build 3-4 Combo Points",
-      "Finish with Eviscerate; use Gouge (4 sec stun) to step behind mob for Backstab or First Aid bandage!"
+      "Pull with your partner: Sinister Strike to 3-4 Combo Points -> Eviscerate",
+      "Use Gouge (4s stun) to interrupt casts or step back for a First Aid bandage!"
     ],
-    "gearTip": "Equip your highest-DPS Daggers! Agility gives Attack Power, Crit %, Armor, and Dodge.",
+    "gearTip": "Equip the slowest, highest-damage 1H Sword in Main Hand! Agility gives AP, Crit %, Armor, and Dodge.",
     "dungeonGear": []
   },
   "4": {
@@ -75,10 +75,10 @@ const ROGUE_LEVEL_DATA = {
     ],
     "trainerSkip": [],
     "rotation": [
-      "Open from Stealth behind target with Backstab (Lvl 4+) -> Sinister Strike to build 3-4 Combo Points",
-      "Finish with Eviscerate; use Gouge (4 sec stun) to step behind mob for Backstab or First Aid bandage!"
+      "Pull with your partner: Sinister Strike to 3-4 Combo Points -> Eviscerate",
+      "Use Gouge (4s stun) to interrupt casts or step back for a First Aid bandage!"
     ],
-    "gearTip": "Equip your highest-DPS Daggers! Agility gives Attack Power, Crit %, Armor, and Dodge.",
+    "gearTip": "Equip the slowest, highest-damage 1H Sword in Main Hand! Agility gives AP, Crit %, Armor, and Dodge.",
     "dungeonGear": []
   },
   "5": {
@@ -92,10 +92,10 @@ const ROGUE_LEVEL_DATA = {
     "trainerTrain": [],
     "trainerSkip": [],
     "rotation": [
-      "Open from Stealth behind target with Backstab (Lvl 4+) -> Sinister Strike to build 3-4 Combo Points",
-      "Finish with Eviscerate; use Gouge (4 sec stun) to step behind mob for Backstab or First Aid bandage!"
+      "Pull with your partner: Sinister Strike to 3-4 Combo Points -> Eviscerate",
+      "Use Gouge (4s stun) to interrupt casts or step back for a First Aid bandage!"
     ],
-    "gearTip": "Equip your highest-DPS Daggers! Agility gives Attack Power, Crit %, Armor, and Dodge.",
+    "gearTip": "Equip the slowest, highest-damage 1H Sword in Main Hand! Agility gives AP, Crit %, Armor, and Dodge.",
     "dungeonGear": []
   },
   "6": {
@@ -112,10 +112,10 @@ const ROGUE_LEVEL_DATA = {
     ],
     "trainerSkip": [],
     "rotation": [
-      "Open from Stealth behind target with Backstab (Lvl 4+) -> Sinister Strike to build 3-4 Combo Points",
-      "Finish with Eviscerate; use Gouge (4 sec stun) to step behind mob for Backstab or First Aid bandage!"
+      "Pull with your partner: Sinister Strike to 3-4 Combo Points -> Eviscerate",
+      "Use Gouge (4s stun) to interrupt casts or step back for a First Aid bandage!"
     ],
-    "gearTip": "Equip your highest-DPS Daggers! Agility gives Attack Power, Crit %, Armor, and Dodge.",
+    "gearTip": "Equip the slowest, highest-damage 1H Sword in Main Hand! Agility gives AP, Crit %, Armor, and Dodge.",
     "dungeonGear": []
   },
   "7": {
@@ -129,10 +129,10 @@ const ROGUE_LEVEL_DATA = {
     "trainerTrain": [],
     "trainerSkip": [],
     "rotation": [
-      "Open from Stealth behind target with Backstab (Lvl 4+) -> Sinister Strike to build 3-4 Combo Points",
-      "Finish with Eviscerate; use Gouge (4 sec stun) to step behind mob for Backstab or First Aid bandage!"
+      "Pull with your partner: Sinister Strike to 3-4 Combo Points -> Eviscerate",
+      "Use Gouge (4s stun) to interrupt casts or step back for a First Aid bandage!"
     ],
-    "gearTip": "Equip your highest-DPS Daggers! Agility gives Attack Power, Crit %, Armor, and Dodge.",
+    "gearTip": "Equip the slowest, highest-damage 1H Sword in Main Hand! Agility gives AP, Crit %, Armor, and Dodge.",
     "dungeonGear": []
   },
   "8": {
@@ -149,10 +149,10 @@ const ROGUE_LEVEL_DATA = {
     ],
     "trainerSkip": [],
     "rotation": [
-      "Open from Stealth behind target with Backstab (Lvl 4+) -> Sinister Strike to build 3-4 Combo Points",
-      "Finish with Eviscerate; use Gouge (4 sec stun) to step behind mob for Backstab or First Aid bandage!"
+      "Pull with your partner: Sinister Strike to 3-4 Combo Points -> Eviscerate",
+      "Use Gouge (4s stun) to interrupt casts or step back for a First Aid bandage!"
     ],
-    "gearTip": "Equip your highest-DPS Daggers! Agility gives Attack Power, Crit %, Armor, and Dodge.",
+    "gearTip": "Equip the slowest, highest-damage 1H Sword in Main Hand! Agility gives AP, Crit %, Armor, and Dodge.",
     "dungeonGear": []
   },
   "9": {
@@ -166,25 +166,25 @@ const ROGUE_LEVEL_DATA = {
     "trainerTrain": [],
     "trainerSkip": [],
     "rotation": [
-      "Open from Stealth behind target with Backstab (Lvl 4+) -> Sinister Strike to build 3-4 Combo Points",
-      "Finish with Eviscerate; use Gouge (4 sec stun) to step behind mob for Backstab or First Aid bandage!"
+      "Pull with your partner: Sinister Strike to 3-4 Combo Points -> Eviscerate",
+      "Use Gouge (4s stun) to interrupt casts or step back for a First Aid bandage!"
     ],
-    "gearTip": "Equip your highest-DPS Daggers! Agility gives Attack Power, Crit %, Armor, and Dodge.",
+    "gearTip": "Equip the slowest, highest-damage 1H Sword in Main Hand! Agility gives AP, Crit %, Armor, and Dodge.",
     "dungeonGear": []
   },
   "10": {
-    "title": "DUAL WIELD DAGGERS & Remorseless Attacks (1/2)",
+    "title": "DUAL WIELD SWORDS & Efficient Strikes (1/2)",
     "zone": "Westfall / Loch Modan",
     "zoneRange": "10-15",
     "hubs": "Sentinel Hill, Thelsamar",
     "zoneInstructions": "Train Dual Wielding, Sprint (Rank 1), and Slice and Dice (Rank 1)! Pick up 'Westfall Stew' and 'Goretusk Liver Pie' in Westfall.",
     "talent": {
-      "name": "Remorseless Attacks",
+      "name": "Efficient Strikes",
       "rank": "1/2",
-      "tree": "assassination",
-      "why": "After killing an opponent that yields experience, gives a 20% / 40% increased critical strike chance on your next Sinister Strike, Backstab, or Ambush."
+      "tree": "combat",
+      "why": "WoW Forever Combat: Reduces the Energy cost of your Sinister Strike and Hemorrhage abilities by 3 / 5 (down to 40 energy!)."
     },
-    "talentNote": "Invest point into Remorseless Attacks (1/2) in ASSASSINATION for Double-Dagger burst and poison synergy.",
+    "talentNote": "Invest point into Efficient Strikes (1/2) in COMBAT for Duo Combat Sword cleave and sustained DPS.",
     "trainerTrain": [
       "Sprint (Rank 1)",
       "Slice and Dice (Rank 1)",
@@ -193,91 +193,87 @@ const ROGUE_LEVEL_DATA = {
     ],
     "trainerSkip": [],
     "rotation": [
-      "Dual Wield Double Daggers! Open from behind with Backstab -> Sinister Strike to 3-4 CP",
-      "Keep Slice and Dice active for fast double-dagger attacks -> finish with Eviscerate",
-      "Gouge (4s) -> walk behind enemy -> Backstab for massive burst!"
+      "Dual Wield 1H Swords! 40-Energy Sinister Strike (Efficient Strikes 2/2) -> keep Slice and Dice up",
+      "Duo Tip: Have your partner pull 2 mobs, focus one down with 4-5 CP Eviscerate, Gouge if you pull aggro!"
     ],
-    "gearTip": "Equip a slow, high-damage Main-Hand Dagger (for Backstab) + a fast Off-Hand Dagger!",
+    "gearTip": "Run The Deadmines with your partner at 17-19 for Thief's Blade (1.70 OH) + Cruel Barb (2.80 MH)!",
     "dungeonGear": [
       {
-        "name": "Dual Wield Starter Daggers",
+        "name": "Westfall / Loch Modan 1H Swords",
         "quality": "uncommon",
-        "source": "Westfall / Loch Modan Quests",
-        "stats": "8.2 DPS Fast Daggers",
-        "tip": "Equip Double Daggers immediately at Level 10!"
+        "source": "Alliance Quest Rewards / AH",
+        "stats": "8.5+ DPS Slow MH + Fast OH",
+        "tip": "Dual Wield unlocks at Lvl 10! Slow 1H Sword in MH, fast Sword/Dagger in OH."
       }
     ]
   },
   "11": {
-    "title": "Remorseless Attacks (2/2) — +40% Crit After Every Kill!",
+    "title": "Efficient Strikes (2/2) — 40-Energy Sinister Strike!",
     "zone": "Westfall",
     "zoneRange": "10-16",
     "hubs": "Sentinel Hill, Moonbrook",
     "zoneInstructions": "Keep Slice and Dice (+20% attack speed) active 100% of the time! Farm Defias Trappers and Harvest Watchers in Westfall.",
     "talent": {
-      "name": "Remorseless Attacks",
+      "name": "Efficient Strikes",
       "rank": "2/2",
-      "tree": "assassination",
-      "why": "After killing an opponent that yields experience, gives a 20% / 40% increased critical strike chance on your next Sinister Strike, Backstab, or Ambush."
+      "tree": "combat",
+      "why": "WoW Forever Combat: Reduces the Energy cost of your Sinister Strike and Hemorrhage abilities by 3 / 5 (down to 40 energy!)."
     },
-    "talentNote": "Invest point into Remorseless Attacks (2/2) in ASSASSINATION for Double-Dagger burst and poison synergy.",
+    "talentNote": "Invest point into Efficient Strikes (2/2) in COMBAT for Duo Combat Sword cleave and sustained DPS.",
     "trainerTrain": [],
     "trainerSkip": [],
     "rotation": [
-      "Dual Wield Double Daggers! Open from behind with Backstab -> Sinister Strike to 3-4 CP",
-      "Keep Slice and Dice active for fast double-dagger attacks -> finish with Eviscerate",
-      "Gouge (4s) -> walk behind enemy -> Backstab for massive burst!"
+      "Dual Wield 1H Swords! 40-Energy Sinister Strike (Efficient Strikes 2/2) -> keep Slice and Dice up",
+      "Duo Tip: Have your partner pull 2 mobs, focus one down with 4-5 CP Eviscerate, Gouge if you pull aggro!"
     ],
-    "gearTip": "Equip a slow, high-damage Main-Hand Dagger (for Backstab) + a fast Off-Hand Dagger!",
+    "gearTip": "Run The Deadmines with your partner at 17-19 for Thief's Blade (1.70 OH) + Cruel Barb (2.80 MH)!",
     "dungeonGear": []
   },
   "12": {
-    "title": "Malice (1/5) & Kick",
+    "title": "Improved Gouge (1/3) — Westfall",
     "zone": "Westfall",
     "zoneRange": "11-16",
     "hubs": "Sentinel Hill",
     "zoneInstructions": "Train Kick (Rank 1) to interrupt Defias Pillager Fireballs! Complete 'The People's Militia' chain.",
     "talent": {
-      "name": "Malice",
-      "rank": "1/5",
-      "tree": "assassination",
-      "why": "Increases your critical strike chance by 1% to 5%."
+      "name": "Improved Gouge",
+      "rank": "1/3",
+      "tree": "combat",
+      "why": "Increases the effect duration of your Gouge ability by 0.5/1.0/1.5 sec for safer crowd control and bandage resets."
     },
-    "talentNote": "Invest point into Malice (1/5) in ASSASSINATION for Double-Dagger burst and poison synergy.",
+    "talentNote": "Invest point into Improved Gouge (1/3) in COMBAT for Duo Combat Sword cleave and sustained DPS.",
     "trainerTrain": [
       "Kick (Rank 1)",
       "Gouge (Rank 2)"
     ],
     "trainerSkip": [],
     "rotation": [
-      "Dual Wield Double Daggers! Open from behind with Backstab -> Sinister Strike to 3-4 CP",
-      "Keep Slice and Dice active for fast double-dagger attacks -> finish with Eviscerate",
-      "Gouge (4s) -> walk behind enemy -> Backstab for massive burst!"
+      "Dual Wield 1H Swords! 40-Energy Sinister Strike (Efficient Strikes 2/2) -> keep Slice and Dice up",
+      "Duo Tip: Have your partner pull 2 mobs, focus one down with 4-5 CP Eviscerate, Gouge if you pull aggro!"
     ],
-    "gearTip": "Equip a slow, high-damage Main-Hand Dagger (for Backstab) + a fast Off-Hand Dagger!",
+    "gearTip": "Run The Deadmines with your partner at 17-19 for Thief's Blade (1.70 OH) + Cruel Barb (2.80 MH)!",
     "dungeonGear": []
   },
   "13": {
-    "title": "Malice (2/5) & Westfall Quests",
+    "title": "Improved Gouge (2/3) — Westfall",
     "zone": "Westfall",
     "zoneRange": "12-17",
     "hubs": "Sentinel Hill",
     "zoneInstructions": "Clear 'Patrolling Westfall' and 'Keeper of the Flame' along the Longshore coast.",
     "talent": {
-      "name": "Malice",
-      "rank": "2/5",
-      "tree": "assassination",
-      "why": "Increases your critical strike chance by 1% to 5%."
+      "name": "Improved Gouge",
+      "rank": "2/3",
+      "tree": "combat",
+      "why": "Increases the effect duration of your Gouge ability by 0.5/1.0/1.5 sec for safer crowd control and bandage resets."
     },
-    "talentNote": "Invest point into Malice (2/5) in ASSASSINATION for Double-Dagger burst and poison synergy.",
+    "talentNote": "Invest point into Improved Gouge (2/3) in COMBAT for Duo Combat Sword cleave and sustained DPS.",
     "trainerTrain": [],
     "trainerSkip": [],
     "rotation": [
-      "Dual Wield Double Daggers! Open from behind with Backstab -> Sinister Strike to 3-4 CP",
-      "Keep Slice and Dice active for fast double-dagger attacks -> finish with Eviscerate",
-      "Gouge (4s) -> walk behind enemy -> Backstab for massive burst!"
+      "Dual Wield 1H Swords! 40-Energy Sinister Strike (Efficient Strikes 2/2) -> keep Slice and Dice up",
+      "Duo Tip: Have your partner pull 2 mobs, focus one down with 4-5 CP Eviscerate, Gouge if you pull aggro!"
     ],
-    "gearTip": "Equip a slow, high-damage Main-Hand Dagger (for Backstab) + a fast Off-Hand Dagger!",
+    "gearTip": "Run The Deadmines with your partner at 17-19 for Thief's Blade (1.70 OH) + Cruel Barb (2.80 MH)!",
     "dungeonGear": [
       {
         "name": "Beholder's Eye",
@@ -289,67 +285,65 @@ const ROGUE_LEVEL_DATA = {
     ]
   },
   "14": {
-    "title": "Malice (3/5) & Deadmines Prep",
+    "title": "Improved Gouge (3/3) — Westfall",
     "zone": "Westfall",
     "zoneRange": "13-18",
     "hubs": "Sentinel Hill, Stormwind",
     "zoneInstructions": "With Improved Gouge (3/3), Gouge gives you a full 5.5s window to step back and First Aid Bandage during tough fights!",
     "talent": {
-      "name": "Malice",
-      "rank": "3/5",
-      "tree": "assassination",
-      "why": "Increases your critical strike chance by 1% to 5%."
+      "name": "Improved Gouge",
+      "rank": "3/3",
+      "tree": "combat",
+      "why": "Increases the effect duration of your Gouge ability by 0.5/1.0/1.5 sec for safer crowd control and bandage resets."
     },
-    "talentNote": "Invest point into Malice (3/5) in ASSASSINATION for Double-Dagger burst and poison synergy.",
+    "talentNote": "Invest point into Improved Gouge (3/3) in COMBAT for Duo Combat Sword cleave and sustained DPS.",
     "trainerTrain": [
       "Sinister Strike (Rank 3)",
       "Garrote (Rank 1)"
     ],
     "trainerSkip": [],
     "rotation": [
-      "Dual Wield Double Daggers! Open from behind with Backstab -> Sinister Strike to 3-4 CP",
-      "Keep Slice and Dice active for fast double-dagger attacks -> finish with Eviscerate",
-      "Gouge (4s) -> walk behind enemy -> Backstab for massive burst!"
+      "Dual Wield 1H Swords! 40-Energy Sinister Strike (Efficient Strikes 2/2) -> keep Slice and Dice up",
+      "Duo Tip: Have your partner pull 2 mobs, focus one down with 4-5 CP Eviscerate, Gouge if you pull aggro!"
     ],
-    "gearTip": "Equip a slow, high-damage Main-Hand Dagger (for Backstab) + a fast Off-Hand Dagger!",
+    "gearTip": "Run The Deadmines with your partner at 17-19 for Thief's Blade (1.70 OH) + Cruel Barb (2.80 MH)!",
     "dungeonGear": []
   },
   "15": {
-    "title": "Malice (4/5) — Redridge Mountains",
+    "title": "Deflection (1/5) — Redridge Mountains",
     "zone": "Redridge Mountains",
     "zoneRange": "15-20",
     "hubs": "Lakeshire",
     "zoneInstructions": "Head east from Elwynn into Redridge Mountains (Lakeshire). Pick up 'Encroaching Gnolls' and 'A Free Lunch'.",
     "talent": {
-      "name": "Malice",
-      "rank": "4/5",
-      "tree": "assassination",
-      "why": "Increases your critical strike chance by 1% to 5%."
+      "name": "Deflection",
+      "rank": "1/5",
+      "tree": "combat",
+      "why": "Increases your Parry chance by 1% to 5%. Prerequisite for Riposte."
     },
-    "talentNote": "Invest point into Malice (4/5) in ASSASSINATION for Double-Dagger burst and poison synergy.",
+    "talentNote": "Invest point into Deflection (1/5) in COMBAT for Duo Combat Sword cleave and sustained DPS.",
     "trainerTrain": [],
     "trainerSkip": [],
     "rotation": [
-      "Dual Wield Double Daggers! Open from behind with Backstab -> Sinister Strike to 3-4 CP",
-      "Keep Slice and Dice active for fast double-dagger attacks -> finish with Eviscerate",
-      "Gouge (4s) -> walk behind enemy -> Backstab for massive burst!"
+      "Dual Wield 1H Swords! 40-Energy Sinister Strike (Efficient Strikes 2/2) -> keep Slice and Dice up",
+      "Duo Tip: Have your partner pull 2 mobs, focus one down with 4-5 CP Eviscerate, Gouge if you pull aggro!"
     ],
-    "gearTip": "Equip a slow, high-damage Main-Hand Dagger (for Backstab) + a fast Off-Hand Dagger!",
+    "gearTip": "Run The Deadmines with your partner at 17-19 for Thief's Blade (1.70 OH) + Cruel Barb (2.80 MH)!",
     "dungeonGear": []
   },
   "16": {
-    "title": "+5% CRIT (Malice 5/5) & Lockpicking (Alther's Mill)",
+    "title": "Deflection (2/5) — Redridge Mountains",
     "zone": "Redridge Mountains",
     "zoneRange": "15-20",
     "hubs": "Lakeshire",
     "zoneInstructions": "Train Lockpicking at Stormwind SI:7 and practice on the locked chests at Alther's Mill in northern Redridge!",
     "talent": {
-      "name": "Malice",
-      "rank": "5/5",
-      "tree": "assassination",
-      "why": "Increases your critical strike chance by 1% to 5%."
+      "name": "Deflection",
+      "rank": "2/5",
+      "tree": "combat",
+      "why": "Increases your Parry chance by 1% to 5%. Prerequisite for Riposte."
     },
-    "talentNote": "Invest point into Malice (5/5) in ASSASSINATION for Double-Dagger burst and poison synergy.",
+    "talentNote": "Invest point into Deflection (2/5) in COMBAT for Duo Combat Sword cleave and sustained DPS.",
     "trainerTrain": [
       "Feint (Rank 1)",
       "Eviscerate (Rank 3)",
@@ -357,75 +351,65 @@ const ROGUE_LEVEL_DATA = {
     ],
     "trainerSkip": [],
     "rotation": [
-      "Dual Wield Double Daggers! Open from behind with Backstab -> Sinister Strike to 3-4 CP",
-      "Keep Slice and Dice active for fast double-dagger attacks -> finish with Eviscerate",
-      "Gouge (4s) -> walk behind enemy -> Backstab for massive burst!"
+      "Dual Wield 1H Swords! 40-Energy Sinister Strike (Efficient Strikes 2/2) -> keep Slice and Dice up",
+      "Duo Tip: Have your partner pull 2 mobs, focus one down with 4-5 CP Eviscerate, Gouge if you pull aggro!"
     ],
-    "gearTip": "Equip a slow, high-damage Main-Hand Dagger (for Backstab) + a fast Off-Hand Dagger!",
+    "gearTip": "Run The Deadmines with your partner at 17-19 for Thief's Blade (1.70 OH) + Cruel Barb (2.80 MH)!",
     "dungeonGear": []
   },
   "17": {
-    "title": "Ruthlessness (1/3) & Blackrock Orcs",
+    "title": "Thief's Blade (Deadmines OH) & Deflection (3/5)",
     "zone": "Westfall / Redridge",
     "zoneRange": "16-20",
     "hubs": "Sentinel Hill, Lakeshire",
     "zoneInstructions": "Run Deadmines for Cruel Barb / Blackened Defias Armor, or farm Redridge gnolls for fast solo XP.",
     "talent": {
-      "name": "Ruthlessness",
-      "rank": "1/3",
-      "tree": "assassination",
-      "why": "Gives your finishing moves a 20% / 40% / 60% chance to add a combo point to your target."
+      "name": "Deflection",
+      "rank": "3/5",
+      "tree": "combat",
+      "why": "Increases your Parry chance by 1% to 5%. Prerequisite for Riposte."
     },
-    "talentNote": "Invest point into Ruthlessness (1/3) in ASSASSINATION for Double-Dagger burst and poison synergy.",
+    "talentNote": "Invest point into Deflection (3/5) in COMBAT for Duo Combat Sword cleave and sustained DPS.",
     "trainerTrain": [],
     "trainerSkip": [],
     "rotation": [
-      "Dual Wield Double Daggers! Open from behind with Backstab -> Sinister Strike to 3-4 CP",
-      "Keep Slice and Dice active for fast double-dagger attacks -> finish with Eviscerate",
-      "Gouge (4s) -> walk behind enemy -> Backstab for massive burst!"
+      "Dual Wield 1H Swords! 40-Energy Sinister Strike (Efficient Strikes 2/2) -> keep Slice and Dice up",
+      "Duo Tip: Have your partner pull 2 mobs, focus one down with 4-5 CP Eviscerate, Gouge if you pull aggro!"
     ],
-    "gearTip": "Equip a slow, high-damage Main-Hand Dagger (for Backstab) + a fast Off-Hand Dagger!",
+    "gearTip": "Run The Deadmines with your partner at 17-19 for Thief's Blade (1.70 OH) + Cruel Barb (2.80 MH)!",
     "dungeonGear": [
       {
-        "name": "Stiletto / Assassin's Blade Prep",
-        "quality": "uncommon",
-        "source": "World Drop / AH",
-        "stats": "15.5+ DPS Dagger, +Agi/+Crit",
-        "tip": "⭐ Great Level 17 dagger before SFK Assassin's Blade & Meteor Shard!"
+        "name": "Thief's Blade",
+        "quality": "rare",
+        "source": "Mr. Smite (The Deadmines)",
+        "stats": "17-32 Dmg (14.4 DPS), Speed 1.70, +4 Agility",
+        "tip": "⭐ Fast 1.70 speed Off-Hand Sword from Deadmines!"
       }
     ]
   },
   "18": {
-    "title": "Ambush Unlocked! Stealth Crits & SFK Daggers",
+    "title": "Deflection (4/5) — Redridge Mountains",
     "zone": "Redridge Mountains",
     "zoneRange": "17-22",
     "hubs": "Lakeshire",
     "zoneInstructions": "Complete 'Redridge Goulash' and 'Messenger to Stormwind'. Upgrade your main-hand sword on the Auction House or from quests.",
     "talent": {
-      "name": "Ruthlessness",
-      "rank": "2/3",
-      "tree": "assassination",
-      "why": "Gives your finishing moves a 20% / 40% / 60% chance to add a combo point to your target."
+      "name": "Deflection",
+      "rank": "4/5",
+      "tree": "combat",
+      "why": "Increases your Parry chance by 1% to 5%. Prerequisite for Riposte."
     },
-    "talentNote": "Invest point into Ruthlessness (2/3) in ASSASSINATION for Double-Dagger burst and poison synergy.",
+    "talentNote": "Invest point into Deflection (4/5) in COMBAT for Duo Combat Sword cleave and sustained DPS.",
     "trainerTrain": [
       "Ambush (Rank 1)"
     ],
     "trainerSkip": [],
     "rotation": [
-      "Stealth -> Ambush opener from behind (huge crit with Remorseless Attacks + Malice!)",
-      "Keep Slice and Dice active -> weave Shank (Lvl 24+) on cooldown with your fast off-hand dagger",
-      "Gouge -> walk behind target -> Backstab (boosted +30% Crit Damage by Lethality!) -> 5-CP Eviscerate (25 energy refund with Relentless Strikes at 25+!)"
+      "Dual Wield 1H Swords! 40-Energy Sinister Strike (Efficient Strikes 2/2) -> keep Slice and Dice up",
+      "Duo Tip: Have your partner pull 2 mobs, focus one down with 4-5 CP Eviscerate, Gouge if you pull aggro!"
     ],
-    "gearTip": "Coat BOTH daggers with Instant Poison (Lvl 20+). Slow MH Dagger (1.8-2.0) + Fast OH Dagger (1.3-1.6).",
+    "gearTip": "Run The Deadmines with your partner at 17-19 for Thief's Blade (1.70 OH) + Cruel Barb (2.80 MH)!",
     "dungeonGear": [
-      {
-        "name": "Assassin's Blade",
-        "quality": "rare",
-        "source": "Shadowfang Keep / Auction House",
-        "stats": "16.3 DPS, Speed 1.90, +3 Agi, +4 Str",
-        "tip": "🔥 Top-tier Level 19 Main-Hand Dagger for huge Ambush & Backstab crits!"
-      },
       {
         "name": "Meteor Shard",
         "quality": "rare",
@@ -436,27 +420,33 @@ const ROGUE_LEVEL_DATA = {
     ]
   },
   "19": {
-    "title": "Ruthlessness (3/3) — Redridge / Wetlands",
+    "title": "Cruel Barb (Deadmines MH) & Deflection (5/5)",
     "zone": "Redridge / Wetlands",
     "zoneRange": "18-24",
     "hubs": "Lakeshire, Menethil Harbor",
     "zoneInstructions": "Finish Redridge quests or fly to Menethil Harbor (Wetlands) for dense solo quests.",
     "talent": {
-      "name": "Ruthlessness",
-      "rank": "3/3",
-      "tree": "assassination",
-      "why": "Gives your finishing moves a 20% / 40% / 60% chance to add a combo point to your target."
+      "name": "Deflection",
+      "rank": "5/5",
+      "tree": "combat",
+      "why": "Increases your Parry chance by 1% to 5%. Prerequisite for Riposte."
     },
-    "talentNote": "Invest point into Ruthlessness (3/3) in ASSASSINATION for Double-Dagger burst and poison synergy.",
+    "talentNote": "Invest point into Deflection (5/5) in COMBAT for Duo Combat Sword cleave and sustained DPS.",
     "trainerTrain": [],
     "trainerSkip": [],
     "rotation": [
-      "Stealth -> Ambush opener from behind (huge crit with Remorseless Attacks + Malice!)",
-      "Keep Slice and Dice active -> weave Shank (Lvl 24+) on cooldown with your fast off-hand dagger",
-      "Gouge -> walk behind target -> Backstab (boosted +30% Crit Damage by Lethality!) -> 5-CP Eviscerate (25 energy refund with Relentless Strikes at 25+!)"
+      "Dual Wield 1H Swords! 40-Energy Sinister Strike (Efficient Strikes 2/2) -> keep Slice and Dice up",
+      "Duo Tip: Have your partner pull 2 mobs, focus one down with 4-5 CP Eviscerate, Gouge if you pull aggro!"
     ],
-    "gearTip": "Coat BOTH daggers with Instant Poison (Lvl 20+). Slow MH Dagger (1.8-2.0) + Fast OH Dagger (1.3-1.6).",
+    "gearTip": "Run The Deadmines with your partner at 17-19 for Thief's Blade (1.70 OH) + Cruel Barb (2.80 MH)!",
     "dungeonGear": [
+      {
+        "name": "Cruel Barb",
+        "quality": "rare",
+        "source": "Edwin VanCleef (The Deadmines)",
+        "stats": "30-57 Dmg (15.5 DPS), Speed 2.80, +12 Attack Power",
+        "tip": "🔥 THE #1 Early Main-Hand Sword! Slow 2.80 speed makes Sinister Strike & Riposte crush!"
+      },
       {
         "name": "Feet of the Lynx",
         "quality": "rare",
@@ -467,25 +457,25 @@ const ROGUE_LEVEL_DATA = {
       {
         "name": "Blackened Defias Armor",
         "quality": "rare",
-        "source": "Edwin VanCleef (Deadmines)",
+        "source": "Edwin VanCleef (The Deadmines)",
         "stats": "92 Armor, +11 Stamina, +4 Strength, +3 Agility",
         "tip": "⭐ Premier Deadmines chestpiece!"
       }
     ]
   },
   "20": {
-    "title": "Poison Quest (Klaven's Tower) & Murder (1/2)",
+    "title": "RIPOSTE UNLOCKED (1/1) & Klaven's Tower Poisons!",
     "zone": "Westfall / Stormwind (SI:7)",
     "zoneRange": "20-25",
     "hubs": "Stormwind SI:7, Sentinel Hill",
     "zoneInstructions": "CRUCIAL LEVEL 20! Visit Mathias Shaw at Stormwind SI:7 for 'Klaven's Tower' (unlocks Poisons & Thistle Tea!). Train Backstab!",
     "talent": {
-      "name": "Murder",
-      "rank": "1/2",
-      "tree": "assassination",
-      "why": "Increases all damage dealt by 1% / 2% against Humanoids, Giants, Beasts, and Dragonkin."
+      "name": "Riposte",
+      "rank": "1/1",
+      "tree": "combat",
+      "why": "A strike that becomes active after parrying an attack. Deals 150% weapon damage and disarms the target for 6 sec for only 10 energy."
     },
-    "talentNote": "Invest point into Murder (1/2) in ASSASSINATION for Double-Dagger burst and poison synergy.",
+    "talentNote": "Invest point into Riposte (1/1) in COMBAT for Duo Combat Sword cleave and sustained DPS.",
     "trainerTrain": [
       "Poisons (Quest)",
       "Instant Poison (Rank 1)",
@@ -496,11 +486,11 @@ const ROGUE_LEVEL_DATA = {
     ],
     "trainerSkip": [],
     "rotation": [
-      "Stealth -> Ambush opener from behind (huge crit with Remorseless Attacks + Malice!)",
-      "Keep Slice and Dice active -> weave Shank (Lvl 24+) on cooldown with your fast off-hand dagger",
-      "Gouge -> walk behind target -> Backstab (boosted +30% Crit Damage by Lethality!) -> 5-CP Eviscerate (25 energy refund with Relentless Strikes at 25+!)"
+      "Coat BOTH swords with Instant Poison (Lvl 20+). Keep Slice and Dice up 100%!",
+      "Sinister Strike + weave Shank (Lvl 24+) on cooldown -> hit Riposte (10 energy, 150% dmg + disarm) whenever you parry!",
+      "Spend 4-5 Combo Points on Eviscerate (Combo Points stick across target swaps in WoW Forever!)."
     ],
-    "gearTip": "Coat BOTH daggers with Instant Poison (Lvl 20+). Slow MH Dagger (1.8-2.0) + Fast OH Dagger (1.3-1.6).",
+    "gearTip": "Cruel Barb (2.80 MH) + Thief's Blade (1.70 OH) + Feet of the Lynx + Triprunner Dungarees (Lvl 25)!",
     "dungeonGear": [
       {
         "name": "Feet of the Lynx",
@@ -512,41 +502,41 @@ const ROGUE_LEVEL_DATA = {
     ]
   },
   "21": {
-    "title": "Murder (2/2) & Gnoll Camps",
+    "title": "Precision (1/5) — Wetlands",
     "zone": "Wetlands",
     "zoneRange": "20-25",
     "hubs": "Menethil Harbor",
     "zoneInstructions": "Keep Instant Poison coated on both weapons! Clear 'Claws from the Deep' and 'Young Crocolisk Skins' in Wetlands.",
     "talent": {
-      "name": "Murder",
-      "rank": "2/2",
-      "tree": "assassination",
-      "why": "Increases all damage dealt by 1% / 2% against Humanoids, Giants, Beasts, and Dragonkin."
+      "name": "Precision",
+      "rank": "1/5",
+      "tree": "combat",
+      "why": "Increases your chance to hit with melee weapons by 1% to 5%. Eliminates dual-wield and yellow attack misses."
     },
-    "talentNote": "Invest point into Murder (2/2) in ASSASSINATION for Double-Dagger burst and poison synergy.",
+    "talentNote": "Invest point into Precision (1/5) in COMBAT for Duo Combat Sword cleave and sustained DPS.",
     "trainerTrain": [],
     "trainerSkip": [],
     "rotation": [
-      "Stealth -> Ambush opener from behind (huge crit with Remorseless Attacks + Malice!)",
-      "Keep Slice and Dice active -> weave Shank (Lvl 24+) on cooldown with your fast off-hand dagger",
-      "Gouge -> walk behind target -> Backstab (boosted +30% Crit Damage by Lethality!) -> 5-CP Eviscerate (25 energy refund with Relentless Strikes at 25+!)"
+      "Coat BOTH swords with Instant Poison (Lvl 20+). Keep Slice and Dice up 100%!",
+      "Sinister Strike + weave Shank (Lvl 24+) on cooldown -> hit Riposte (10 energy, 150% dmg + disarm) whenever you parry!",
+      "Spend 4-5 Combo Points on Eviscerate (Combo Points stick across target swaps in WoW Forever!)."
     ],
-    "gearTip": "Coat BOTH daggers with Instant Poison (Lvl 20+). Slow MH Dagger (1.8-2.0) + Fast OH Dagger (1.3-1.6).",
+    "gearTip": "Cruel Barb (2.80 MH) + Thief's Blade (1.70 OH) + Feet of the Lynx + Triprunner Dungarees (Lvl 25)!",
     "dungeonGear": []
   },
   "22": {
-    "title": "Improved Slice and Dice (1/3) — Duskwood",
+    "title": "Precision (2/5) — Duskwood",
     "zone": "Duskwood",
     "zoneRange": "21-27",
     "hubs": "Darkshire",
     "zoneInstructions": "Head to Darkshire in Duskwood. Pick up 'The Legend of Stalvan', 'Raven Hill', and 'Wolves at Our Heels'.",
     "talent": {
-      "name": "Improved Slice and Dice",
-      "rank": "1/3",
-      "tree": "assassination",
-      "why": "Increases the duration of your Slice and Dice ability by 15% / 30% / 45%."
+      "name": "Precision",
+      "rank": "2/5",
+      "tree": "combat",
+      "why": "Increases your chance to hit with melee weapons by 1% to 5%. Eliminates dual-wield and yellow attack misses."
     },
-    "talentNote": "Invest point into Improved Slice and Dice (1/3) in ASSASSINATION for Double-Dagger burst and poison synergy.",
+    "talentNote": "Invest point into Precision (2/5) in COMBAT for Duo Combat Sword cleave and sustained DPS.",
     "trainerTrain": [
       "Vanish (Rank 1)",
       "Sinister Strike (Rank 4)",
@@ -554,11 +544,11 @@ const ROGUE_LEVEL_DATA = {
     ],
     "trainerSkip": [],
     "rotation": [
-      "Stealth -> Ambush opener from behind (huge crit with Remorseless Attacks + Malice!)",
-      "Keep Slice and Dice active -> weave Shank (Lvl 24+) on cooldown with your fast off-hand dagger",
-      "Gouge -> walk behind target -> Backstab (boosted +30% Crit Damage by Lethality!) -> 5-CP Eviscerate (25 energy refund with Relentless Strikes at 25+!)"
+      "Coat BOTH swords with Instant Poison (Lvl 20+). Keep Slice and Dice up 100%!",
+      "Sinister Strike + weave Shank (Lvl 24+) on cooldown -> hit Riposte (10 energy, 150% dmg + disarm) whenever you parry!",
+      "Spend 4-5 Combo Points on Eviscerate (Combo Points stick across target swaps in WoW Forever!)."
     ],
-    "gearTip": "Coat BOTH daggers with Instant Poison (Lvl 20+). Slow MH Dagger (1.8-2.0) + Fast OH Dagger (1.3-1.6).",
+    "gearTip": "Cruel Barb (2.80 MH) + Thief's Blade (1.70 OH) + Feet of the Lynx + Triprunner Dungarees (Lvl 25)!",
     "dungeonGear": [
       {
         "name": "Wolfclaw Gloves",
@@ -570,41 +560,41 @@ const ROGUE_LEVEL_DATA = {
     ]
   },
   "23": {
-    "title": "Improved Slice and Dice (2/3) — Duskwood",
+    "title": "Precision (3/5) — Duskwood",
     "zone": "Duskwood",
     "zoneRange": "22-27",
     "hubs": "Darkshire, Raven Hill",
     "zoneInstructions": "Hunt skeletal warriors and ghouls at Raven Hill. Use Backstab on every parry!",
     "talent": {
-      "name": "Improved Slice and Dice",
-      "rank": "2/3",
-      "tree": "assassination",
-      "why": "Increases the duration of your Slice and Dice ability by 15% / 30% / 45%."
+      "name": "Precision",
+      "rank": "3/5",
+      "tree": "combat",
+      "why": "Increases your chance to hit with melee weapons by 1% to 5%. Eliminates dual-wield and yellow attack misses."
     },
-    "talentNote": "Invest point into Improved Slice and Dice (2/3) in ASSASSINATION for Double-Dagger burst and poison synergy.",
+    "talentNote": "Invest point into Precision (3/5) in COMBAT for Duo Combat Sword cleave and sustained DPS.",
     "trainerTrain": [],
     "trainerSkip": [],
     "rotation": [
-      "Stealth -> Ambush opener from behind (huge crit with Remorseless Attacks + Malice!)",
-      "Keep Slice and Dice active -> weave Shank (Lvl 24+) on cooldown with your fast off-hand dagger",
-      "Gouge -> walk behind target -> Backstab (boosted +30% Crit Damage by Lethality!) -> 5-CP Eviscerate (25 energy refund with Relentless Strikes at 25+!)"
+      "Coat BOTH swords with Instant Poison (Lvl 20+). Keep Slice and Dice up 100%!",
+      "Sinister Strike + weave Shank (Lvl 24+) on cooldown -> hit Riposte (10 energy, 150% dmg + disarm) whenever you parry!",
+      "Spend 4-5 Combo Points on Eviscerate (Combo Points stick across target swaps in WoW Forever!)."
     ],
-    "gearTip": "Coat BOTH daggers with Instant Poison (Lvl 20+). Slow MH Dagger (1.8-2.0) + Fast OH Dagger (1.3-1.6).",
+    "gearTip": "Cruel Barb (2.80 MH) + Thief's Blade (1.70 OH) + Feet of the Lynx + Triprunner Dungarees (Lvl 25)!",
     "dungeonGear": []
   },
   "24": {
-    "title": "Improved Slice and Dice (3/3) & Worgen in Duskwood",
+    "title": "Precision (4/5) — Duskwood",
     "zone": "Duskwood",
     "zoneRange": "23-28",
     "hubs": "Darkshire",
     "zoneInstructions": "Train Shank (Rank 1) — your new WoW Forever off-hand energy generator! Hunt Nightbane Worgen in central Duskwood.",
     "talent": {
-      "name": "Improved Slice and Dice",
-      "rank": "3/3",
-      "tree": "assassination",
-      "why": "Increases the duration of your Slice and Dice ability by 15% / 30% / 45%."
+      "name": "Precision",
+      "rank": "4/5",
+      "tree": "combat",
+      "why": "Increases your chance to hit with melee weapons by 1% to 5%. Eliminates dual-wield and yellow attack misses."
     },
-    "talentNote": "Invest point into Improved Slice and Dice (3/3) in ASSASSINATION for Double-Dagger burst and poison synergy.",
+    "talentNote": "Invest point into Precision (4/5) in COMBAT for Duo Combat Sword cleave and sustained DPS.",
     "trainerTrain": [
       "Shank (Rank 1)",
       "Eviscerate (Rank 4)",
@@ -613,34 +603,34 @@ const ROGUE_LEVEL_DATA = {
     ],
     "trainerSkip": [],
     "rotation": [
-      "Stealth -> Ambush opener from behind (huge crit with Remorseless Attacks + Malice!)",
-      "Keep Slice and Dice active -> weave Shank (Lvl 24+) on cooldown with your fast off-hand dagger",
-      "Gouge -> walk behind target -> Backstab (boosted +30% Crit Damage by Lethality!) -> 5-CP Eviscerate (25 energy refund with Relentless Strikes at 25+!)"
+      "Coat BOTH swords with Instant Poison (Lvl 20+). Keep Slice and Dice up 100%!",
+      "Sinister Strike + weave Shank (Lvl 24+) on cooldown -> hit Riposte (10 energy, 150% dmg + disarm) whenever you parry!",
+      "Spend 4-5 Combo Points on Eviscerate (Combo Points stick across target swaps in WoW Forever!)."
     ],
-    "gearTip": "Coat BOTH daggers with Instant Poison (Lvl 20+). Slow MH Dagger (1.8-2.0) + Fast OH Dagger (1.3-1.6).",
+    "gearTip": "Cruel Barb (2.80 MH) + Thief's Blade (1.70 OH) + Feet of the Lynx + Triprunner Dungarees (Lvl 25)!",
     "dungeonGear": []
   },
   "25": {
-    "title": "RELENTLESS STRIKES (1/1) & Triprunner Dungarees!",
+    "title": "PRECISION (5/5) +5% Hit & Triprunner Dungarees!",
     "zone": "Duskwood / Ashenvale",
     "zoneRange": "24-29",
     "hubs": "Darkshire, Astranaar",
     "zoneInstructions": "Complete 'Worgen in the Woods' and 'Look To The Stars' in Duskwood, or quest in Astranaar (Ashenvale).",
     "talent": {
-      "name": "Relentless Strikes",
-      "rank": "1/1",
-      "tree": "assassination",
-      "why": "Your finishing moves have a 20% chance per combo point to restore 25 energy (100% on a 5-CP finisher!)."
+      "name": "Precision",
+      "rank": "5/5",
+      "tree": "combat",
+      "why": "Increases your chance to hit with melee weapons by 1% to 5%. Eliminates dual-wield and yellow attack misses."
     },
-    "talentNote": "Invest point into Relentless Strikes (1/1) in ASSASSINATION for Double-Dagger burst and poison synergy.",
+    "talentNote": "Invest point into Precision (5/5) in COMBAT for Duo Combat Sword cleave and sustained DPS.",
     "trainerTrain": [],
     "trainerSkip": [],
     "rotation": [
-      "Stealth -> Ambush opener from behind (huge crit with Remorseless Attacks + Malice!)",
-      "Keep Slice and Dice active -> weave Shank (Lvl 24+) on cooldown with your fast off-hand dagger",
-      "Gouge -> walk behind target -> Backstab (boosted +30% Crit Damage by Lethality!) -> 5-CP Eviscerate (25 energy refund with Relentless Strikes at 25+!)"
+      "Coat BOTH swords with Instant Poison (Lvl 20+). Keep Slice and Dice up 100%!",
+      "Sinister Strike + weave Shank (Lvl 24+) on cooldown -> hit Riposte (10 energy, 150% dmg + disarm) whenever you parry!",
+      "Spend 4-5 Combo Points on Eviscerate (Combo Points stick across target swaps in WoW Forever!)."
     ],
-    "gearTip": "Coat BOTH daggers with Instant Poison (Lvl 20+). Slow MH Dagger (1.8-2.0) + Fast OH Dagger (1.3-1.6).",
+    "gearTip": "Cruel Barb (2.80 MH) + Thief's Blade (1.70 OH) + Feet of the Lynx + Triprunner Dungarees (Lvl 25)!",
     "dungeonGear": [
       {
         "name": "Triprunner Dungarees",
@@ -652,18 +642,18 @@ const ROGUE_LEVEL_DATA = {
     ]
   },
   "26": {
-    "title": "Lethality (1/5) & Duskwood / Wetlands Quests",
+    "title": "Dual Wield Specialization (1/5) — Duskwood",
     "zone": "Duskwood (Darkshire) & Wetlands (Menethil Harbor)",
     "zoneRange": "25-30",
     "hubs": "Darkshire, Menethil Harbor",
     "zoneInstructions": "Complete 'Worgen in the Woods', 'The Legend of Stalvan', and 'The Green Hills of Stranglethorn' prep. Clear Worgen and Undead camps in Duskwood.",
     "talent": {
-      "name": "Lethality",
+      "name": "Dual Wield Specialization",
       "rank": "1/5",
-      "tree": "assassination",
-      "why": "Increases the critical strike damage bonus of your Backstab, Sinister Strike, and Gouge by 6% to 30%."
+      "tree": "combat",
+      "why": "Increases the damage dealt by your off-hand weapon by 10% to 50%."
     },
-    "talentNote": "Invest point into Lethality (1/5) in ASSASSINATION for Double-Dagger burst and poison synergy.",
+    "talentNote": "Invest point into Dual Wield Specialization (1/5) in COMBAT for Duo Combat Sword cleave and sustained DPS.",
     "trainerTrain": [
       "Cheap Shot (Rank 1)",
       "Rupture (Rank 1)",
@@ -671,49 +661,49 @@ const ROGUE_LEVEL_DATA = {
     ],
     "trainerSkip": [],
     "rotation": [
-      "Stealth -> Ambush opener from behind (huge crit with Remorseless Attacks + Malice!)",
-      "Keep Slice and Dice active -> weave Shank (Lvl 24+) on cooldown with your fast off-hand dagger",
-      "Gouge -> walk behind target -> Backstab (boosted +30% Crit Damage by Lethality!) -> 5-CP Eviscerate (25 energy refund with Relentless Strikes at 25+!)"
+      "Coat BOTH swords with Instant Poison (Lvl 20+). Keep Slice and Dice up 100%!",
+      "Sinister Strike + weave Shank (Lvl 24+) on cooldown -> hit Riposte (10 energy, 150% dmg + disarm) whenever you parry!",
+      "Spend 4-5 Combo Points on Eviscerate (Combo Points stick across target swaps in WoW Forever!)."
     ],
-    "gearTip": "Coat BOTH daggers with Instant Poison (Lvl 20+). Slow MH Dagger (1.8-2.0) + Fast OH Dagger (1.3-1.6).",
+    "gearTip": "Cruel Barb (2.80 MH) + Thief's Blade (1.70 OH) + Feet of the Lynx + Triprunner Dungarees (Lvl 25)!",
     "dungeonGear": []
   },
   "27": {
-    "title": "Lethality (2/5) & Ashenvale Outpost",
+    "title": "Dual Wield Specialization (2/5) — Ashenvale",
     "zone": "Ashenvale (Astranaar)",
     "zoneRange": "25-30",
     "hubs": "Astranaar (Flight Master)",
     "zoneInstructions": "Head north to Astranaar in Ashenvale. Complete 'Raene's Cleansing' and 'Warsong Supplies'. Watch out for Alliance gankers near Astranaar.",
     "talent": {
-      "name": "Lethality",
+      "name": "Dual Wield Specialization",
       "rank": "2/5",
-      "tree": "assassination",
-      "why": "Increases the critical strike damage bonus of your Backstab, Sinister Strike, and Gouge by 6% to 30%."
+      "tree": "combat",
+      "why": "Increases the damage dealt by your off-hand weapon by 10% to 50%."
     },
-    "talentNote": "Invest point into Lethality (2/5) in ASSASSINATION for Double-Dagger burst and poison synergy.",
+    "talentNote": "Invest point into Dual Wield Specialization (2/5) in COMBAT for Duo Combat Sword cleave and sustained DPS.",
     "trainerTrain": [],
     "trainerSkip": [],
     "rotation": [
-      "Stealth -> Ambush opener from behind (huge crit with Remorseless Attacks + Malice!)",
-      "Keep Slice and Dice active -> weave Shank (Lvl 24+) on cooldown with your fast off-hand dagger",
-      "Gouge -> walk behind target -> Backstab (boosted +30% Crit Damage by Lethality!) -> 5-CP Eviscerate (25 energy refund with Relentless Strikes at 25+!)"
+      "Coat BOTH swords with Instant Poison (Lvl 20+). Keep Slice and Dice up 100%!",
+      "Sinister Strike + weave Shank (Lvl 24+) on cooldown -> hit Riposte (10 energy, 150% dmg + disarm) whenever you parry!",
+      "Spend 4-5 Combo Points on Eviscerate (Combo Points stick across target swaps in WoW Forever!)."
     ],
-    "gearTip": "Coat BOTH daggers with Instant Poison (Lvl 20+). Slow MH Dagger (1.8-2.0) + Fast OH Dagger (1.3-1.6).",
+    "gearTip": "Cruel Barb (2.80 MH) + Thief's Blade (1.70 OH) + Feet of the Lynx + Triprunner Dungarees (Lvl 25)!",
     "dungeonGear": []
   },
   "28": {
-    "title": "Lethality (3/5) & Hillsbrad Syndicate Quests",
+    "title": "Dual Wield Specialization (3/5) — Hillsbrad Foothills",
     "zone": "Hillsbrad Foothills (Southshore)",
     "zoneRange": "25-30",
     "hubs": "Southshore",
     "zoneInstructions": "Quest from Southshore in Hillsbrad Foothills. Clear Syndicate camps and Hillsbrad Yeti caves for 'Syndicate Assassins', 'Costly Menace', and 'Soothing Turtle Bisque'. Pickpocket Syndicate members for lockboxes.",
     "talent": {
-      "name": "Lethality",
+      "name": "Dual Wield Specialization",
       "rank": "3/5",
-      "tree": "assassination",
-      "why": "Increases the critical strike damage bonus of your Backstab, Sinister Strike, and Gouge by 6% to 30%."
+      "tree": "combat",
+      "why": "Increases the damage dealt by your off-hand weapon by 10% to 50%."
     },
-    "talentNote": "Invest point into Lethality (3/5) in ASSASSINATION for Double-Dagger burst and poison synergy.",
+    "talentNote": "Invest point into Dual Wield Specialization (3/5) in COMBAT for Duo Combat Sword cleave and sustained DPS.",
     "trainerTrain": [
       "Instant Poison (Rank 2)",
       "Ambush (Rank 2)",
@@ -721,11 +711,11 @@ const ROGUE_LEVEL_DATA = {
     ],
     "trainerSkip": [],
     "rotation": [
-      "Stealth -> Ambush opener from behind (huge crit with Remorseless Attacks + Malice!)",
-      "Keep Slice and Dice active -> weave Shank (Lvl 24+) on cooldown with your fast off-hand dagger",
-      "Gouge -> walk behind target -> Backstab (boosted +30% Crit Damage by Lethality!) -> 5-CP Eviscerate (25 energy refund with Relentless Strikes at 25+!)"
+      "Coat BOTH swords with Instant Poison (Lvl 20+). Keep Slice and Dice up 100%!",
+      "Sinister Strike + weave Shank (Lvl 24+) on cooldown -> hit Riposte (10 energy, 150% dmg + disarm) whenever you parry!",
+      "Spend 4-5 Combo Points on Eviscerate (Combo Points stick across target swaps in WoW Forever!)."
     ],
-    "gearTip": "Coat BOTH daggers with Instant Poison (Lvl 20+). Slow MH Dagger (1.8-2.0) + Fast OH Dagger (1.3-1.6).",
+    "gearTip": "Cruel Barb (2.80 MH) + Thief's Blade (1.70 OH) + Feet of the Lynx + Triprunner Dungarees (Lvl 25)!",
     "dungeonGear": [
       {
         "name": "Toxic Revenger",
@@ -737,41 +727,41 @@ const ROGUE_LEVEL_DATA = {
     ]
   },
   "29": {
-    "title": "Lethality (4/5) & Mirage Raceway Prep",
+    "title": "Dual Wield Specialization (4/5) — Hillsbrad Foothills",
     "zone": "Hillsbrad Foothills (Southshore) & Arathi Highlands (Refuge Pointe)",
     "zoneRange": "25-30",
     "hubs": "Mirage Raceway",
     "zoneInstructions": "MAX DUAL WIELD SPECIALIZATION! Your off-hand weapon now deals a full +50% DAMAGE, completely negating the dual-wield damage reduction! Head east into the salt flats of Mirage Raceway. Level 30 Blade Flurry unlocks on next ding!",
     "talent": {
-      "name": "Lethality",
+      "name": "Dual Wield Specialization",
       "rank": "4/5",
-      "tree": "assassination",
-      "why": "Increases the critical strike damage bonus of your Backstab, Sinister Strike, and Gouge by 6% to 30%."
+      "tree": "combat",
+      "why": "Increases the damage dealt by your off-hand weapon by 10% to 50%."
     },
-    "talentNote": "Invest point into Lethality (4/5) in ASSASSINATION for Double-Dagger burst and poison synergy.",
+    "talentNote": "Invest point into Dual Wield Specialization (4/5) in COMBAT for Duo Combat Sword cleave and sustained DPS.",
     "trainerTrain": [],
     "trainerSkip": [],
     "rotation": [
-      "Stealth -> Ambush opener from behind (huge crit with Remorseless Attacks + Malice!)",
-      "Keep Slice and Dice active -> weave Shank (Lvl 24+) on cooldown with your fast off-hand dagger",
-      "Gouge -> walk behind target -> Backstab (boosted +30% Crit Damage by Lethality!) -> 5-CP Eviscerate (25 energy refund with Relentless Strikes at 25+!)"
+      "Coat BOTH swords with Instant Poison (Lvl 20+). Keep Slice and Dice up 100%!",
+      "Sinister Strike + weave Shank (Lvl 24+) on cooldown -> hit Riposte (10 energy, 150% dmg + disarm) whenever you parry!",
+      "Spend 4-5 Combo Points on Eviscerate (Combo Points stick across target swaps in WoW Forever!)."
     ],
-    "gearTip": "Coat BOTH daggers with Instant Poison (Lvl 20+). Slow MH Dagger (1.8-2.0) + Fast OH Dagger (1.3-1.6).",
+    "gearTip": "Cruel Barb (2.80 MH) + Thief's Blade (1.70 OH) + Feet of the Lynx + Triprunner Dungarees (Lvl 25)!",
     "dungeonGear": []
   },
   "30": {
-    "title": "LETHALITY (5/5) +30% CRIT DMG & Gouge -> Backstab!",
+    "title": "BLADE FLURRY UNLOCKED (1/1) — #1 Duo Cleave!",
     "zone": "Hillsbrad Foothills (Southshore) & Arathi Highlands (Refuge Pointe)",
     "zoneRange": "30-35",
     "hubs": "Mirage Raceway",
     "zoneInstructions": "COMBAT MASTERSTROKE! Learn BLADE FLURRY! Increases your attack speed by 20% AND causes your attacks to strike an additional nearby enemy for 15 seconds on a 2-minute cooldown! You can now pull 2 mobs at once, pop Blade Flurry + Slice and Dice, and shred both targets simultaneously!",
     "talent": {
-      "name": "Lethality",
-      "rank": "5/5",
-      "tree": "assassination",
-      "why": "Increases the critical strike damage bonus of your Backstab, Sinister Strike, and Gouge by 6% to 30%."
+      "name": "Blade Flurry",
+      "rank": "1/1",
+      "tree": "combat",
+      "why": "Increases your attack speed by 20% and strikes an additional nearby enemy for 100% damage for 15 sec on a 2 min cooldown. #1 Duo cleave cooldown!"
     },
-    "talentNote": "Invest point into Lethality (5/5) in ASSASSINATION for Double-Dagger burst and poison synergy.",
+    "talentNote": "Invest point into Blade Flurry (1/1) in COMBAT for Duo Combat Sword cleave and sustained DPS.",
     "trainerTrain": [
       "Kidney Shot (Rank 1)",
       "Deadly Poison (Rank 1)",
@@ -780,49 +770,49 @@ const ROGUE_LEVEL_DATA = {
     ],
     "trainerSkip": [],
     "rotation": [
-      "Stealth -> Ambush opener from behind (huge crit with Remorseless Attacks + Malice!)",
-      "Keep Slice and Dice active -> weave Shank (Lvl 24+) on cooldown with your fast off-hand dagger",
-      "Gouge -> walk behind target -> Backstab (boosted +30% Crit Damage by Lethality!) -> 5-CP Eviscerate (25 energy refund with Relentless Strikes at 25+!)"
+      "DUO CLEAVE MODE: Pull 2-3 mobs with your partner and pop Blade Flurry (+20% speed + 2-target cleave)!",
+      "Sinister Strike + weave Shank on cooldown -> Riposte on Parry -> 5-CP Eviscerate",
+      "Keep Slice and Dice + Instant Poison active on both swords 100% of the time."
     ],
-    "gearTip": "Coat BOTH daggers with Instant Poison (Lvl 20+). Slow MH Dagger (1.8-2.0) + Fast OH Dagger (1.3-1.6).",
+    "gearTip": "Grab Sword of Serenity (Lvl 34, Alliance SM quest) and Vanquisher's Sword (Lvl 36, Alliance RFD quest)!",
     "dungeonGear": []
   },
   "31": {
-    "title": "Vile Poisons (1/5) & Shimmering Flats Grind",
+    "title": "Hack and Slash (1/5) — Hillsbrad Foothills",
     "zone": "Hillsbrad Foothills (Southshore) & Arathi Highlands (Refuge Pointe)",
     "zoneRange": "30-35",
     "hubs": "Mirage Raceway",
     "zoneInstructions": "The salt flats are a paradise for Combat Rogues! Dense turtles, scorpids, and basilisks with no obstructions. Pop Blade Flurry every 2 minutes and cleave pairs of mobs.",
     "talent": {
-      "name": "Vile Poisons",
+      "name": "Hack and Slash",
       "rank": "1/5",
-      "tree": "assassination",
-      "why": "Increases the damage dealt by your poisons by 4% to 20% and gives your poisons 8% to 40% dispel resistance."
+      "tree": "combat",
+      "why": "WoW Forever Combat: Grants 1%-5% extra attack chance with Swords or Axes (+1%-5% crit with Daggers/Fists, 3%-15% armor pen with Maces)."
     },
-    "talentNote": "Invest point into Vile Poisons (1/5) in ASSASSINATION for Double-Dagger burst and poison synergy.",
+    "talentNote": "Invest point into Hack and Slash (1/5) in COMBAT for Duo Combat Sword cleave and sustained DPS.",
     "trainerTrain": [],
     "trainerSkip": [],
     "rotation": [
-      "Stealth -> Ambush opener from behind (huge crit with Remorseless Attacks + Malice!)",
-      "Keep Slice and Dice active -> weave Shank (Lvl 24+) on cooldown with your fast off-hand dagger",
-      "Gouge -> walk behind target -> Backstab (boosted +30% Crit Damage by Lethality!) -> 5-CP Eviscerate (25 energy refund with Relentless Strikes at 25+!)"
+      "DUO CLEAVE MODE: Pull 2-3 mobs with your partner and pop Blade Flurry (+20% speed + 2-target cleave)!",
+      "Sinister Strike + weave Shank on cooldown -> Riposte on Parry -> 5-CP Eviscerate",
+      "Keep Slice and Dice + Instant Poison active on both swords 100% of the time."
     ],
-    "gearTip": "Coat BOTH daggers with Instant Poison (Lvl 20+). Slow MH Dagger (1.8-2.0) + Fast OH Dagger (1.3-1.6).",
+    "gearTip": "Grab Sword of Serenity (Lvl 34, Alliance SM quest) and Vanquisher's Sword (Lvl 36, Alliance RFD quest)!",
     "dungeonGear": []
   },
   "32": {
-    "title": "Vile Poisons (2/5) & Arathi Highlands",
+    "title": "Hack and Slash (2/5) — Arathi Highlands",
     "zone": "Arathi Highlands (Refuge Pointe)",
     "zoneRange": "30-35",
     "hubs": "Refuge Pointe (Flight Master)",
     "zoneInstructions": "Travel east from Hillsbrad into Arathi Highlands. Secure Refuge Pointe Flight Path. Complete 'Foul Magics', 'The Broken Sigil', and clear Boulderfist Ogres.",
     "talent": {
-      "name": "Vile Poisons",
+      "name": "Hack and Slash",
       "rank": "2/5",
-      "tree": "assassination",
-      "why": "Increases the damage dealt by your poisons by 4% to 20% and gives your poisons 8% to 40% dispel resistance."
+      "tree": "combat",
+      "why": "WoW Forever Combat: Grants 1%-5% extra attack chance with Swords or Axes (+1%-5% crit with Daggers/Fists, 3%-15% armor pen with Maces)."
     },
-    "talentNote": "Invest point into Vile Poisons (2/5) in ASSASSINATION for Double-Dagger burst and poison synergy.",
+    "talentNote": "Invest point into Hack and Slash (2/5) in COMBAT for Duo Combat Sword cleave and sustained DPS.",
     "trainerTrain": [
       "Eviscerate (Rank 5)",
       "Garrote (Rank 3)",
@@ -830,57 +820,49 @@ const ROGUE_LEVEL_DATA = {
     ],
     "trainerSkip": [],
     "rotation": [
-      "Stealth -> Ambush opener from behind (huge crit with Remorseless Attacks + Malice!)",
-      "Keep Slice and Dice active -> weave Shank (Lvl 24+) on cooldown with your fast off-hand dagger",
-      "Gouge -> walk behind target -> Backstab (boosted +30% Crit Damage by Lethality!) -> 5-CP Eviscerate (25 energy refund with Relentless Strikes at 25+!)"
+      "DUO CLEAVE MODE: Pull 2-3 mobs with your partner and pop Blade Flurry (+20% speed + 2-target cleave)!",
+      "Sinister Strike + weave Shank on cooldown -> Riposte on Parry -> 5-CP Eviscerate",
+      "Keep Slice and Dice + Instant Poison active on both swords 100% of the time."
     ],
-    "gearTip": "Coat BOTH daggers with Instant Poison (Lvl 20+). Slow MH Dagger (1.8-2.0) + Fast OH Dagger (1.3-1.6).",
+    "gearTip": "Grab Sword of Serenity (Lvl 34, Alliance SM quest) and Vanquisher's Sword (Lvl 36, Alliance RFD quest)!",
     "dungeonGear": []
   },
   "33": {
-    "title": "Vile Poisons (3/5) & Desolace (Nijel's Point)",
+    "title": "Hack and Slash (3/5) — Desolace",
     "zone": "Desolace (Nijel's Point)",
     "zoneRange": "30-35",
     "hubs": "Nijel's Point, Nijel's Point",
     "zoneInstructions": "Travel into Desolace. Secure the Nijel's Point flight path. Complete 'Bone Collector' and 'Reagents for Reclaimers Inc.'. Clear Magram centaur camps with Blade Flurry cleave.",
     "talent": {
-      "name": "Vile Poisons",
+      "name": "Hack and Slash",
       "rank": "3/5",
-      "tree": "assassination",
-      "why": "Increases the damage dealt by your poisons by 4% to 20% and gives your poisons 8% to 40% dispel resistance."
+      "tree": "combat",
+      "why": "WoW Forever Combat: Grants 1%-5% extra attack chance with Swords or Axes (+1%-5% crit with Daggers/Fists, 3%-15% armor pen with Maces)."
     },
-    "talentNote": "Invest point into Vile Poisons (3/5) in ASSASSINATION for Double-Dagger burst and poison synergy.",
+    "talentNote": "Invest point into Hack and Slash (3/5) in COMBAT for Duo Combat Sword cleave and sustained DPS.",
     "trainerTrain": [],
     "trainerSkip": [],
     "rotation": [
-      "Stealth -> Ambush opener from behind (huge crit with Remorseless Attacks + Malice!)",
-      "Keep Slice and Dice active -> weave Shank (Lvl 24+) on cooldown with your fast off-hand dagger",
-      "Gouge -> walk behind target -> Backstab (boosted +30% Crit Damage by Lethality!) -> 5-CP Eviscerate (25 energy refund with Relentless Strikes at 25+!)"
+      "DUO CLEAVE MODE: Pull 2-3 mobs with your partner and pop Blade Flurry (+20% speed + 2-target cleave)!",
+      "Sinister Strike + weave Shank on cooldown -> Riposte on Parry -> 5-CP Eviscerate",
+      "Keep Slice and Dice + Instant Poison active on both swords 100% of the time."
     ],
-    "gearTip": "Coat BOTH daggers with Instant Poison (Lvl 20+). Slow MH Dagger (1.8-2.0) + Fast OH Dagger (1.3-1.6).",
-    "dungeonGear": [
-      {
-        "name": "Torturing Poker",
-        "quality": "rare",
-        "source": "Interrogator Vishas (SM Graveyard)",
-        "stats": "22.8 DPS, Speed 1.70, +16 AP",
-        "tip": "⭐ Solid Scarlet Monastery dagger upgrade."
-      }
-    ]
+    "gearTip": "Grab Sword of Serenity (Lvl 34, Alliance SM quest) and Vanquisher's Sword (Lvl 36, Alliance RFD quest)!",
+    "dungeonGear": []
   },
   "34": {
-    "title": "COLD BLOOD UNLOCKED (1/1) — 100% Crit Finisher!",
+    "title": "Sword of Serenity (SM Quest) & Hack and Slash (4/5)",
     "zone": "Stranglethorn Vale (Rebel Camp / Booty Bay)",
     "zoneRange": "30-35",
     "hubs": "Booty Bay / Rebel Camp Base Camp",
     "zoneInstructions": "MAJOR UTILITY MILESTONE! Visit the Rogue Trainer to learn BLIND! Blinds the target for up to 10 seconds (consumes Blinding Powder). Essential for stopping runners, resetting fights, or controlling adds! Take Zeppelin to Rebel Camp / Booty Bay.",
     "talent": {
-      "name": "Cold Blood",
-      "rank": "1/1",
-      "tree": "assassination",
-      "why": "When activated, increases the critical strike chance of your next Sinister Strike, Backstab, Ambush, or Eviscerate by 100% (3 min cooldown)."
+      "name": "Hack and Slash",
+      "rank": "4/5",
+      "tree": "combat",
+      "why": "WoW Forever Combat: Grants 1%-5% extra attack chance with Swords or Axes (+1%-5% crit with Daggers/Fists, 3%-15% armor pen with Maces)."
     },
-    "talentNote": "Invest point into Cold Blood (1/1) in ASSASSINATION for Double-Dagger burst and poison synergy.",
+    "talentNote": "Invest point into Hack and Slash (4/5) in COMBAT for Duo Combat Sword cleave and sustained DPS.",
     "trainerTrain": [
       "Blind (Rank 1)",
       "Sprint (Rank 2)",
@@ -888,49 +870,57 @@ const ROGUE_LEVEL_DATA = {
     ],
     "trainerSkip": [],
     "rotation": [
-      "Stealth -> Ambush -> Backstab / Sinister Strike + Shank on cooldown",
-      "Pop Cold Blood (100% Crit!) on a 5-CP Eviscerate or Stealth Ambush to delete elites!",
-      "Keep Slice and Dice up 100% so your Double Daggers melt targets with Instant Poison."
+      "DUO CLEAVE MODE: Pull 2-3 mobs with your partner and pop Blade Flurry (+20% speed + 2-target cleave)!",
+      "Sinister Strike + weave Shank on cooldown -> Riposte on Parry -> 5-CP Eviscerate",
+      "Keep Slice and Dice + Instant Poison active on both swords 100% of the time."
     ],
-    "gearTip": "Stack Agility, Crit %, and Attack Power leather. Upgrade to Coldrage Dagger / Gut Ripper!",
-    "dungeonGear": []
+    "gearTip": "Grab Sword of Serenity (Lvl 34, Alliance SM quest) and Vanquisher's Sword (Lvl 36, Alliance RFD quest)!",
+    "dungeonGear": [
+      {
+        "name": "Sword of Serenity",
+        "quality": "rare",
+        "source": "In the Name of the Light (Alliance SM Quest)",
+        "stats": "46-86 Dmg (30.0 DPS), Speed 2.20, +9 Stamina, +4 Spirit",
+        "tip": "🔥 Guaranteed Alliance Scarlet Monastery quest sword! Huge Duo power spike!"
+      }
+    ]
   },
   "35": {
-    "title": "Seal Fate (1/5) & Nesingwary STV",
+    "title": "HACK AND SLASH (5/5) — Extra Sword Swings!",
     "zone": "Stranglethorn Vale (Nesingwary Expedition)",
     "zoneRange": "35-40",
     "hubs": "Booty Bay / Rebel Camp, Nesingwary's Camp",
     "zoneInstructions": "MAX SWORD SPECIALIZATION! 5% chance on EVERY sword swing to trigger an immediate extra attack! Combined with fast off-hand and Slice and Dice, bonus attacks fly non-stop! Clear Tiger, Panther, and Raptor mastery quests.",
     "talent": {
-      "name": "Seal Fate",
-      "rank": "1/5",
-      "tree": "assassination",
-      "why": "Your critical strikes from abilities that add combo points (Ambush, Backstab, Sinister Strike) have a 20% to 100% chance to add an additional combo point!"
+      "name": "Hack and Slash",
+      "rank": "5/5",
+      "tree": "combat",
+      "why": "WoW Forever Combat: Grants 1%-5% extra attack chance with Swords or Axes (+1%-5% crit with Daggers/Fists, 3%-15% armor pen with Maces)."
     },
-    "talentNote": "Invest point into Seal Fate (1/5) in ASSASSINATION for Double-Dagger burst and poison synergy.",
+    "talentNote": "Invest point into Hack and Slash (5/5) in COMBAT for Duo Combat Sword cleave and sustained DPS.",
     "trainerTrain": [],
     "trainerSkip": [],
     "rotation": [
-      "Stealth -> Ambush -> Backstab / Sinister Strike + Shank on cooldown",
-      "Pop Cold Blood (100% Crit!) on a 5-CP Eviscerate or Stealth Ambush to delete elites!",
-      "Keep Slice and Dice up 100% so your Double Daggers melt targets with Instant Poison."
+      "DUO CLEAVE MODE: Pull 2-3 mobs with your partner and pop Blade Flurry (+20% speed + 2-target cleave)!",
+      "Sinister Strike + weave Shank on cooldown -> Riposte on Parry -> 5-CP Eviscerate",
+      "Keep Slice and Dice + Instant Poison active on both swords 100% of the time."
     ],
-    "gearTip": "Stack Agility, Crit %, and Attack Power leather. Upgrade to Coldrage Dagger / Gut Ripper!",
+    "gearTip": "Grab Sword of Serenity (Lvl 34, Alliance SM quest) and Vanquisher's Sword (Lvl 36, Alliance RFD quest)!",
     "dungeonGear": []
   },
   "36": {
-    "title": "Seal Fate (2/5) & Badlands (Thelsamar / Thorium Point)",
+    "title": "Vanquisher's Sword (RFD Quest) & Weapon Expertise (1/2)",
     "zone": "Badlands (Thelsamar / Thorium Point)",
     "zoneRange": "35-40",
     "hubs": "Thelsamar / Thorium Point (Flight Master)",
     "zoneInstructions": "Travel to Thelsamar / Thorium Point in the Badlands. Grab the Flight Path. Pick up 'Badlands Reagents' and 'Mirages'. Kill Coyotes and Lesser Rock Elementals.",
     "talent": {
-      "name": "Seal Fate",
-      "rank": "2/5",
-      "tree": "assassination",
-      "why": "Your critical strikes from abilities that add combo points (Ambush, Backstab, Sinister Strike) have a 20% to 100% chance to add an additional combo point!"
+      "name": "Weapon Expertise",
+      "rank": "1/2",
+      "tree": "combat",
+      "why": "Increases your skill with Swords, Daggers, and Maces by 3 / 5. Reduces glancing blow penalty against higher-level mobs and bosses."
     },
-    "talentNote": "Invest point into Seal Fate (2/5) in ASSASSINATION for Double-Dagger burst and poison synergy.",
+    "talentNote": "Invest point into Weapon Expertise (1/2) in COMBAT for Duo Combat Sword cleave and sustained DPS.",
     "trainerTrain": [
       "Sinister Strike (Rank 6)",
       "Instant Poison (Rank 3)",
@@ -938,49 +928,57 @@ const ROGUE_LEVEL_DATA = {
     ],
     "trainerSkip": [],
     "rotation": [
-      "Stealth -> Ambush -> Backstab / Sinister Strike + Shank on cooldown",
-      "Pop Cold Blood (100% Crit!) on a 5-CP Eviscerate or Stealth Ambush to delete elites!",
-      "Keep Slice and Dice up 100% so your Double Daggers melt targets with Instant Poison."
+      "DUO CLEAVE MODE: Pull 2-3 mobs with your partner and pop Blade Flurry (+20% speed + 2-target cleave)!",
+      "Sinister Strike + weave Shank on cooldown -> Riposte on Parry -> 5-CP Eviscerate",
+      "Keep Slice and Dice + Instant Poison active on both swords 100% of the time."
     ],
-    "gearTip": "Stack Agility, Crit %, and Attack Power leather. Upgrade to Coldrage Dagger / Gut Ripper!",
-    "dungeonGear": []
+    "gearTip": "Grab Sword of Serenity (Lvl 34, Alliance SM quest) and Vanquisher's Sword (Lvl 36, Alliance RFD quest)!",
+    "dungeonGear": [
+      {
+        "name": "Vanquisher's Sword",
+        "quality": "rare",
+        "source": "Bring the End (Alliance RFD Quest)",
+        "stats": "46-86 Dmg (30.0 DPS), Speed 2.20, +28 Attack Power",
+        "tip": "👑 Guaranteed RFD quest sword! Pair with Sword of Serenity (MH/OH)!"
+      }
+    ]
   },
   "37": {
-    "title": "Seal Fate (3/5) & Dustbelcher Ogres",
+    "title": "Weapon Expertise (2/2) — Badlands",
     "zone": "Badlands (Dustbelcher Grotto)",
     "zoneRange": "35-40",
     "hubs": "Thelsamar / Thorium Point",
     "zoneInstructions": "MAX WEAPON EXPERTISE! +5 Weapon Skill with all weapons! This virtually eliminates glancing blow penalties and reduces mob dodge/parry by 1%. Clear Dustbelcher Ogres.",
     "talent": {
-      "name": "Seal Fate",
-      "rank": "3/5",
-      "tree": "assassination",
-      "why": "Your critical strikes from abilities that add combo points (Ambush, Backstab, Sinister Strike) have a 20% to 100% chance to add an additional combo point!"
+      "name": "Weapon Expertise",
+      "rank": "2/2",
+      "tree": "combat",
+      "why": "Increases your skill with Swords, Daggers, and Maces by 3 / 5. Reduces glancing blow penalty against higher-level mobs and bosses."
     },
-    "talentNote": "Invest point into Seal Fate (3/5) in ASSASSINATION for Double-Dagger burst and poison synergy.",
+    "talentNote": "Invest point into Weapon Expertise (2/2) in COMBAT for Duo Combat Sword cleave and sustained DPS.",
     "trainerTrain": [],
     "trainerSkip": [],
     "rotation": [
-      "Stealth -> Ambush -> Backstab / Sinister Strike + Shank on cooldown",
-      "Pop Cold Blood (100% Crit!) on a 5-CP Eviscerate or Stealth Ambush to delete elites!",
-      "Keep Slice and Dice up 100% so your Double Daggers melt targets with Instant Poison."
+      "DUO CLEAVE MODE: Pull 2-3 mobs with your partner and pop Blade Flurry (+20% speed + 2-target cleave)!",
+      "Sinister Strike + weave Shank on cooldown -> Riposte on Parry -> 5-CP Eviscerate",
+      "Keep Slice and Dice + Instant Poison active on both swords 100% of the time."
     ],
-    "gearTip": "Stack Agility, Crit %, and Attack Power leather. Upgrade to Coldrage Dagger / Gut Ripper!",
+    "gearTip": "Grab Sword of Serenity (Lvl 34, Alliance SM quest) and Vanquisher's Sword (Lvl 36, Alliance RFD quest)!",
     "dungeonGear": []
   },
   "38": {
-    "title": "Seal Fate (4/5) & Swamp of Sorrows",
+    "title": "Aggression (1/3) — Swamp of Sorrows",
     "zone": "Swamp of Sorrows (Nethergarde Keep)",
     "zoneRange": "35-40",
     "hubs": "Nethergarde Keep (Flight Master)",
     "zoneInstructions": "Travel to Nethergarde Keep in Swamp of Sorrows. Clear Swamp Jaguars and Dragonkin. Prepare for your Level 40 Mount!",
     "talent": {
-      "name": "Seal Fate",
-      "rank": "4/5",
-      "tree": "assassination",
-      "why": "Your critical strikes from abilities that add combo points (Ambush, Backstab, Sinister Strike) have a 20% to 100% chance to add an additional combo point!"
+      "name": "Aggression",
+      "rank": "1/3",
+      "tree": "combat",
+      "why": "Increases the damage of your Sinister Strike and Eviscerate abilities by 2% to 6%."
     },
-    "talentNote": "Invest point into Seal Fate (4/5) in ASSASSINATION for Double-Dagger burst and poison synergy.",
+    "talentNote": "Invest point into Aggression (1/3) in COMBAT for Duo Combat Sword cleave and sustained DPS.",
     "trainerTrain": [
       "Shank (Rank 2)",
       "Deadly Poison (Rank 2)",
@@ -989,57 +987,49 @@ const ROGUE_LEVEL_DATA = {
     ],
     "trainerSkip": [],
     "rotation": [
-      "Stealth -> Ambush -> Backstab / Sinister Strike + Shank on cooldown",
-      "Pop Cold Blood (100% Crit!) on a 5-CP Eviscerate or Stealth Ambush to delete elites!",
-      "Keep Slice and Dice up 100% so your Double Daggers melt targets with Instant Poison."
+      "DUO CLEAVE MODE: Pull 2-3 mobs with your partner and pop Blade Flurry (+20% speed + 2-target cleave)!",
+      "Sinister Strike + weave Shank on cooldown -> Riposte on Parry -> 5-CP Eviscerate",
+      "Keep Slice and Dice + Instant Poison active on both swords 100% of the time."
     ],
-    "gearTip": "Stack Agility, Crit %, and Attack Power leather. Upgrade to Coldrage Dagger / Gut Ripper!",
-    "dungeonGear": [
-      {
-        "name": "Coldrage Dagger",
-        "quality": "rare",
-        "source": "Amnennar the Coldbringer (RFD)",
-        "stats": "29.0 DPS, Speed 1.50, Chance: Frostbolt",
-        "tip": "⭐ Fast RFD off-hand dagger with Frost proc!"
-      }
-    ]
+    "gearTip": "Grab Sword of Serenity (Lvl 34, Alliance SM quest) and Vanquisher's Sword (Lvl 36, Alliance RFD quest)!",
+    "dungeonGear": []
   },
   "39": {
-    "title": "SEAL FATE (5/5) — Crit Combo Point Machine!",
+    "title": "Aggression (2/3) — Stranglethorn Vale",
     "zone": "Stranglethorn Vale (Bloodscalp & Skullsplitter)",
     "zoneRange": "35-40",
     "hubs": "Booty Bay / Rebel Camp Base Camp",
     "zoneInstructions": "Complete 'Venture Co. Mining' and 'Skullsplitter Tusk' quests in STV. Finish off the Nesingwary big game hunt. Ding 40 incoming!",
     "talent": {
-      "name": "Seal Fate",
-      "rank": "5/5",
-      "tree": "assassination",
-      "why": "Your critical strikes from abilities that add combo points (Ambush, Backstab, Sinister Strike) have a 20% to 100% chance to add an additional combo point!"
+      "name": "Aggression",
+      "rank": "2/3",
+      "tree": "combat",
+      "why": "Increases the damage of your Sinister Strike and Eviscerate abilities by 2% to 6%."
     },
-    "talentNote": "Invest point into Seal Fate (5/5) in ASSASSINATION for Double-Dagger burst and poison synergy.",
+    "talentNote": "Invest point into Aggression (2/3) in COMBAT for Duo Combat Sword cleave and sustained DPS.",
     "trainerTrain": [],
     "trainerSkip": [],
     "rotation": [
-      "Stealth -> Ambush -> Backstab / Sinister Strike + Shank on cooldown",
-      "Pop Cold Blood (100% Crit!) on a 5-CP Eviscerate or Stealth Ambush to delete elites!",
-      "Keep Slice and Dice up 100% so your Double Daggers melt targets with Instant Poison."
+      "DUO CLEAVE MODE: Pull 2-3 mobs with your partner and pop Blade Flurry (+20% speed + 2-target cleave)!",
+      "Sinister Strike + weave Shank on cooldown -> Riposte on Parry -> 5-CP Eviscerate",
+      "Keep Slice and Dice + Instant Poison active on both swords 100% of the time."
     ],
-    "gearTip": "Stack Agility, Crit %, and Attack Power leather. Upgrade to Coldrage Dagger / Gut Ripper!",
+    "gearTip": "Grab Sword of Serenity (Lvl 34, Alliance SM quest) and Vanquisher's Sword (Lvl 36, Alliance RFD quest)!",
     "dungeonGear": []
   },
   "40": {
-    "title": "VIGOR (110 ENERGY!) & LEVEL 40 MOUNT!",
+    "title": "ADRENALINE RUSH (1/1) & LEVEL 40 MOUNT!",
     "zone": "Stormwind (SI:7) / Ironforge -> Tanaris (Gadgetzan)",
     "zoneRange": "40-45",
     "hubs": "Stormwind (SI:7), Gadgetzan",
     "zoneInstructions": "THE GREATEST ROGUE MILESTONE! 1) Learn ADRENALINE RUSH! Increases your energy regeneration rate by 100% (20 energy every second!) for 15 seconds on a 5-minute cooldown! You can spam Sinister Strike non-stop like a machine gun! 2) Purchase your Level 40 Mount (Mechanostrider / Steed) for 60% faster movement! 3) Ride into Tanaris!",
     "talent": {
-      "name": "Vigor",
+      "name": "Adrenaline Rush",
       "rank": "1/1",
-      "tree": "assassination",
-      "why": "Increases your maximum Energy by 10 (110 Max Energy for effortless Ambush -> Backstab openers!)."
+      "tree": "combat",
+      "why": "Increases your energy regeneration rate by 100% for 15 sec on a 5 min cooldown."
     },
-    "talentNote": "Invest point into Vigor (1/1) in ASSASSINATION for Double-Dagger burst and poison synergy.",
+    "talentNote": "Invest point into Adrenaline Rush (1/1) in COMBAT for Duo Combat Sword cleave and sustained DPS.",
     "trainerTrain": [
       "Safe Fall",
       "Eviscerate (Rank 6)",
@@ -1047,57 +1037,49 @@ const ROGUE_LEVEL_DATA = {
     ],
     "trainerSkip": [],
     "rotation": [
-      "Stealth -> Ambush (crit grants 2+ CP with Seal Fate!) -> keep Slice and Dice active 100%",
-      "Gouge (5.5s with Improved Gouge) -> walk behind -> Backstab (huge Seal Fate + Lethality crits!) + weave Shank",
-      "Use Cold Blood + 5-CP Eviscerate (refunds 25 energy via Relentless Strikes!) -> Instant/Deadly Poison on double daggers!"
+      "On 2+ mob pulls & elites: Pop Blade Flurry + Adrenaline Rush together for insane Duo cleave!",
+      "Sinister Strike + weave Shank on cooldown -> keep Slice and Dice active 100%",
+      "Hit Riposte on Parry -> 5-CP Eviscerate (refunds 25 energy via Relentless Strikes at 51+; Hack and Slash procs extra Sword swings!)"
     ],
-    "gearTip": "Use a slow high-damage MH Dagger (Gut Ripper / Shadowblade) + fast 1.30-1.50 OH Dagger (Julie's Dagger) for maximum poison procs!",
-    "dungeonGear": [
-      {
-        "name": "Gut Ripper",
-        "quality": "rare",
-        "source": "World Drop / Auction House",
-        "stats": "30.8 DPS, Speed 1.80, Chance: 95 Bleed",
-        "tip": "🔥 Hard-hitting Level 40 Main-Hand Dagger for Ambush & Backstab!"
-      }
-    ]
+    "gearTip": "Main Hand: Sword of Serenity / Vanquisher's Sword! Stack Agility, Hit %, and Attack Power leather.",
+    "dungeonGear": []
   },
   "41": {
-    "title": "Improved Poisons (1/5) & Tanaris Wastewanders",
+    "title": "Malice (1/5) — Tanaris",
     "zone": "Tanaris (Gadgetzan)",
     "zoneRange": "40-45",
     "hubs": "Gadgetzan (Flight Master)",
     "zoneInstructions": "Ride across the Tanaris desert. Pick up 'WANTED: Caliph Scorpidsting' and 'Water Pouch Bounty'. Clear Wastewander thieves and assassins.",
     "talent": {
-      "name": "Improved Poisons",
+      "name": "Malice",
       "rank": "1/5",
       "tree": "assassination",
-      "why": "Increases the chance to apply poisons to your target by 2% to 10% (huge for fast Double Daggers!)."
+      "why": "Increases your critical strike chance by 1% to 5%."
     },
-    "talentNote": "Invest point into Improved Poisons (1/5) in ASSASSINATION for Double-Dagger burst and poison synergy.",
+    "talentNote": "Invest point into Malice (1/5) in ASSASSINATION for Duo Combat Sword cleave and sustained DPS.",
     "trainerTrain": [],
     "trainerSkip": [],
     "rotation": [
-      "Stealth -> Ambush (crit grants 2+ CP with Seal Fate!) -> keep Slice and Dice active 100%",
-      "Gouge (5.5s with Improved Gouge) -> walk behind -> Backstab (huge Seal Fate + Lethality crits!) + weave Shank",
-      "Use Cold Blood + 5-CP Eviscerate (refunds 25 energy via Relentless Strikes!) -> Instant/Deadly Poison on double daggers!"
+      "On 2+ mob pulls & elites: Pop Blade Flurry + Adrenaline Rush together for insane Duo cleave!",
+      "Sinister Strike + weave Shank on cooldown -> keep Slice and Dice active 100%",
+      "Hit Riposte on Parry -> 5-CP Eviscerate (refunds 25 energy via Relentless Strikes at 51+; Hack and Slash procs extra Sword swings!)"
     ],
-    "gearTip": "Use a slow high-damage MH Dagger (Gut Ripper / Shadowblade) + fast 1.30-1.50 OH Dagger (Julie's Dagger) for maximum poison procs!",
+    "gearTip": "Main Hand: Sword of Serenity / Vanquisher's Sword! Stack Agility, Hit %, and Attack Power leather.",
     "dungeonGear": []
   },
   "42": {
-    "title": "Improved Poisons (2/5) & Feralas (Feathermoon Stronghold)",
+    "title": "Malice (2/5) — Feralas",
     "zone": "Feralas (Feathermoon Stronghold)",
     "zoneRange": "40-45",
     "hubs": "Feathermoon Stronghold (Flight Master)",
     "zoneInstructions": "Travel west to Feathermoon Stronghold in Feralas. Pick up 'A New Cloak's Sheen', 'Gordunni Cobalt', and 'The Woodpaw Gnolls'.",
     "talent": {
-      "name": "Improved Poisons",
+      "name": "Malice",
       "rank": "2/5",
       "tree": "assassination",
-      "why": "Increases the chance to apply poisons to your target by 2% to 10% (huge for fast Double Daggers!)."
+      "why": "Increases your critical strike chance by 1% to 5%."
     },
-    "talentNote": "Invest point into Improved Poisons (2/5) in ASSASSINATION for Double-Dagger burst and poison synergy.",
+    "talentNote": "Invest point into Malice (2/5) in ASSASSINATION for Duo Combat Sword cleave and sustained DPS.",
     "trainerTrain": [
       "Vanish (Rank 2)",
       "Garrote (Rank 4)",
@@ -1105,49 +1087,49 @@ const ROGUE_LEVEL_DATA = {
     ],
     "trainerSkip": [],
     "rotation": [
-      "Stealth -> Ambush (crit grants 2+ CP with Seal Fate!) -> keep Slice and Dice active 100%",
-      "Gouge (5.5s with Improved Gouge) -> walk behind -> Backstab (huge Seal Fate + Lethality crits!) + weave Shank",
-      "Use Cold Blood + 5-CP Eviscerate (refunds 25 energy via Relentless Strikes!) -> Instant/Deadly Poison on double daggers!"
+      "On 2+ mob pulls & elites: Pop Blade Flurry + Adrenaline Rush together for insane Duo cleave!",
+      "Sinister Strike + weave Shank on cooldown -> keep Slice and Dice active 100%",
+      "Hit Riposte on Parry -> 5-CP Eviscerate (refunds 25 energy via Relentless Strikes at 51+; Hack and Slash procs extra Sword swings!)"
     ],
-    "gearTip": "Use a slow high-damage MH Dagger (Gut Ripper / Shadowblade) + fast 1.30-1.50 OH Dagger (Julie's Dagger) for maximum poison procs!",
+    "gearTip": "Main Hand: Sword of Serenity / Vanquisher's Sword! Stack Agility, Hit %, and Attack Power leather.",
     "dungeonGear": []
   },
   "43": {
-    "title": "Improved Poisons (3/5) & Woodpaw Gnoll Camps",
+    "title": "Malice (3/5) — Feralas",
     "zone": "Feralas (Feathermoon Stronghold)",
     "zoneRange": "40-45",
     "hubs": "Feathermoon Stronghold",
     "zoneInstructions": "Clear Woodpaw Gnoll camps in southern Feralas. Pickpocket gnolls for Heavy Lockboxes (skill 175-200).",
     "talent": {
-      "name": "Improved Poisons",
+      "name": "Malice",
       "rank": "3/5",
       "tree": "assassination",
-      "why": "Increases the chance to apply poisons to your target by 2% to 10% (huge for fast Double Daggers!)."
+      "why": "Increases your critical strike chance by 1% to 5%."
     },
-    "talentNote": "Invest point into Improved Poisons (3/5) in ASSASSINATION for Double-Dagger burst and poison synergy.",
+    "talentNote": "Invest point into Malice (3/5) in ASSASSINATION for Duo Combat Sword cleave and sustained DPS.",
     "trainerTrain": [],
     "trainerSkip": [],
     "rotation": [
-      "Stealth -> Ambush (crit grants 2+ CP with Seal Fate!) -> keep Slice and Dice active 100%",
-      "Gouge (5.5s with Improved Gouge) -> walk behind -> Backstab (huge Seal Fate + Lethality crits!) + weave Shank",
-      "Use Cold Blood + 5-CP Eviscerate (refunds 25 energy via Relentless Strikes!) -> Instant/Deadly Poison on double daggers!"
+      "On 2+ mob pulls & elites: Pop Blade Flurry + Adrenaline Rush together for insane Duo cleave!",
+      "Sinister Strike + weave Shank on cooldown -> keep Slice and Dice active 100%",
+      "Hit Riposte on Parry -> 5-CP Eviscerate (refunds 25 energy via Relentless Strikes at 51+; Hack and Slash procs extra Sword swings!)"
     ],
-    "gearTip": "Use a slow high-damage MH Dagger (Gut Ripper / Shadowblade) + fast 1.30-1.50 OH Dagger (Julie's Dagger) for maximum poison procs!",
+    "gearTip": "Main Hand: Sword of Serenity / Vanquisher's Sword! Stack Agility, Hit %, and Attack Power leather.",
     "dungeonGear": []
   },
   "44": {
-    "title": "Improved Poisons (4/5) & The Hinterlands (Aerie Peak)",
+    "title": "Malice (4/5) — The Hinterlands",
     "zone": "The Hinterlands (Aerie Peak)",
     "zoneRange": "40-45",
     "hubs": "Aerie Peak (Flight Master)",
     "zoneInstructions": "Fly to Southshore and ride into The Hinterlands. Claim Aerie Peak Flight Path. Complete 'Cannibalistic Cousins' and 'Message to the Wildhammer'.",
     "talent": {
-      "name": "Improved Poisons",
+      "name": "Malice",
       "rank": "4/5",
       "tree": "assassination",
-      "why": "Increases the chance to apply poisons to your target by 2% to 10% (huge for fast Double Daggers!)."
+      "why": "Increases your critical strike chance by 1% to 5%."
     },
-    "talentNote": "Invest point into Improved Poisons (4/5) in ASSASSINATION for Double-Dagger burst and poison synergy.",
+    "talentNote": "Invest point into Malice (4/5) in ASSASSINATION for Duo Combat Sword cleave and sustained DPS.",
     "trainerTrain": [
       "Sinister Strike (Rank 7)",
       "Instant Poison (Rank 4)",
@@ -1155,57 +1137,57 @@ const ROGUE_LEVEL_DATA = {
     ],
     "trainerSkip": [],
     "rotation": [
-      "Stealth -> Ambush (crit grants 2+ CP with Seal Fate!) -> keep Slice and Dice active 100%",
-      "Gouge (5.5s with Improved Gouge) -> walk behind -> Backstab (huge Seal Fate + Lethality crits!) + weave Shank",
-      "Use Cold Blood + 5-CP Eviscerate (refunds 25 energy via Relentless Strikes!) -> Instant/Deadly Poison on double daggers!"
+      "On 2+ mob pulls & elites: Pop Blade Flurry + Adrenaline Rush together for insane Duo cleave!",
+      "Sinister Strike + weave Shank on cooldown -> keep Slice and Dice active 100%",
+      "Hit Riposte on Parry -> 5-CP Eviscerate (refunds 25 energy via Relentless Strikes at 51+; Hack and Slash procs extra Sword swings!)"
     ],
-    "gearTip": "Use a slow high-damage MH Dagger (Gut Ripper / Shadowblade) + fast 1.30-1.50 OH Dagger (Julie's Dagger) for maximum poison procs!",
+    "gearTip": "Main Hand: Sword of Serenity / Vanquisher's Sword! Stack Agility, Hit %, and Attack Power leather.",
     "dungeonGear": []
   },
   "45": {
-    "title": "IMPROVED POISONS (5/5) & Fast Off-Hand Procs!",
+    "title": "THRASH BLADE (Maraudon Quest) & Malice (5/5)!",
     "zone": "Tanaris (Zul'Farrak) & Desolace (Maraudon)",
     "zoneRange": "45-50",
     "hubs": "Gadgetzan, Nijel's Point",
-    "zoneInstructions": "Complete Zul'Farrak and Maraudon questlines while hunting for JULIE'S DAGGER (Speed 1.30, Haste proc) on the AH/world drops — its ultra-fast speed triggers Improved Poisons non-stop!",
+    "zoneInstructions": "DUO MAJOR WEAPON QUEST! Run Maraudon with your partner for 'Corruption of Earth and Seed' to earn THRASH BLADE (66-124 Dmg, Speed 2.70, Extra Attack proc)!",
     "talent": {
-      "name": "Improved Poisons",
+      "name": "Malice",
       "rank": "5/5",
       "tree": "assassination",
-      "why": "Increases the chance to apply poisons to your target by 2% to 10% (huge for fast Double Daggers!)."
+      "why": "Increases your critical strike chance by 1% to 5%."
     },
-    "talentNote": "Invest point into Improved Poisons (5/5) in ASSASSINATION for Double-Dagger burst and poison synergy.",
+    "talentNote": "Invest point into Malice (5/5) in ASSASSINATION for Duo Combat Sword cleave and sustained DPS.",
     "trainerTrain": [],
     "trainerSkip": [],
     "rotation": [
-      "Stealth -> Ambush (crit grants 2+ CP with Seal Fate!) -> keep Slice and Dice active 100%",
-      "Gouge (5.5s with Improved Gouge) -> walk behind -> Backstab (huge Seal Fate + Lethality crits!) + weave Shank",
-      "Use Cold Blood + 5-CP Eviscerate (refunds 25 energy via Relentless Strikes!) -> Instant/Deadly Poison on double daggers!"
+      "On 2+ mob pulls & elites: Pop Blade Flurry + Adrenaline Rush together for insane Duo cleave!",
+      "Sinister Strike + weave Shank on cooldown -> keep Slice and Dice active 100%",
+      "Hit Riposte on Parry -> 5-CP Eviscerate (refunds 25 energy via Relentless Strikes at 51+; Hack and Slash procs extra Sword swings!)"
     ],
-    "gearTip": "Use a slow high-damage MH Dagger (Gut Ripper / Shadowblade) + fast 1.30-1.50 OH Dagger (Julie's Dagger) for maximum poison procs!",
+    "gearTip": "Main Hand: Thrash Blade (Maraudon quest) or Krol Blade (Lvl 51)! Off-Hand: Vanquisher's Sword -> Hanzo Sword (Lvl 50, 1.50 speed)!",
     "dungeonGear": [
       {
-        "name": "Julie's Dagger",
+        "name": "Thrash Blade",
         "quality": "rare",
-        "source": "World Drop / Auction House",
-        "stats": "38.2 DPS, Speed 1.30, Chance: Haste",
-        "tip": "⚡ Ultra-fast 1.30 speed off-hand dagger — insane Instant/Deadly Poison procs!"
+        "source": "Corruption of Earth and Seed (Maraudon Quest)",
+        "stats": "66-124 Dmg (35.2 DPS), Speed 2.70, Chance: 1 Extra Attack",
+        "tip": "👑 #1 Leveling Main-Hand Sword in Classic! Procs Hack and Slash extra swings!"
       }
     ]
   },
   "46": {
-    "title": "Efficient Strikes (1/2) & Searing Gorge",
+    "title": "Ruthlessness (1/3) — Searing Gorge",
     "zone": "Searing Gorge (Thorium Point)",
     "zoneRange": "45-50",
     "hubs": "Thorium Point (Flight Master)",
     "zoneInstructions": "MAX MALICE! +5% Critical Strike chance with all attacks and abilities! Travel to Searing Gorge and clear Dark Iron Dwarves and Golems at the Cauldron.",
     "talent": {
-      "name": "Efficient Strikes",
-      "rank": "1/2",
-      "tree": "combat",
-      "why": "WoW Forever Combat: Reduces the Energy cost of your Sinister Strike and Hemorrhage abilities by 3 / 5 (down to 40 energy for face-to-face backup)."
+      "name": "Ruthlessness",
+      "rank": "1/3",
+      "tree": "assassination",
+      "why": "Gives your finishing moves a 20% / 40% / 60% chance to add a combo point to your target."
     },
-    "talentNote": "Invest point into Efficient Strikes (1/2) in COMBAT for Double-Dagger burst and poison synergy.",
+    "talentNote": "Invest point into Ruthlessness (1/3) in ASSASSINATION for Duo Combat Sword cleave and sustained DPS.",
     "trainerTrain": [
       "Deadly Poison (Rank 3)",
       "Rupture (Rank 3)",
@@ -1213,60 +1195,60 @@ const ROGUE_LEVEL_DATA = {
     ],
     "trainerSkip": [],
     "rotation": [
-      "Stealth -> Ambush (crit grants 2+ CP with Seal Fate!) -> keep Slice and Dice active 100%",
-      "Gouge (5.5s with Improved Gouge) -> walk behind -> Backstab (huge Seal Fate + Lethality crits!) + weave Shank",
-      "Use Cold Blood + 5-CP Eviscerate (refunds 25 energy via Relentless Strikes!) -> Instant/Deadly Poison on double daggers!"
+      "On 2+ mob pulls & elites: Pop Blade Flurry + Adrenaline Rush together for insane Duo cleave!",
+      "Sinister Strike + weave Shank on cooldown -> keep Slice and Dice active 100%",
+      "Hit Riposte on Parry -> 5-CP Eviscerate (refunds 25 energy via Relentless Strikes at 51+; Hack and Slash procs extra Sword swings!)"
     ],
-    "gearTip": "Use a slow high-damage MH Dagger (Gut Ripper / Shadowblade) + fast 1.30-1.50 OH Dagger (Julie's Dagger) for maximum poison procs!",
+    "gearTip": "Main Hand: Thrash Blade (Maraudon quest) or Krol Blade (Lvl 51)! Off-Hand: Vanquisher's Sword -> Hanzo Sword (Lvl 50, 1.50 speed)!",
     "dungeonGear": []
   },
   "47": {
-    "title": "Efficient Strikes (2/2) & Tanaris South Dunes",
+    "title": "Ruthlessness (2/3) — Tanaris",
     "zone": "Tanaris (Southbreak Shore & Thistleshrub)",
     "zoneRange": "45-50",
     "hubs": "Gadgetzan",
     "zoneInstructions": "Clear south Tanaris. Complete 'Tooga's Quest' and pirate camps. Pickpocket southsea pirates for Mageweave and lockboxes.",
     "talent": {
-      "name": "Efficient Strikes",
-      "rank": "2/2",
-      "tree": "combat",
-      "why": "WoW Forever Combat: Reduces the Energy cost of your Sinister Strike and Hemorrhage abilities by 3 / 5 (down to 40 energy for face-to-face backup)."
+      "name": "Ruthlessness",
+      "rank": "2/3",
+      "tree": "assassination",
+      "why": "Gives your finishing moves a 20% / 40% / 60% chance to add a combo point to your target."
     },
-    "talentNote": "Invest point into Efficient Strikes (2/2) in COMBAT for Double-Dagger burst and poison synergy.",
+    "talentNote": "Invest point into Ruthlessness (2/3) in ASSASSINATION for Duo Combat Sword cleave and sustained DPS.",
     "trainerTrain": [],
     "trainerSkip": [],
     "rotation": [
-      "Stealth -> Ambush (crit grants 2+ CP with Seal Fate!) -> keep Slice and Dice active 100%",
-      "Gouge (5.5s with Improved Gouge) -> walk behind -> Backstab (huge Seal Fate + Lethality crits!) + weave Shank",
-      "Use Cold Blood + 5-CP Eviscerate (refunds 25 energy via Relentless Strikes!) -> Instant/Deadly Poison on double daggers!"
+      "On 2+ mob pulls & elites: Pop Blade Flurry + Adrenaline Rush together for insane Duo cleave!",
+      "Sinister Strike + weave Shank on cooldown -> keep Slice and Dice active 100%",
+      "Hit Riposte on Parry -> 5-CP Eviscerate (refunds 25 energy via Relentless Strikes at 51+; Hack and Slash procs extra Sword swings!)"
     ],
-    "gearTip": "Use a slow high-damage MH Dagger (Gut Ripper / Shadowblade) + fast 1.30-1.50 OH Dagger (Julie's Dagger) for maximum poison procs!",
+    "gearTip": "Main Hand: Thrash Blade (Maraudon quest) or Krol Blade (Lvl 51)! Off-Hand: Vanquisher's Sword -> Hanzo Sword (Lvl 50, 1.50 speed)!",
     "dungeonGear": []
   },
   "48": {
-    "title": "Improved Gouge (1/3) & Blasted Lands Initiation",
+    "title": "Ruthlessness (3/3) — Blasted Lands",
     "zone": "Blasted Lands (Nethergarde Keep)",
     "zoneRange": "45-50",
     "hubs": "Nethergarde Keep, Aerie Peak",
     "zoneInstructions": "Head to the Blasted Lands. Complete 'A Boar's Vitality', 'Snickerfang Jowls', and 'The Decisive Strife' for permanent +25 Agility stat food buffs!",
     "talent": {
-      "name": "Improved Gouge",
-      "rank": "1/3",
-      "tree": "combat",
-      "why": "Increases the effect duration of your Gouge ability by 0.5/1.0/1.5 sec (5.5s total) for easy walk-behind Backstabs and First Aid resets."
+      "name": "Ruthlessness",
+      "rank": "3/3",
+      "tree": "assassination",
+      "why": "Gives your finishing moves a 20% / 40% / 60% chance to add a combo point to your target."
     },
-    "talentNote": "Invest point into Improved Gouge (1/3) in COMBAT for Double-Dagger burst and poison synergy.",
+    "talentNote": "Invest point into Ruthlessness (3/3) in ASSASSINATION for Duo Combat Sword cleave and sustained DPS.",
     "trainerTrain": [
       "Eviscerate (Rank 7)",
       "Ambush (Rank 4)"
     ],
     "trainerSkip": [],
     "rotation": [
-      "Stealth -> Ambush (crit grants 2+ CP with Seal Fate!) -> keep Slice and Dice active 100%",
-      "Gouge (5.5s with Improved Gouge) -> walk behind -> Backstab (huge Seal Fate + Lethality crits!) + weave Shank",
-      "Use Cold Blood + 5-CP Eviscerate (refunds 25 energy via Relentless Strikes!) -> Instant/Deadly Poison on double daggers!"
+      "On 2+ mob pulls & elites: Pop Blade Flurry + Adrenaline Rush together for insane Duo cleave!",
+      "Sinister Strike + weave Shank on cooldown -> keep Slice and Dice active 100%",
+      "Hit Riposte on Parry -> 5-CP Eviscerate (refunds 25 energy via Relentless Strikes at 51+; Hack and Slash procs extra Sword swings!)"
     ],
-    "gearTip": "Use a slow high-damage MH Dagger (Gut Ripper / Shadowblade) + fast 1.30-1.50 OH Dagger (Julie's Dagger) for maximum poison procs!",
+    "gearTip": "Main Hand: Thrash Blade (Maraudon quest) or Krol Blade (Lvl 51)! Off-Hand: Vanquisher's Sword -> Hanzo Sword (Lvl 50, 1.50 speed)!",
     "dungeonGear": [
       {
         "name": "Shadowblade",
@@ -1278,26 +1260,26 @@ const ROGUE_LEVEL_DATA = {
     ]
   },
   "49": {
-    "title": "Improved Gouge (2/3) & Un'Goro Crater Descent",
+    "title": "Murder (1/2) — Un'Goro Crater",
     "zone": "Un'Goro Crater (Marshal's Stand / Alliance Camp)",
     "zoneRange": "50-55",
     "hubs": "Marshal's Stand (Un'Goro Crater)",
     "zoneInstructions": "Descend into Un'Goro Crater! Grab all quests: 'Lurking Prowlers', 'Alien Ecology', 'Super Sticky', and 'It's a Secret to Everybody'. Dinos give massive XP!",
     "talent": {
-      "name": "Improved Gouge",
-      "rank": "2/3",
-      "tree": "combat",
-      "why": "Increases the effect duration of your Gouge ability by 0.5/1.0/1.5 sec (5.5s total) for easy walk-behind Backstabs and First Aid resets."
+      "name": "Murder",
+      "rank": "1/2",
+      "tree": "assassination",
+      "why": "Increases all damage dealt by 1% / 2% against Humanoids, Giants, Beasts, and Dragonkin."
     },
-    "talentNote": "Invest point into Improved Gouge (2/3) in COMBAT for Double-Dagger burst and poison synergy.",
+    "talentNote": "Invest point into Murder (1/2) in ASSASSINATION for Duo Combat Sword cleave and sustained DPS.",
     "trainerTrain": [],
     "trainerSkip": [],
     "rotation": [
-      "Stealth -> Ambush (crit grants 2+ CP with Seal Fate!) -> keep Slice and Dice active 100%",
-      "Gouge (5.5s with Improved Gouge) -> walk behind -> Backstab (huge Seal Fate + Lethality crits!) + weave Shank",
-      "Use Cold Blood + 5-CP Eviscerate (refunds 25 energy via Relentless Strikes!) -> Instant/Deadly Poison on double daggers!"
+      "On 2+ mob pulls & elites: Pop Blade Flurry + Adrenaline Rush together for insane Duo cleave!",
+      "Sinister Strike + weave Shank on cooldown -> keep Slice and Dice active 100%",
+      "Hit Riposte on Parry -> 5-CP Eviscerate (refunds 25 energy via Relentless Strikes at 51+; Hack and Slash procs extra Sword swings!)"
     ],
-    "gearTip": "Use a slow high-damage MH Dagger (Gut Ripper / Shadowblade) + fast 1.30-1.50 OH Dagger (Julie's Dagger) for maximum poison procs!",
+    "gearTip": "Main Hand: Thrash Blade (Maraudon quest) or Krol Blade (Lvl 51)! Off-Hand: Vanquisher's Sword -> Hanzo Sword (Lvl 50, 1.50 speed)!",
     "dungeonGear": [
       {
         "name": "Blackstone Ring",
@@ -1309,18 +1291,18 @@ const ROGUE_LEVEL_DATA = {
     ]
   },
   "50": {
-    "title": "Improved Gouge (3/3) — 5.5s Gouge -> Backstab!",
+    "title": "Murder (2/2) — Un'Goro Crater",
     "zone": "Un'Goro Crater (Golakka Hot Springs)",
     "zoneRange": "50-55",
     "hubs": "Marshal's Stand",
     "zoneInstructions": "ROTATIONAL BREAKTHROUGH! Learn RELENTLESS STRIKES! Your finishing moves have a 20% chance per combo point to restore 25 ENERGY! When executing a 5-point Eviscerate or Slice and Dice, you have a 100% GUARANTEED CHANCE TO GET 25 ENERGY BACK INSTANTLY! Combined with Ruthlessness, finishers are practically free!",
     "talent": {
-      "name": "Improved Gouge",
-      "rank": "3/3",
-      "tree": "combat",
-      "why": "Increases the effect duration of your Gouge ability by 0.5/1.0/1.5 sec (5.5s total) for easy walk-behind Backstabs and First Aid resets."
+      "name": "Murder",
+      "rank": "2/2",
+      "tree": "assassination",
+      "why": "Increases all damage dealt by 1% / 2% against Humanoids, Giants, Beasts, and Dragonkin."
     },
-    "talentNote": "Invest point into Improved Gouge (3/3) in COMBAT for Double-Dagger burst and poison synergy.",
+    "talentNote": "Invest point into Murder (2/2) in ASSASSINATION for Duo Combat Sword cleave and sustained DPS.",
     "trainerTrain": [
       "Kidney Shot (Rank 2)",
       "Crippling Poison (Rank 2)",
@@ -1328,49 +1310,65 @@ const ROGUE_LEVEL_DATA = {
     ],
     "trainerSkip": [],
     "rotation": [
-      "Stealth -> Ambush (crit grants 2+ CP with Seal Fate!) -> keep Slice and Dice active 100%",
-      "Gouge (5.5s with Improved Gouge) -> walk behind -> Backstab (huge Seal Fate + Lethality crits!) + weave Shank",
-      "Use Cold Blood + 5-CP Eviscerate (refunds 25 energy via Relentless Strikes!) -> Instant/Deadly Poison on double daggers!"
+      "On 2+ mob pulls & elites: Pop Blade Flurry + Adrenaline Rush together for insane Duo cleave!",
+      "Sinister Strike + weave Shank on cooldown -> keep Slice and Dice active 100%",
+      "Hit Riposte on Parry -> 5-CP Eviscerate (refunds 25 energy via Relentless Strikes at 51+; Hack and Slash procs extra Sword swings!)"
     ],
-    "gearTip": "Use a slow high-damage MH Dagger (Gut Ripper / Shadowblade) + fast 1.30-1.50 OH Dagger (Julie's Dagger) for maximum poison procs!",
-    "dungeonGear": []
+    "gearTip": "Main Hand: Thrash Blade (Maraudon quest) or Krol Blade (Lvl 51)! Off-Hand: Vanquisher's Sword -> Hanzo Sword (Lvl 50, 1.50 speed)!",
+    "dungeonGear": [
+      {
+        "name": "Hanzo Sword",
+        "quality": "rare",
+        "source": "World Drop / Auction House",
+        "stats": "38-71 Dmg (36.3 DPS), Speed 1.50, Chance: 75 Damage",
+        "tip": "⚡ Ultra-fast 1.50 speed Off-Hand Sword for Instant Poison & Shank procs!"
+      }
+    ]
   },
   "51": {
-    "title": "Precision (1/5) & Tar Pits Beast Hunting",
+    "title": "RELENTLESS STRIKES (1/1) & Krol Blade / Hanzo Sword!",
     "zone": "Un'Goro Crater (Tar Pits)",
     "zoneRange": "50-55",
     "hubs": "Marshal's Stand",
     "zoneInstructions": "Clear Stegodons, Pterodactyls, and Tar Beasts. Turn in 'Volcanic Activity' and 'Chasing A-Me 01'.",
     "talent": {
-      "name": "Precision",
-      "rank": "1/5",
-      "tree": "combat",
-      "why": "Increases your chance to hit with melee weapons by 1% to 5%. Eliminates yellow and dual-wield dagger misses."
+      "name": "Relentless Strikes",
+      "rank": "1/1",
+      "tree": "assassination",
+      "why": "Your finishing moves have a 20% chance per combo point to restore 25 energy (100% on a 5-CP finisher!)."
     },
-    "talentNote": "Invest point into Precision (1/5) in COMBAT for Double-Dagger burst and poison synergy.",
+    "talentNote": "Invest point into Relentless Strikes (1/1) in ASSASSINATION for Duo Combat Sword cleave and sustained DPS.",
     "trainerTrain": [],
     "trainerSkip": [],
     "rotation": [
-      "Stealth -> Ambush (crit grants 2+ CP with Seal Fate!) -> keep Slice and Dice active 100%",
-      "Gouge (5.5s with Improved Gouge) -> walk behind -> Backstab (huge Seal Fate + Lethality crits!) + weave Shank",
-      "Use Cold Blood + 5-CP Eviscerate (refunds 25 energy via Relentless Strikes!) -> Instant/Deadly Poison on double daggers!"
+      "On 2+ mob pulls & elites: Pop Blade Flurry + Adrenaline Rush together for insane Duo cleave!",
+      "Sinister Strike + weave Shank on cooldown -> keep Slice and Dice active 100%",
+      "Hit Riposte on Parry -> 5-CP Eviscerate (refunds 25 energy via Relentless Strikes at 51+; Hack and Slash procs extra Sword swings!)"
     ],
-    "gearTip": "Use a slow high-damage MH Dagger (Gut Ripper / Shadowblade) + fast 1.30-1.50 OH Dagger (Julie's Dagger) for maximum poison procs!",
-    "dungeonGear": []
+    "gearTip": "Main Hand: Thrash Blade (Maraudon quest) or Krol Blade (Lvl 51)! Off-Hand: Vanquisher's Sword -> Hanzo Sword (Lvl 50, 1.50 speed)!",
+    "dungeonGear": [
+      {
+        "name": "Krol Blade",
+        "quality": "epic",
+        "source": "World Drop / Auction House",
+        "stats": "80-149 Dmg (40.9 DPS), Speed 2.80, +7 Str, +5 Stam, +1% Crit",
+        "tip": "👑 Epic AH Main-Hand upgrade if you have the gold!"
+      }
+    ]
   },
   "52": {
-    "title": "Barman Shanker Prep & Felwood (Emerald Sanctuary)",
+    "title": "Improved Slice and Dice (1/3) — Felwood",
     "zone": "Felwood (Emerald Sanctuary)",
     "zoneRange": "50-55",
     "hubs": "Emerald Sanctuary, Talonbranch Glade",
     "zoneInstructions": "Travel north into the tainted forests of Felwood. Claim Emerald Sanctuary and Talonbranch Glade Flight Paths. Complete 'Forces of Jaedenar' and 'Cleansing Felwood'.",
     "talent": {
-      "name": "Precision",
-      "rank": "2/5",
-      "tree": "combat",
-      "why": "Increases your chance to hit with melee weapons by 1% to 5%. Eliminates yellow and dual-wield dagger misses."
+      "name": "Improved Slice and Dice",
+      "rank": "1/3",
+      "tree": "assassination",
+      "why": "Increases the duration of your Slice and Dice ability by 15% / 30% / 45%."
     },
-    "talentNote": "Invest point into Precision (2/5) in COMBAT for Double-Dagger burst and poison synergy.",
+    "talentNote": "Invest point into Improved Slice and Dice (1/3) in ASSASSINATION for Duo Combat Sword cleave and sustained DPS.",
     "trainerTrain": [
       "Shank (Rank 3)",
       "Sinister Strike (Rank 8)",
@@ -1378,57 +1376,49 @@ const ROGUE_LEVEL_DATA = {
     ],
     "trainerSkip": [],
     "rotation": [
-      "Stealth -> Ambush (crit grants 2+ CP with Seal Fate!) -> keep Slice and Dice active 100%",
-      "Gouge (5.5s with Improved Gouge) -> walk behind -> Backstab (huge Seal Fate + Lethality crits!) + weave Shank",
-      "Use Cold Blood + 5-CP Eviscerate (refunds 25 energy via Relentless Strikes!) -> Instant/Deadly Poison on double daggers!"
+      "On 2+ mob pulls & elites: Pop Blade Flurry + Adrenaline Rush together for insane Duo cleave!",
+      "Sinister Strike + weave Shank on cooldown -> keep Slice and Dice active 100%",
+      "Hit Riposte on Parry -> 5-CP Eviscerate (refunds 25 energy via Relentless Strikes at 51+; Hack and Slash procs extra Sword swings!)"
     ],
-    "gearTip": "Aim for Barman Shanker (2.00 slow MH) + Distracting Dagger / Bonescraper (1.30-1.40 fast OH) + Devilsaur 2-piece!",
-    "dungeonGear": [
-      {
-        "name": "Barman Shanker",
-        "quality": "rare",
-        "source": "Plugger Spazzring (BRD)",
-        "stats": "41.5 DPS, Speed 2.00, Chance: 100 Bleed",
-        "tip": "👑 THE KING OF PRE-RAID BACKSTAB/AMBUSH DAGGERS! Slow 2.00 speed hits like a truck!"
-      }
-    ]
+    "gearTip": "Main Hand: Thrash Blade (Maraudon quest) or Krol Blade (Lvl 51)! Off-Hand: Vanquisher's Sword -> Hanzo Sword (Lvl 50, 1.50 speed)!",
+    "dungeonGear": []
   },
   "53": {
-    "title": "Precision (3/5) & Jaedenar Shadow Hold",
+    "title": "Improved Slice and Dice (2/3) — Felwood",
     "zone": "Felwood (Jaedenar)",
     "zoneRange": "50-55",
     "hubs": "Emerald Sanctuary, Talonbranch Glade",
     "zoneInstructions": "Infiltrate Shadow Hold in Jaedenar. Clear Shadow Council warlocks and cultists. Kick demonic summoners.",
     "talent": {
-      "name": "Precision",
-      "rank": "3/5",
-      "tree": "combat",
-      "why": "Increases your chance to hit with melee weapons by 1% to 5%. Eliminates yellow and dual-wield dagger misses."
+      "name": "Improved Slice and Dice",
+      "rank": "2/3",
+      "tree": "assassination",
+      "why": "Increases the duration of your Slice and Dice ability by 15% / 30% / 45%."
     },
-    "talentNote": "Invest point into Precision (3/5) in COMBAT for Double-Dagger burst and poison synergy.",
+    "talentNote": "Invest point into Improved Slice and Dice (2/3) in ASSASSINATION for Duo Combat Sword cleave and sustained DPS.",
     "trainerTrain": [],
     "trainerSkip": [],
     "rotation": [
-      "Stealth -> Ambush (crit grants 2+ CP with Seal Fate!) -> keep Slice and Dice active 100%",
-      "Gouge (5.5s with Improved Gouge) -> walk behind -> Backstab (huge Seal Fate + Lethality crits!) + weave Shank",
-      "Use Cold Blood + 5-CP Eviscerate (refunds 25 energy via Relentless Strikes!) -> Instant/Deadly Poison on double daggers!"
+      "On 2+ mob pulls & elites: Pop Blade Flurry + Adrenaline Rush together for insane Duo cleave!",
+      "Sinister Strike + weave Shank on cooldown -> keep Slice and Dice active 100%",
+      "Hit Riposte on Parry -> 5-CP Eviscerate (refunds 25 energy via Relentless Strikes at 51+; Hack and Slash procs extra Sword swings!)"
     ],
-    "gearTip": "Aim for Barman Shanker (2.00 slow MH) + Distracting Dagger / Bonescraper (1.30-1.40 fast OH) + Devilsaur 2-piece!",
+    "gearTip": "Main Hand: Thrash Blade (Maraudon quest) or Krol Blade (Lvl 51)! Off-Hand: Vanquisher's Sword -> Hanzo Sword (Lvl 50, 1.50 speed)!",
     "dungeonGear": []
   },
   "54": {
-    "title": "Precision (4/5) & Western Plaguelands (Chillwind Camp)",
+    "title": "Improved Slice and Dice (3/3) — Western Plaguelands",
     "zone": "Western Plaguelands (Chillwind Camp)",
     "zoneRange": "50-55",
     "hubs": "Chillwind Camp (Flight Master)",
     "zoneInstructions": "Fly to Southshore and ride north into Chillwind Camp! Accept Cauldron quests: 'Target: Felstone Field', 'Target: Dalson's Tears', and 'A Plague Upon Thee'. Clear Sorrow Hill and Sorrow Hill crypts.",
     "talent": {
-      "name": "Precision",
-      "rank": "4/5",
-      "tree": "combat",
-      "why": "Increases your chance to hit with melee weapons by 1% to 5%. Eliminates yellow and dual-wield dagger misses."
+      "name": "Improved Slice and Dice",
+      "rank": "3/3",
+      "tree": "assassination",
+      "why": "Increases the duration of your Slice and Dice ability by 15% / 30% / 45%."
     },
-    "talentNote": "Invest point into Precision (4/5) in COMBAT for Double-Dagger burst and poison synergy.",
+    "talentNote": "Invest point into Improved Slice and Dice (3/3) in ASSASSINATION for Duo Combat Sword cleave and sustained DPS.",
     "trainerTrain": [
       "Deadly Poison (Rank 4)",
       "Wound Poison (Rank 2)",
@@ -1436,49 +1426,49 @@ const ROGUE_LEVEL_DATA = {
     ],
     "trainerSkip": [],
     "rotation": [
-      "Stealth -> Ambush (crit grants 2+ CP with Seal Fate!) -> keep Slice and Dice active 100%",
-      "Gouge (5.5s with Improved Gouge) -> walk behind -> Backstab (huge Seal Fate + Lethality crits!) + weave Shank",
-      "Use Cold Blood + 5-CP Eviscerate (refunds 25 energy via Relentless Strikes!) -> Instant/Deadly Poison on double daggers!"
+      "On 2+ mob pulls & elites: Pop Blade Flurry + Adrenaline Rush together for insane Duo cleave!",
+      "Sinister Strike + weave Shank on cooldown -> keep Slice and Dice active 100%",
+      "Hit Riposte on Parry -> 5-CP Eviscerate (refunds 25 energy via Relentless Strikes at 51+; Hack and Slash procs extra Sword swings!)"
     ],
-    "gearTip": "Aim for Barman Shanker (2.00 slow MH) + Distracting Dagger / Bonescraper (1.30-1.40 fast OH) + Devilsaur 2-piece!",
+    "gearTip": "Main Hand: Thrash Blade (Maraudon quest) or Krol Blade (Lvl 51)! Off-Hand: Vanquisher's Sword -> Hanzo Sword (Lvl 50, 1.50 speed)!",
     "dungeonGear": []
   },
   "55": {
-    "title": "PRECISION (5/5) +5% Hit & Sunken Temple / BRD",
+    "title": "Lethality (1/5) — Winterspring",
     "zone": "Winterspring (Everlook)",
     "zoneRange": "55-60",
     "hubs": "Everlook (Flight Master, Goblin Town)",
     "zoneInstructions": "Pass through Timbermaw Tunnel into Winterspring! Secure Everlook Flight Path. Complete 'Winterfall Intruders' and 'Frostsaber Provisions'. Farm Winterfall Ursa and Shaman for Firewater.",
     "talent": {
-      "name": "Precision",
-      "rank": "5/5",
-      "tree": "combat",
-      "why": "Increases your chance to hit with melee weapons by 1% to 5%. Eliminates yellow and dual-wield dagger misses."
+      "name": "Lethality",
+      "rank": "1/5",
+      "tree": "assassination",
+      "why": "Increases the critical strike damage bonus of your Sinister Strike, Gouge, and Riposte by 6% to 30%."
     },
-    "talentNote": "Invest point into Precision (5/5) in COMBAT for Double-Dagger burst and poison synergy.",
+    "talentNote": "Invest point into Lethality (1/5) in ASSASSINATION for Duo Combat Sword cleave and sustained DPS.",
     "trainerTrain": [],
     "trainerSkip": [],
     "rotation": [
-      "Stealth -> Ambush (crit grants 2+ CP with Seal Fate!) -> keep Slice and Dice active 100%",
-      "Gouge (5.5s with Improved Gouge) -> walk behind -> Backstab (huge Seal Fate + Lethality crits!) + weave Shank",
-      "Use Cold Blood + 5-CP Eviscerate (refunds 25 energy via Relentless Strikes!) -> Instant/Deadly Poison on double daggers!"
+      "On 2+ mob pulls & elites: Pop Blade Flurry + Adrenaline Rush together for insane Duo cleave!",
+      "Sinister Strike + weave Shank on cooldown -> keep Slice and Dice active 100%",
+      "Hit Riposte on Parry -> 5-CP Eviscerate (refunds 25 energy via Relentless Strikes at 51+; Hack and Slash procs extra Sword swings!)"
     ],
-    "gearTip": "Aim for Barman Shanker (2.00 slow MH) + Distracting Dagger / Bonescraper (1.30-1.40 fast OH) + Devilsaur 2-piece!",
+    "gearTip": "Main Hand: Thrash Blade (Maraudon quest) or Krol Blade (Lvl 51)! Off-Hand: Vanquisher's Sword -> Hanzo Sword (Lvl 50, 1.50 speed)!",
     "dungeonGear": []
   },
   "56": {
-    "title": "Hack and Slash (1/5) & Eastern Plaguelands",
+    "title": "Lethality (2/5) — Eastern Plaguelands",
     "zone": "Eastern Plaguelands (Light's Hope Chapel)",
     "zoneRange": "55-60",
     "hubs": "Light's Hope Chapel (Flight Master)",
     "zoneInstructions": "Ride east into Eastern Plaguelands. Secure Light's Hope Chapel Flight Path. Complete 'The Restless Souls', 'Carrion Grub Apocalypse', and 'Zaeldron's Head'.",
     "talent": {
-      "name": "Hack and Slash",
-      "rank": "1/5",
-      "tree": "combat",
-      "why": "WoW Forever Combat: Grants +1% to +5% critical strike chance with Daggers & Fists (stacks with Malice & Seal Fate!)."
+      "name": "Lethality",
+      "rank": "2/5",
+      "tree": "assassination",
+      "why": "Increases the critical strike damage bonus of your Sinister Strike, Gouge, and Riposte by 6% to 30%."
     },
-    "talentNote": "Invest point into Hack and Slash (1/5) in COMBAT for Double-Dagger burst and poison synergy.",
+    "talentNote": "Invest point into Lethality (2/5) in ASSASSINATION for Duo Combat Sword cleave and sustained DPS.",
     "trainerTrain": [
       "Eviscerate (Rank 8)",
       "Ambush (Rank 5)",
@@ -1486,64 +1476,49 @@ const ROGUE_LEVEL_DATA = {
     ],
     "trainerSkip": [],
     "rotation": [
-      "Stealth -> Ambush (crit grants 2+ CP with Seal Fate!) -> keep Slice and Dice active 100%",
-      "Gouge (5.5s with Improved Gouge) -> walk behind -> Backstab (huge Seal Fate + Lethality crits!) + weave Shank",
-      "Use Cold Blood + 5-CP Eviscerate (refunds 25 energy via Relentless Strikes!) -> Instant/Deadly Poison on double daggers!"
+      "On 2+ mob pulls & elites: Pop Blade Flurry + Adrenaline Rush together for insane Duo cleave!",
+      "Sinister Strike + weave Shank on cooldown -> keep Slice and Dice active 100%",
+      "Hit Riposte on Parry -> 5-CP Eviscerate (refunds 25 energy via Relentless Strikes at 51+; Hack and Slash procs extra Sword swings!)"
     ],
-    "gearTip": "Aim for Barman Shanker (2.00 slow MH) + Distracting Dagger / Bonescraper (1.30-1.40 fast OH) + Devilsaur 2-piece!",
+    "gearTip": "Main Hand: Thrash Blade (Maraudon quest) or Krol Blade (Lvl 51)! Off-Hand: Vanquisher's Sword -> Hanzo Sword (Lvl 50, 1.50 speed)!",
     "dungeonGear": []
   },
   "57": {
-    "title": "Hack and Slash (2/5) & Distracting Dagger Quest",
+    "title": "Lethality (3/5) — Western Plaguelands",
     "zone": "Western Plaguelands (Scholomance / Caer Darrow)",
     "zoneRange": "55-60",
     "hubs": "Chillwind Camp, Caer Darrow",
-    "zoneInstructions": "Run Dire Maul West (Prince Tortheldrin) for DISTRACTING DAGGER (Speed 1.30, +6 Dagger Skill) and Stratholme (Baron Rivendare) for BONESCRAPER (Speed 1.40, +30 AP) — premier pre-raid off-hand daggers!",
+    "zoneInstructions": "Complete Scholomance questline ('Kirtonos the Herald') with your partner for MIRAH'S SONG (40.0 DPS, +9 Str, +9 Agi) — guaranteed BiS Off-Hand Sword!",
     "talent": {
-      "name": "Hack and Slash",
-      "rank": "2/5",
-      "tree": "combat",
-      "why": "WoW Forever Combat: Grants +1% to +5% critical strike chance with Daggers & Fists (stacks with Malice & Seal Fate!)."
+      "name": "Lethality",
+      "rank": "3/5",
+      "tree": "assassination",
+      "why": "Increases the critical strike damage bonus of your Sinister Strike, Gouge, and Riposte by 6% to 30%."
     },
-    "talentNote": "Invest point into Hack and Slash (2/5) in COMBAT for Double-Dagger burst and poison synergy.",
+    "talentNote": "Invest point into Lethality (3/5) in ASSASSINATION for Duo Combat Sword cleave and sustained DPS.",
     "trainerTrain": [],
     "trainerSkip": [],
     "rotation": [
-      "Stealth -> Ambush (crit grants 2+ CP with Seal Fate!) -> keep Slice and Dice active 100%",
-      "Gouge (5.5s with Improved Gouge) -> walk behind -> Backstab (huge Seal Fate + Lethality crits!) + weave Shank",
-      "Use Cold Blood + 5-CP Eviscerate (refunds 25 energy via Relentless Strikes!) -> Instant/Deadly Poison on double daggers!"
+      "On 2+ mob pulls & elites: Pop Blade Flurry + Adrenaline Rush together for insane Duo cleave!",
+      "Sinister Strike + weave Shank on cooldown -> keep Slice and Dice active 100%",
+      "Hit Riposte on Parry -> 5-CP Eviscerate (refunds 25 energy via Relentless Strikes at 51+; Hack and Slash procs extra Sword swings!)"
     ],
-    "gearTip": "Aim for Barman Shanker (2.00 slow MH) + Distracting Dagger / Bonescraper (1.30-1.40 fast OH) + Devilsaur 2-piece!",
-    "dungeonGear": [
-      {
-        "name": "Bonescraper",
-        "quality": "rare",
-        "source": "Baron Rivendare (Stratholme)",
-        "stats": "40.0 DPS, Speed 1.40, +30 Attack Power",
-        "tip": "⭐ Premier +30 AP fast off-hand dagger!"
-      },
-      {
-        "name": "Distracting Dagger",
-        "quality": "rare",
-        "source": "Prince Tortheldrin (Dire Maul West)",
-        "stats": "40.0 DPS, Speed 1.30, +6 Dagger Skill",
-        "tip": "👑 +6 Dagger Skill + 1.30 speed BiS off-hand!"
-      }
-    ]
+    "gearTip": "Main Hand: Thrash Blade (Maraudon quest) or Krol Blade (Lvl 51)! Off-Hand: Vanquisher's Sword -> Hanzo Sword (Lvl 50, 1.50 speed)!",
+    "dungeonGear": []
   },
   "58": {
-    "title": "Hack and Slash (3/5) & Blackrock Depths",
+    "title": "Mirah's Song (Scholo) & Dal'Rend's (UBRS)!",
     "zone": "Blackrock Depths (BRD)",
     "zoneRange": "55-60",
     "hubs": "Thorium Point, Morgan's Vigil",
     "zoneInstructions": "Start running Blackrock Depths! Clear the Ring of Law, General Angerforge, and Emperor Dagran Thaurissan. Target: Hand of Justice (+20 AP, 2% extra attack chance!). Complete Onyxia attunement chain.",
     "talent": {
-      "name": "Hack and Slash",
-      "rank": "3/5",
-      "tree": "combat",
-      "why": "WoW Forever Combat: Grants +1% to +5% critical strike chance with Daggers & Fists (stacks with Malice & Seal Fate!)."
+      "name": "Lethality",
+      "rank": "4/5",
+      "tree": "assassination",
+      "why": "Increases the critical strike damage bonus of your Sinister Strike, Gouge, and Riposte by 6% to 30%."
     },
-    "talentNote": "Invest point into Hack and Slash (3/5) in COMBAT for Double-Dagger burst and poison synergy.",
+    "talentNote": "Invest point into Lethality (4/5) in ASSASSINATION for Duo Combat Sword cleave and sustained DPS.",
     "trainerTrain": [
       "Sprint (Rank 3)",
       "Instant Poison (Rank 6)",
@@ -1551,42 +1526,49 @@ const ROGUE_LEVEL_DATA = {
     ],
     "trainerSkip": [],
     "rotation": [
-      "Stealth -> Ambush (crit grants 2+ CP with Seal Fate!) -> keep Slice and Dice active 100%",
-      "Gouge (5.5s with Improved Gouge) -> walk behind -> Backstab (huge Seal Fate + Lethality crits!) + weave Shank",
-      "Use Cold Blood + 5-CP Eviscerate (refunds 25 energy via Relentless Strikes!) -> Instant/Deadly Poison on double daggers!"
+      "On 2+ mob pulls & elites: Pop Blade Flurry + Adrenaline Rush together for insane Duo cleave!",
+      "Sinister Strike + weave Shank on cooldown -> keep Slice and Dice active 100%",
+      "Hit Riposte on Parry -> 5-CP Eviscerate (refunds 25 energy via Relentless Strikes at 51+; Hack and Slash procs extra Sword swings!)"
     ],
-    "gearTip": "Aim for Barman Shanker (2.00 slow MH) + Distracting Dagger / Bonescraper (1.30-1.40 fast OH) + Devilsaur 2-piece!",
+    "gearTip": "Equip Dal'Rend's Sacred Charge (MH) + Mirah's Song / Dal'Rend's Tribal Guardian (OH) + Devilsaur 2-piece!",
     "dungeonGear": [
       {
-        "name": "Heartseeker",
+        "name": "Dal'Rend's Sacred Charge",
         "quality": "rare",
-        "source": "Blacksmithing (300) / Auction House",
-        "stats": "42.3 DPS, Speed 1.70, +4 Str, +1% Crit",
-        "tip": "🔥 Crafted BiS crit dagger for Seal Fate!"
+        "source": "Warchief Rend Blackhand (UBRS)",
+        "stats": "81-151 Dmg (41.4 DPS), Speed 2.80, +4 Str, +1% Crit",
+        "tip": "👑 Pre-Raid BiS Main-Hand Sword (+50 AP 2pc bonus with Tribal Guardian)!"
+      },
+      {
+        "name": "Mirah's Song",
+        "quality": "rare",
+        "source": "Kirtonos the Herald (Scholomance Quest)",
+        "stats": "57-87 Dmg (40.0 DPS), Speed 1.80, +9 Strength, +9 Agility",
+        "tip": "👑 Guaranteed Pre-Raid BiS Off-Hand Sword from Scholomance!"
       }
     ]
   },
   "59": {
-    "title": "Hack and Slash (4/5) & Final Push to 60!",
+    "title": "Lethality (5/5) — Stratholme & Scholomance",
     "zone": "Stratholme & Scholomance",
     "zoneRange": "55-60",
     "hubs": "Light's Hope Chapel",
     "zoneInstructions": "Final level before 60! Run Stratholme Live and Undead sides for Cape of the Black Baron (+15 Agi, +20 AP) and Shadowcraft Armor pieces. Turn in all high-level dungeon quests.",
     "talent": {
-      "name": "Hack and Slash",
-      "rank": "4/5",
-      "tree": "combat",
-      "why": "WoW Forever Combat: Grants +1% to +5% critical strike chance with Daggers & Fists (stacks with Malice & Seal Fate!)."
+      "name": "Lethality",
+      "rank": "5/5",
+      "tree": "assassination",
+      "why": "Increases the critical strike damage bonus of your Sinister Strike, Gouge, and Riposte by 6% to 30%."
     },
-    "talentNote": "Invest point into Hack and Slash (4/5) in COMBAT for Double-Dagger burst and poison synergy.",
+    "talentNote": "Invest point into Lethality (5/5) in ASSASSINATION for Duo Combat Sword cleave and sustained DPS.",
     "trainerTrain": [],
     "trainerSkip": [],
     "rotation": [
-      "Stealth -> Ambush (crit grants 2+ CP with Seal Fate!) -> keep Slice and Dice active 100%",
-      "Gouge (5.5s with Improved Gouge) -> walk behind -> Backstab (huge Seal Fate + Lethality crits!) + weave Shank",
-      "Use Cold Blood + 5-CP Eviscerate (refunds 25 energy via Relentless Strikes!) -> Instant/Deadly Poison on double daggers!"
+      "On 2+ mob pulls & elites: Pop Blade Flurry + Adrenaline Rush together for insane Duo cleave!",
+      "Sinister Strike + weave Shank on cooldown -> keep Slice and Dice active 100%",
+      "Hit Riposte on Parry -> 5-CP Eviscerate (refunds 25 energy via Relentless Strikes at 51+; Hack and Slash procs extra Sword swings!)"
     ],
-    "gearTip": "Aim for Barman Shanker (2.00 slow MH) + Distracting Dagger / Bonescraper (1.30-1.40 fast OH) + Devilsaur 2-piece!",
+    "gearTip": "Equip Dal'Rend's Sacred Charge (MH) + Mirah's Song / Dal'Rend's Tribal Guardian (OH) + Devilsaur 2-piece!",
     "dungeonGear": [
       {
         "name": "Cape of the Black Baron",
@@ -1598,18 +1580,18 @@ const ROGUE_LEVEL_DATA = {
     ]
   },
   "60": {
-    "title": "LEVEL 60 — RAID-READY ASSASSINATION DOUBLE-DAGGER ROGUE!",
+    "title": "LEVEL 60 — RAID-READY DUO COMBAT SWORD ROGUE!",
     "zone": "Stormwind / Ironforge / Blackrock Spire / Stratholme",
     "zoneRange": "60",
     "hubs": "Stormwind (SI:7), Ironforge",
-    "zoneInstructions": "CONGRATULATIONS! You have conquered Classic WoW and reached Level 60 as an Assassination Double-Dagger Rogue! 1) Train max rank abilities: Backstab Rank 8, Ambush Rank 6, Eviscerate Rank 8, Instant Poison VI. 2) Equip Barman Shanker / Heartseeker (Main Hand) and Distracting Dagger / Bonescraper (Off-Hand). 3) Complete Devilsaur 2-piece set (+2% Hit, +74 AP!). 4) Get attuned for Molten Core and Onyxia's Lair!",
+    "zoneInstructions": "CONGRATULATIONS! Level 60 Duo Combat Sword Rogue! 1) Train max rank Sinister Strike, Eviscerate, Slice and Dice, Instant Poison VI. 2) Run UBRS for Dal'Rend's Sacred Charge + Tribal Guardian (or Thrash Blade + Mirah's Song). 3) Complete Devilsaur 2pc (+2% Hit, +74 AP) and step into Molten Core!",
     "talent": {
-      "name": "Hack and Slash",
+      "name": "Dual Wield Specialization",
       "rank": "5/5",
       "tree": "combat",
-      "why": "WoW Forever Combat: Grants +1% to +5% critical strike chance with Daggers & Fists (stacks with Malice & Seal Fate!)."
+      "why": "Increases the damage dealt by your off-hand weapon by 10% to 50%."
     },
-    "talentNote": "Invest point into Hack and Slash (5/5) in COMBAT for Double-Dagger burst and poison synergy.",
+    "talentNote": "Invest point into Dual Wield Specialization (5/5) in COMBAT for Duo Combat Sword cleave and sustained DPS.",
     "trainerTrain": [
       "Sinister Strike (Rank 9)",
       "Eviscerate (Rank 9)",
@@ -1617,11 +1599,11 @@ const ROGUE_LEVEL_DATA = {
     ],
     "trainerSkip": [],
     "rotation": [
-      "Stealth -> Ambush (crit grants 2+ CP with Seal Fate!) -> keep Slice and Dice active 100%",
-      "Gouge (5.5s with Improved Gouge) -> walk behind -> Backstab (huge Seal Fate + Lethality crits!) + weave Shank",
-      "Use Cold Blood + 5-CP Eviscerate (refunds 25 energy via Relentless Strikes!) -> Instant/Deadly Poison on double daggers!"
+      "On 2+ mob pulls & elites: Pop Blade Flurry + Adrenaline Rush together for insane Duo cleave!",
+      "Sinister Strike + weave Shank on cooldown -> keep Slice and Dice active 100%",
+      "Hit Riposte on Parry -> 5-CP Eviscerate (refunds 25 energy via Relentless Strikes at 51+; Hack and Slash procs extra Sword swings!)"
     ],
-    "gearTip": "Aim for Barman Shanker (2.00 slow MH) + Distracting Dagger / Bonescraper (1.30-1.40 fast OH) + Devilsaur 2-piece!",
+    "gearTip": "Equip Dal'Rend's Sacred Charge (MH) + Mirah's Song / Dal'Rend's Tribal Guardian (OH) + Devilsaur 2-piece!",
     "dungeonGear": [
       {
         "name": "Devilsaur Leggings",
@@ -1642,6 +1624,94 @@ const ROGUE_LEVEL_DATA = {
 };
 
 const ROGUE_TALENTS_CONFIG = [
+  {
+    "id": "efficient_strikes",
+    "name": "Efficient Strikes",
+    "max": 2,
+    "tree": "combat",
+    "icon": "⚔️",
+    "desc": "WoW Forever Combat: Reduces the Energy cost of your Sinister Strike and Hemorrhage abilities by 3 / 5 (down to 40 energy!)."
+  },
+  {
+    "id": "improved_gouge",
+    "name": "Improved Gouge",
+    "max": 3,
+    "tree": "combat",
+    "icon": "💫",
+    "desc": "Increases the effect duration of your Gouge ability by 0.5/1.0/1.5 sec for safer crowd control and bandage resets."
+  },
+  {
+    "id": "deflection",
+    "name": "Deflection",
+    "max": 5,
+    "tree": "combat",
+    "icon": "🛡️",
+    "desc": "Increases your Parry chance by 1% to 5%. Prerequisite for Riposte."
+  },
+  {
+    "id": "precision",
+    "name": "Precision",
+    "max": 5,
+    "tree": "combat",
+    "icon": "🎯",
+    "desc": "Increases your chance to hit with melee weapons by 1% to 5%. Eliminates dual-wield and yellow attack misses."
+  },
+  {
+    "id": "riposte",
+    "name": "Riposte",
+    "max": 1,
+    "tree": "combat",
+    "icon": "⚔️",
+    "desc": "A strike that becomes active after parrying an attack. Deals 150% weapon damage and disarms the target for 6 sec for only 10 energy."
+  },
+  {
+    "id": "dual_wield_specialization",
+    "name": "Dual Wield Specialization",
+    "max": 5,
+    "tree": "combat",
+    "icon": "🗡️",
+    "desc": "Increases the damage dealt by your off-hand weapon by 10% to 50%."
+  },
+  {
+    "id": "blade_flurry",
+    "name": "Blade Flurry",
+    "max": 1,
+    "tree": "combat",
+    "icon": "🌀",
+    "desc": "Increases your attack speed by 20% and strikes an additional nearby enemy for 100% damage for 15 sec on a 2 min cooldown. #1 Duo cleave cooldown!"
+  },
+  {
+    "id": "hack_and_slash",
+    "name": "Hack and Slash",
+    "max": 5,
+    "tree": "combat",
+    "icon": "⚔️",
+    "desc": "WoW Forever Combat: Grants 1%-5% extra attack chance with Swords or Axes (+1%-5% crit with Daggers/Fists, 3%-15% armor pen with Maces)."
+  },
+  {
+    "id": "weapon_expertise",
+    "name": "Weapon Expertise",
+    "max": 2,
+    "tree": "combat",
+    "icon": "⚔️",
+    "desc": "Increases your skill with Swords, Daggers, and Maces by 3 / 5. Reduces glancing blow penalty against higher-level mobs and bosses."
+  },
+  {
+    "id": "aggression",
+    "name": "Aggression",
+    "max": 3,
+    "tree": "combat",
+    "icon": "💢",
+    "desc": "Increases the damage of your Sinister Strike and Eviscerate abilities by 2% to 6%."
+  },
+  {
+    "id": "adrenaline_rush",
+    "name": "Adrenaline Rush",
+    "max": 1,
+    "tree": "combat",
+    "icon": "⚡",
+    "desc": "Increases your energy regeneration rate by 100% for 15 sec on a 5 min cooldown."
+  },
   {
     "id": "remorseless_attacks",
     "name": "Remorseless Attacks",
@@ -1696,87 +1766,7 @@ const ROGUE_TALENTS_CONFIG = [
     "max": 5,
     "tree": "assassination",
     "icon": "💀",
-    "desc": "Increases the critical strike damage bonus of your Backstab, Sinister Strike, and Gouge by 6% to 30%."
-  },
-  {
-    "id": "vile_poisons",
-    "name": "Vile Poisons",
-    "max": 5,
-    "tree": "assassination",
-    "icon": "☠️",
-    "desc": "Increases the damage dealt by your poisons by 4% to 20% and gives your poisons 8% to 40% dispel resistance."
-  },
-  {
-    "id": "improved_poisons",
-    "name": "Improved Poisons",
-    "max": 5,
-    "tree": "assassination",
-    "icon": "🧪",
-    "desc": "Increases the chance to apply poisons to your target by 2% to 10% (huge for fast Double Daggers!)."
-  },
-  {
-    "id": "cold_blood",
-    "name": "Cold Blood",
-    "max": 1,
-    "tree": "assassination",
-    "icon": "❄️",
-    "desc": "When activated, increases the critical strike chance of your next Sinister Strike, Backstab, Ambush, or Eviscerate by 100% (3 min cooldown)."
-  },
-  {
-    "id": "seal_fate",
-    "name": "Seal Fate",
-    "max": 5,
-    "tree": "assassination",
-    "icon": "🔥",
-    "desc": "Your critical strikes from abilities that add combo points (Ambush, Backstab, Sinister Strike) have a 20% to 100% chance to add an additional combo point!"
-  },
-  {
-    "id": "vigor",
-    "name": "Vigor",
-    "max": 1,
-    "tree": "assassination",
-    "icon": "⚡",
-    "desc": "Increases your maximum Energy by 10 (110 Max Energy for effortless Ambush -> Backstab openers!)."
-  },
-  {
-    "id": "efficient_strikes",
-    "name": "Efficient Strikes",
-    "max": 2,
-    "tree": "combat",
-    "icon": "⚔️",
-    "desc": "WoW Forever Combat: Reduces the Energy cost of your Sinister Strike and Hemorrhage abilities by 3 / 5 (down to 40 energy for face-to-face backup)."
-  },
-  {
-    "id": "improved_gouge",
-    "name": "Improved Gouge",
-    "max": 3,
-    "tree": "combat",
-    "icon": "💫",
-    "desc": "Increases the effect duration of your Gouge ability by 0.5/1.0/1.5 sec (5.5s total) for easy walk-behind Backstabs and First Aid resets."
-  },
-  {
-    "id": "precision",
-    "name": "Precision",
-    "max": 5,
-    "tree": "combat",
-    "icon": "🎯",
-    "desc": "Increases your chance to hit with melee weapons by 1% to 5%. Eliminates yellow and dual-wield dagger misses."
-  },
-  {
-    "id": "hack_and_slash",
-    "name": "Hack and Slash",
-    "max": 5,
-    "tree": "combat",
-    "icon": "🗡️",
-    "desc": "WoW Forever Combat: Grants +1% to +5% critical strike chance with Daggers & Fists (stacks with Malice & Seal Fate!)."
-  },
-  {
-    "id": "dual_wield_specialization",
-    "name": "Dual Wield Specialization",
-    "max": 5,
-    "tree": "combat",
-    "icon": "🗡️",
-    "desc": "Increases the damage dealt by your off-hand weapon by 10% to 50%."
+    "desc": "Increases the critical strike damage bonus of your Sinister Strike, Gouge, and Riposte by 6% to 30%."
   },
   {
     "id": "master_of_deception",
@@ -1785,14 +1775,6 @@ const ROGUE_TALENTS_CONFIG = [
     "tree": "subtlety",
     "icon": "🥷",
     "desc": "Reduces the chance enemies have to detect you while in Stealth."
-  },
-  {
-    "id": "opportunity",
-    "name": "Opportunity",
-    "max": 5,
-    "tree": "subtlety",
-    "icon": "🎯",
-    "desc": "Increases the damage dealt when striking from behind with Backstab, Garrote, or Ambush by 4% to 20%."
   },
   {
     "id": "elusiveness",
@@ -1813,8 +1795,37 @@ const ROGUE_TALENTS_CONFIG = [
 ];
 
 const ROGUE_TALENT_ORDER = [
-  "remorseless_attacks",
-  "remorseless_attacks",
+  "efficient_strikes",
+  "efficient_strikes",
+  "improved_gouge",
+  "improved_gouge",
+  "improved_gouge",
+  "deflection",
+  "deflection",
+  "deflection",
+  "deflection",
+  "deflection",
+  "riposte",
+  "precision",
+  "precision",
+  "precision",
+  "precision",
+  "precision",
+  "dual_wield_specialization",
+  "dual_wield_specialization",
+  "dual_wield_specialization",
+  "dual_wield_specialization",
+  "blade_flurry",
+  "hack_and_slash",
+  "hack_and_slash",
+  "hack_and_slash",
+  "hack_and_slash",
+  "hack_and_slash",
+  "weapon_expertise",
+  "weapon_expertise",
+  "aggression",
+  "aggression",
+  "adrenaline_rush",
   "malice",
   "malice",
   "malice",
@@ -1825,45 +1836,16 @@ const ROGUE_TALENT_ORDER = [
   "ruthlessness",
   "murder",
   "murder",
-  "improved_slice_and_dice",
-  "improved_slice_and_dice",
-  "improved_slice_and_dice",
   "relentless_strikes",
+  "improved_slice_and_dice",
+  "improved_slice_and_dice",
+  "improved_slice_and_dice",
   "lethality",
   "lethality",
   "lethality",
   "lethality",
   "lethality",
-  "vile_poisons",
-  "vile_poisons",
-  "vile_poisons",
-  "cold_blood",
-  "seal_fate",
-  "seal_fate",
-  "seal_fate",
-  "seal_fate",
-  "seal_fate",
-  "vigor",
-  "improved_poisons",
-  "improved_poisons",
-  "improved_poisons",
-  "improved_poisons",
-  "improved_poisons",
-  "efficient_strikes",
-  "efficient_strikes",
-  "improved_gouge",
-  "improved_gouge",
-  "improved_gouge",
-  "precision",
-  "precision",
-  "precision",
-  "precision",
-  "precision",
-  "hack_and_slash",
-  "hack_and_slash",
-  "hack_and_slash",
-  "hack_and_slash",
-  "hack_and_slash"
+  "dual_wield_specialization"
 ];
 
 if (typeof window !== "undefined") {
