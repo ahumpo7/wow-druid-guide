@@ -553,16 +553,19 @@ function buildCharacterGear(equipMap, targetClass, charName, level) {
  * Direct HTTPS GitHub Gist fetcher.
  */
 function fetchRemoteGist() {
+  const token = getGitHubToken();
   return new Promise((resolve) => {
+    const headers = {
+      'User-Agent': 'WoW-Sync-Tool',
+      'Accept': 'application/vnd.github.v3+json'
+    };
+    if (token) headers['Authorization'] = `token ${token}`;
     const options = {
       hostname: 'api.github.com',
       port: 443,
       path: `/gists/${GIST_ID}`,
       method: 'GET',
-      headers: {
-        'User-Agent': 'WoW-Sync-Tool',
-        'Accept': 'application/vnd.github.v3+json'
-      },
+      headers,
       timeout: 6000
     };
 
@@ -822,15 +825,14 @@ async function runSync() {
   function shouldPreferRemote(rawLocal, remoteChar) {
     if (!remoteChar || !remoteChar.name || remoteChar.name === 'Malakor') return false;
     if (!rawLocal) return true;
-    // Never downgrade the same character to a lower level (in either direction)
-    if ((rawLocal.name || '').toLowerCase() === (remoteChar.name || '').toLowerCase()) {
-      if ((remoteChar.level || 0) > (rawLocal.level || 0)) return true;
-      if ((rawLocal.level || 0) > (remoteChar.level || 0)) return false;
-    }
     const localUpd = rawLocal.updatedAt || 0;
     const remoteUpd = remoteChar.updatedAt || 0;
-    // Prefer whichever character was reloaded/updated more recently (unless remote is an explicitly older Horde character)
-    if (remoteUpd > localUpd) return true;
+    // Live WoWGuide/BagBrother timestamp always wins when both have timestamps
+    if (localUpd > 0 && remoteUpd > 0) {
+      return remoteUpd > localUpd;
+    }
+    // If local only came from BagBrother (no timestamp), prefer remote unless local level is higher
+    if (remoteUpd > localUpd && (remoteChar.level || 0) >= (rawLocal.level || 0)) return true;
     if (!isAllianceChar(rawLocal) && isAllianceChar(remoteChar)) return true;
     return false;
   }
