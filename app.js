@@ -1248,16 +1248,16 @@ function renderRotations() {
   } else if (activeClass === "rogue") {
     container.innerHTML = `
       <div class="guide-card">
-        <h3>🗡️ Master WoW Forever Combat Rotation (Level 10–60)</h3>
-        <p style="color: var(--text-muted); margin-bottom: 12px;">Sustained physical DPS with sticky Combo Points, Shank energy regen, and Hack and Slash:</p>
+        <h3>🗡️ Master WoW Forever Assassination Double-Dagger Rotation (Level 10–60)</h3>
+        <p style="color: var(--text-muted); margin-bottom: 12px;">High-crit stealth openers, double-dagger poison procs, Shank energy weave, and Cold Blood finishers:</p>
         <ol style="padding-left: 20px; line-height: 1.8;">
-          <li><strong>Poisons &amp; Stones:</strong> ALWAYS keep Instant Poison on both weapons (stacks with sharpening stones in WoW Forever!).</li>
-          <li><strong>Opener:</strong> Open from Stealth with Cheap Shot (4s stun) or 40-Energy Sinister Strike (Improved Sinister Strike 2/2).</li>
-          <li><strong>Slice and Dice:</strong> Spend 1-2 Combo Points to activate Slice and Dice (+20% to +30% attack speed). KEEP IT UP 100%!</li>
-          <li><strong>Shank (Level 24+):</strong> Weave Shank on cooldown for off-hand energy generation and extra poison procs!</li>
-          <li><strong>Riposte on Parry (Level 20+):</strong> Whenever you parry, press Riposte immediately (150% weapon damage + 6s disarm!).</li>
-          <li><strong>Finisher:</strong> Spend 4-5 Combo Points on Eviscerate (unused Combo Points stick across target swaps in WoW Forever!).</li>
-          <li><strong>Double Pulls / Packs:</strong> Pop Blade Flurry (Lvl 30) + Adrenaline Rush (Lvl 40) with Hack and Slash Swords/Axes!</li>
+          <li><strong>Poisons &amp; Stones:</strong> ALWAYS coat BOTH daggers with Instant Poison / Deadly Poison (stacks with sharpening stones in WoW Forever!).</li>
+          <li><strong>Stealth Opener:</strong> Open from behind with <strong>Ambush</strong> (or <strong>Backstab</strong> early on) — fueled by <em>Remorseless Attacks</em> (+40% crit) &amp; <em>Seal Fate</em>!</li>
+          <li><strong>Slice and Dice:</strong> Keep Slice and Dice active 100% of the time so your fast off-hand dagger triggers nonstop poison procs!</li>
+          <li><strong>Gouge &rarr; Backstab:</strong> Use <strong>Gouge</strong> (5.5s with <em>Improved Gouge</em>), step behind the mob, and land a massive <strong>Backstab</strong> (+30% crit damage from <em>Lethality</em>!).</li>
+          <li><strong>Shank (Level 24+):</strong> Weave <strong>Shank</strong> on cooldown with your fast off-hand dagger for bonus energy and poison procs!</li>
+          <li><strong>Cold Blood + Finisher:</strong> Spend 5 Combo Points on <strong>Eviscerate</strong> (refunds 25 energy with <em>Relentless Strikes</em>; pair with <strong>Cold Blood</strong> for a 100% crit!).</li>
+          <li><strong>Face-to-Face Backup:</strong> When unable to get behind a mob, use 40-Energy <strong>Sinister Strike</strong> (<em>Efficient Strikes 2/2</em>).</li>
         </ol>
       </div>
     `;

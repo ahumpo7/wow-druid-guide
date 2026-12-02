@@ -1194,18 +1194,18 @@ const ROGUE_LEVEL_DATA = {
     ]
   },
   "46": {
-    "title": "Improved Sinister Strike (1/2) & Searing Gorge",
+    "title": "Efficient Strikes (1/2) & Searing Gorge",
     "zone": "Searing Gorge (Thorium Point)",
     "zoneRange": "45-50",
     "hubs": "Thorium Point (Flight Master)",
     "zoneInstructions": "MAX MALICE! +5% Critical Strike chance with all attacks and abilities! Travel to Searing Gorge and clear Dark Iron Dwarves and Golems at the Cauldron.",
     "talent": {
-      "name": "Improved Sinister Strike",
+      "name": "Efficient Strikes",
       "rank": "1/2",
       "tree": "combat",
-      "why": "Reduces the Energy cost of your Sinister Strike ability by 3 / 5 (down to 40 energy for face-to-face backup)."
+      "why": "WoW Forever Combat: Reduces the Energy cost of your Sinister Strike and Hemorrhage abilities by 3 / 5 (down to 40 energy for face-to-face backup)."
     },
-    "talentNote": "Invest point into Improved Sinister Strike (1/2) in COMBAT for Double-Dagger burst and poison synergy.",
+    "talentNote": "Invest point into Efficient Strikes (1/2) in COMBAT for Double-Dagger burst and poison synergy.",
     "trainerTrain": [
       "Deadly Poison (Rank 3)",
       "Rupture (Rank 3)",
@@ -1221,18 +1221,18 @@ const ROGUE_LEVEL_DATA = {
     "dungeonGear": []
   },
   "47": {
-    "title": "Improved Sinister Strike (2/2) & Tanaris South Dunes",
+    "title": "Efficient Strikes (2/2) & Tanaris South Dunes",
     "zone": "Tanaris (Southbreak Shore & Thistleshrub)",
     "zoneRange": "45-50",
     "hubs": "Gadgetzan",
     "zoneInstructions": "Clear south Tanaris. Complete 'Tooga's Quest' and pirate camps. Pickpocket southsea pirates for Mageweave and lockboxes.",
     "talent": {
-      "name": "Improved Sinister Strike",
+      "name": "Efficient Strikes",
       "rank": "2/2",
       "tree": "combat",
-      "why": "Reduces the Energy cost of your Sinister Strike ability by 3 / 5 (down to 40 energy for face-to-face backup)."
+      "why": "WoW Forever Combat: Reduces the Energy cost of your Sinister Strike and Hemorrhage abilities by 3 / 5 (down to 40 energy for face-to-face backup)."
     },
-    "talentNote": "Invest point into Improved Sinister Strike (2/2) in COMBAT for Double-Dagger burst and poison synergy.",
+    "talentNote": "Invest point into Efficient Strikes (2/2) in COMBAT for Double-Dagger burst and poison synergy.",
     "trainerTrain": [],
     "trainerSkip": [],
     "rotation": [
@@ -1467,18 +1467,18 @@ const ROGUE_LEVEL_DATA = {
     "dungeonGear": []
   },
   "56": {
-    "title": "Dagger Specialization (1/5) & Eastern Plaguelands",
+    "title": "Hack and Slash (1/5) & Eastern Plaguelands",
     "zone": "Eastern Plaguelands (Light's Hope Chapel)",
     "zoneRange": "55-60",
     "hubs": "Light's Hope Chapel (Flight Master)",
     "zoneInstructions": "Ride east into Eastern Plaguelands. Secure Light's Hope Chapel Flight Path. Complete 'The Restless Souls', 'Carrion Grub Apocalypse', and 'Zaeldron's Head'.",
     "talent": {
-      "name": "Dagger Specialization",
+      "name": "Hack and Slash",
       "rank": "1/5",
       "tree": "combat",
-      "why": "Increases your chance to get a critical strike with Daggers by 1% to 5% (stacks with Malice & Seal Fate!)."
+      "why": "WoW Forever Combat: Grants +1% to +5% critical strike chance with Daggers & Fists (stacks with Malice & Seal Fate!)."
     },
-    "talentNote": "Invest point into Dagger Specialization (1/5) in COMBAT for Double-Dagger burst and poison synergy.",
+    "talentNote": "Invest point into Hack and Slash (1/5) in COMBAT for Double-Dagger burst and poison synergy.",
     "trainerTrain": [
       "Eviscerate (Rank 8)",
       "Ambush (Rank 5)",
@@ -1494,18 +1494,18 @@ const ROGUE_LEVEL_DATA = {
     "dungeonGear": []
   },
   "57": {
-    "title": "Dagger Specialization (2/5) & Distracting Dagger Quest",
+    "title": "Hack and Slash (2/5) & Distracting Dagger Quest",
     "zone": "Western Plaguelands (Scholomance / Caer Darrow)",
     "zoneRange": "55-60",
     "hubs": "Chillwind Camp, Caer Darrow",
     "zoneInstructions": "Run Dire Maul West (Prince Tortheldrin) for DISTRACTING DAGGER (Speed 1.30, +6 Dagger Skill) and Stratholme (Baron Rivendare) for BONESCRAPER (Speed 1.40, +30 AP) — premier pre-raid off-hand daggers!",
     "talent": {
-      "name": "Dagger Specialization",
+      "name": "Hack and Slash",
       "rank": "2/5",
       "tree": "combat",
-      "why": "Increases your chance to get a critical strike with Daggers by 1% to 5% (stacks with Malice & Seal Fate!)."
+      "why": "WoW Forever Combat: Grants +1% to +5% critical strike chance with Daggers & Fists (stacks with Malice & Seal Fate!)."
     },
-    "talentNote": "Invest point into Dagger Specialization (2/5) in COMBAT for Double-Dagger burst and poison synergy.",
+    "talentNote": "Invest point into Hack and Slash (2/5) in COMBAT for Double-Dagger burst and poison synergy.",
     "trainerTrain": [],
     "trainerSkip": [],
     "rotation": [
@@ -1532,18 +1532,18 @@ const ROGUE_LEVEL_DATA = {
     ]
   },
   "58": {
-    "title": "Dagger Specialization (3/5) & Blackrock Depths",
+    "title": "Hack and Slash (3/5) & Blackrock Depths",
     "zone": "Blackrock Depths (BRD)",
     "zoneRange": "55-60",
     "hubs": "Thorium Point, Morgan's Vigil",
     "zoneInstructions": "Start running Blackrock Depths! Clear the Ring of Law, General Angerforge, and Emperor Dagran Thaurissan. Target: Hand of Justice (+20 AP, 2% extra attack chance!). Complete Onyxia attunement chain.",
     "talent": {
-      "name": "Dagger Specialization",
+      "name": "Hack and Slash",
       "rank": "3/5",
       "tree": "combat",
-      "why": "Increases your chance to get a critical strike with Daggers by 1% to 5% (stacks with Malice & Seal Fate!)."
+      "why": "WoW Forever Combat: Grants +1% to +5% critical strike chance with Daggers & Fists (stacks with Malice & Seal Fate!)."
     },
-    "talentNote": "Invest point into Dagger Specialization (3/5) in COMBAT for Double-Dagger burst and poison synergy.",
+    "talentNote": "Invest point into Hack and Slash (3/5) in COMBAT for Double-Dagger burst and poison synergy.",
     "trainerTrain": [
       "Sprint (Rank 3)",
       "Instant Poison (Rank 6)",
@@ -1567,18 +1567,18 @@ const ROGUE_LEVEL_DATA = {
     ]
   },
   "59": {
-    "title": "Dagger Specialization (4/5) & Final Push to 60!",
+    "title": "Hack and Slash (4/5) & Final Push to 60!",
     "zone": "Stratholme & Scholomance",
     "zoneRange": "55-60",
     "hubs": "Light's Hope Chapel",
     "zoneInstructions": "Final level before 60! Run Stratholme Live and Undead sides for Cape of the Black Baron (+15 Agi, +20 AP) and Shadowcraft Armor pieces. Turn in all high-level dungeon quests.",
     "talent": {
-      "name": "Dagger Specialization",
+      "name": "Hack and Slash",
       "rank": "4/5",
       "tree": "combat",
-      "why": "Increases your chance to get a critical strike with Daggers by 1% to 5% (stacks with Malice & Seal Fate!)."
+      "why": "WoW Forever Combat: Grants +1% to +5% critical strike chance with Daggers & Fists (stacks with Malice & Seal Fate!)."
     },
-    "talentNote": "Invest point into Dagger Specialization (4/5) in COMBAT for Double-Dagger burst and poison synergy.",
+    "talentNote": "Invest point into Hack and Slash (4/5) in COMBAT for Double-Dagger burst and poison synergy.",
     "trainerTrain": [],
     "trainerSkip": [],
     "rotation": [
@@ -1604,12 +1604,12 @@ const ROGUE_LEVEL_DATA = {
     "hubs": "Stormwind (SI:7), Ironforge",
     "zoneInstructions": "CONGRATULATIONS! You have conquered Classic WoW and reached Level 60 as an Assassination Double-Dagger Rogue! 1) Train max rank abilities: Backstab Rank 8, Ambush Rank 6, Eviscerate Rank 8, Instant Poison VI. 2) Equip Barman Shanker / Heartseeker (Main Hand) and Distracting Dagger / Bonescraper (Off-Hand). 3) Complete Devilsaur 2-piece set (+2% Hit, +74 AP!). 4) Get attuned for Molten Core and Onyxia's Lair!",
     "talent": {
-      "name": "Dagger Specialization",
+      "name": "Hack and Slash",
       "rank": "5/5",
       "tree": "combat",
-      "why": "Increases your chance to get a critical strike with Daggers by 1% to 5% (stacks with Malice & Seal Fate!)."
+      "why": "WoW Forever Combat: Grants +1% to +5% critical strike chance with Daggers & Fists (stacks with Malice & Seal Fate!)."
     },
-    "talentNote": "Invest point into Dagger Specialization (5/5) in COMBAT for Double-Dagger burst and poison synergy.",
+    "talentNote": "Invest point into Hack and Slash (5/5) in COMBAT for Double-Dagger burst and poison synergy.",
     "trainerTrain": [
       "Sinister Strike (Rank 9)",
       "Eviscerate (Rank 9)",
@@ -1739,12 +1739,12 @@ const ROGUE_TALENTS_CONFIG = [
     "desc": "Increases your maximum Energy by 10 (110 Max Energy for effortless Ambush -> Backstab openers!)."
   },
   {
-    "id": "improved_sinister_strike",
-    "name": "Improved Sinister Strike",
+    "id": "efficient_strikes",
+    "name": "Efficient Strikes",
     "max": 2,
     "tree": "combat",
     "icon": "⚔️",
-    "desc": "Reduces the Energy cost of your Sinister Strike ability by 3 / 5 (down to 40 energy for face-to-face backup)."
+    "desc": "WoW Forever Combat: Reduces the Energy cost of your Sinister Strike and Hemorrhage abilities by 3 / 5 (down to 40 energy for face-to-face backup)."
   },
   {
     "id": "improved_gouge",
@@ -1763,12 +1763,12 @@ const ROGUE_TALENTS_CONFIG = [
     "desc": "Increases your chance to hit with melee weapons by 1% to 5%. Eliminates yellow and dual-wield dagger misses."
   },
   {
-    "id": "dagger_specialization",
-    "name": "Dagger Specialization",
+    "id": "hack_and_slash",
+    "name": "Hack and Slash",
     "max": 5,
     "tree": "combat",
     "icon": "🗡️",
-    "desc": "Increases your chance to get a critical strike with Daggers by 1% to 5% (stacks with Malice & Seal Fate!)."
+    "desc": "WoW Forever Combat: Grants +1% to +5% critical strike chance with Daggers & Fists (stacks with Malice & Seal Fate!)."
   },
   {
     "id": "dual_wield_specialization",
@@ -1849,8 +1849,8 @@ const ROGUE_TALENT_ORDER = [
   "improved_poisons",
   "improved_poisons",
   "improved_poisons",
-  "improved_sinister_strike",
-  "improved_sinister_strike",
+  "efficient_strikes",
+  "efficient_strikes",
   "improved_gouge",
   "improved_gouge",
   "improved_gouge",
@@ -1859,11 +1859,11 @@ const ROGUE_TALENT_ORDER = [
   "precision",
   "precision",
   "precision",
-  "dagger_specialization",
-  "dagger_specialization",
-  "dagger_specialization",
-  "dagger_specialization",
-  "dagger_specialization"
+  "hack_and_slash",
+  "hack_and_slash",
+  "hack_and_slash",
+  "hack_and_slash",
+  "hack_and_slash"
 ];
 
 if (typeof window !== "undefined") {
