@@ -279,8 +279,16 @@ function switchActiveCharacter(targetClass) {
   // Update branding titles
   updateHeaderBranding(charProfile);
 
-  // Align Talents State
+  // Align Talents State (auto-migrate stale talent IDs or outdated builds)
+  const talentVerKey = `wow_${activeClass}_talents_ver`;
+  const targetTalentVer = activeClass === "rogue" ? "wf_duo_combat_v2" : "wf_v1";
   userTalentsState = safeGetJSON(`wow_${activeClass}_talents`, {});
+  const validIds = new Set(ACTIVE_TALENTS_CONFIG.map(t => t.id));
+  const hasStaleId = Object.keys(userTalentsState).some(id => !validIds.has(id));
+  if (localStorage.getItem(talentVerKey) !== targetTalentVer || hasStaleId) {
+    userTalentsState = {};
+    try { localStorage.setItem(talentVerKey, targetTalentVer); } catch (_) {}
+  }
   if (Object.keys(userTalentsState).length === 0 && currentLevel >= 10) {
     autoLearnTalentsToCurrentLevel(false);
   }
@@ -657,9 +665,10 @@ function renderLevel(lvl) {
 
 // Talent System
 function getTotalTalentsSpent() {
+  const validIds = new Set(ACTIVE_TALENTS_CONFIG.map(t => t.id));
   let count = 0;
   for (const tid in userTalentsState) {
-    count += (userTalentsState[tid] || 0);
+    if (validIds.has(tid)) count += (userTalentsState[tid] || 0);
   }
   return count;
 }

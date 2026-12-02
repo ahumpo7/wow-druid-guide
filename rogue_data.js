@@ -1781,6 +1781,38 @@ const ROGUE_TALENTS_CONFIG = [
     "tree": "assassination",
     "icon": "❄️",
     "desc": "WoW Forever Assassination: Guarantees a 100% critical strike on your next Sinister Strike, Eviscerate, Backstab, or Ambush (3 min cooldown)."
+  },
+  {
+    "id": "master_of_deception",
+    "name": "Master of Deception",
+    "max": 5,
+    "tree": "subtlety",
+    "icon": "🥷",
+    "desc": "WoW Forever Subtlety: Reduces the chance enemies have to detect you while in Stealth."
+  },
+  {
+    "id": "opportunity",
+    "name": "Opportunity",
+    "max": 5,
+    "tree": "subtlety",
+    "icon": "🎯",
+    "desc": "WoW Forever Subtlety: Increases the damage dealt when striking from behind with Backstab, Garrote, or Ambush."
+  },
+  {
+    "id": "elusiveness",
+    "name": "Elusiveness",
+    "max": 2,
+    "tree": "subtlety",
+    "icon": "👟",
+    "desc": "WoW Forever Subtlety: Reduces the cooldown of your Evasion, Vanish, and Blind abilities."
+  },
+  {
+    "id": "camouflage",
+    "name": "Camouflage",
+    "max": 5,
+    "tree": "subtlety",
+    "icon": "🍃",
+    "desc": "WoW Forever Subtlety: Increases your speed while stealthed and reduces the cooldown of Stealth."
   }
 ];
 
