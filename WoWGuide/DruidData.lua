@@ -1,4 +1,4 @@
--- WoW Forever: Complete Horde Druid Leveling Codex (Levels 1-60)
+-- WoW Forever: Complete Alliance Druid Leveling Codex (Levels 1-60)
 local addonName, addonTable = ...
 WoWGuide_Druid = WoWGuide_Druid or {}
 if addonTable then addonTable.Druid = WoWGuide_Druid end

@@ -95,7 +95,7 @@ function generateWarlockLua() {
   out += `  { lvl = 1, title = "The Mind's Eye (Summon Imp)", zone = "Northshire Valley (Elwynn Forest)", npc = "Drusilla La Salle", desc = "Complete the summoning ritual in Northshire Abbey to bind your first demon minion, the Imp." },\n`;
   out += `  { lvl = 10, title = "The Binding (Summon Voidwalker)", zone = "Stormwind (The Slaughtered Lamb)", npc = "Gakin the Darkbinder", desc = "Speak to Gakin the Darkbinder in Stormwind's Mage Quarter, summon and defeat the Voidwalker, and bind it as your personal tank minion!" },\n`;
   out += `  { lvl = 20, title = "The Binding (Summon Succubus)", zone = "Stormwind / Wetlands / Ashenvale", npc = "Gakin the Darkbinder", desc = "Gather the Hearts of Wood and bind the Succubus for high solo DPS." },\n`;
-  out += `  { lvl = 30, title = "Tome of the Cabal (Summon Felhunter)", zone = "Stormwind / Ratchet / Thousand Needles", npc = "Strahad Farsan / Gakin", desc = "Gather the scattered pages of the Tome of the Cabal and summon your Felhunter minion!" },\n`;
+  out += `  { lvl = 30, title = "Tome of the Cabal (Summon Felhunter)", zone = "Stormwind / Ratchet / Hillsbrad", npc = "Strahad Farsan / Gakin", desc = "Gather the scattered pages of the Tome of the Cabal and summon your Felhunter minion!" },\n`;
   out += `  { lvl = 40, title = "Summon Felsteed (FREE 60% Mount!)", zone = "Stormwind / Ironforge Trainers", npc = "Warlock Trainers", desc = "Visit your Warlock trainer to receive your Level 40 Felsteed mount directly - completely free with zero gold cost!" },\n`;
   out += `  { lvl = 50, title = "Infernal Minion & Niby the Almighty", zone = "Felwood (Jaedenar)", npc = "Niby the Almighty", desc = "Complete the infernal core retrieval in Jaedenar to learn how to call down a blazing Infernal from the sky!" },\n`;
   out += `  { lvl = 60, title = "Dreadsteed of Xoroth (Epic 100% Mount)", zone = "Burning Steppes / Dire Maul / Scholomance", npc = "Mor'zul Bloodbringer", desc = "Epic multi-dungeon quest line to summon and defeat the Dreadsteed of Xoroth for your 100% speed fiery epic mount." }\n`;
@@ -187,7 +187,7 @@ function generateRogueLua() {
 }
 
 function generateDruidLua() {
-  let out = `-- WoW Forever: Complete Horde Druid Leveling Codex (Levels 1-60)\n`;
+  let out = `-- WoW Forever: Complete Alliance Druid Leveling Codex (Levels 1-60)\n`;
   out += `local addonName, addonTable = ...\n`;
   out += `WoWGuide_Druid = WoWGuide_Druid or {}\n`;
   out += `if addonTable then addonTable.Druid = WoWGuide_Druid end\n`;
