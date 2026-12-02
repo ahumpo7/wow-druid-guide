@@ -890,7 +890,7 @@ async function runSync() {
       level: rawLocalRogue.level,
       money: rawLocalRogue.money,
       updatedAt: rawLocalRogue.updatedAt || 0,
-      spec: "Combat Swords / Daggers",
+      spec: "Assassination Double Daggers",
       liveGear: rogueGear,
       professions: rogueProfessions,
       syncedAt: new Date().toISOString()
@@ -908,7 +908,7 @@ async function runSync() {
       level: 2,
       money: 0,
       updatedAt: 0,
-      spec: "Combat Swords / Daggers",
+      spec: "Assassination Double Daggers",
       liveGear: buildCharacterGear({}, 'rogue', 'Peppeppettie', 2),
       professions: extractProfessions(discovered.consolePath, discovered.generalLogPath, 'rogue'),
       syncedAt: new Date().toISOString()
