@@ -190,7 +190,7 @@ WoWGuide_Rogue.levels = {
     trainerTrain = {},
     rotation = {"Dual Wield Double Daggers! Open from behind with Backstab -> Sinister Strike to 3-4 CP", "Keep Slice and Dice active for fast double-dagger attacks -> finish with Eviscerate", "Gouge (4s) -> walk behind enemy -> Backstab for massive burst!"},
     dungeonGear = {
-      { name = "Beholder's Eye", quality = "uncommon", source = "Wandering Eye of Kilrogg", stats = "14-26 Dmg, 11.1 DPS, +2 Agi, +1 Stam", tip = "Live equipped on Phana!" },
+      { name = "Beholder's Eye", quality = "uncommon", source = "Wandering Eye of Kilrogg", stats = "14-26 Dmg, 11.1 DPS, +2 Agi, +1 Stam", tip = "Live equipped on Peppeppettie!" },
     }
   },
   [14] = {

@@ -284,7 +284,7 @@ const ROGUE_LEVEL_DATA = {
         "quality": "uncommon",
         "source": "Wandering Eye of Kilrogg",
         "stats": "14-26 Dmg, 11.1 DPS, +2 Agi, +1 Stam",
-        "tip": "Live equipped on Phana!"
+        "tip": "Live equipped on Peppeppettie!"
       }
     ]
   },

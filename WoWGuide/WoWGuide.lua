@@ -828,7 +828,7 @@ function WoWGuide:RefreshView()
         table.insert(rotLines, "- Level 20+ (Succubus): Highest solo DPS! Pair with Drain Life for zero downtime.")
         table.insert(rotLines, "")
         table.insert(rotLines, ColorText("Infinite Mana / Zero Downtime Rule:", "4ADE80"))
-        table.insert(rotLines, "- Never drink water! Kill mob -> Drain Soul for 100% mana regen -> Life Tap -> First Aid Bandage / Cannibalize!")
+        table.insert(rotLines, "- Never drink water! Kill mob -> Drain Soul for 100% mana regen -> Life Tap -> First Aid Bandage!")
       elseif selectedClass == "DRUID" then
         table.insert(rotLines, ColorText("Alliance Feral Druid Solo Strategy:", "FF7D0A"))
         table.insert(rotLines, "- Level 1-9: Wrath pull -> Moonfire -> Melee. Cast Rejuvenation to keep healing.")

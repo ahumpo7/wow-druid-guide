@@ -342,6 +342,9 @@ function updateHeaderBranding(charProfile) {
     raceSpan.textContent = raceText;
   }
 
+  const raceBadge = document.getElementById("paperdollRaceBadge");
+  if (raceBadge) raceBadge.textContent = raceText;
+
   // Header Pill
   const headerName = document.getElementById("headerCharName");
   if (headerName) headerName.textContent = name;
@@ -398,9 +401,9 @@ window.quickStepLevel = quickStepLevel;
 function renderLevel(lvl) {
   const data = ACTIVE_LEVEL_DATA[lvl] || {
     title: `Level ${lvl} Progression`,
-    zone: "The Barrens & Contested Territories",
+    zone: "Contested Territories",
     zoneRange: `${Math.max(1, lvl - 2)}-${lvl + 2}`,
-    hubs: "Horde Outposts",
+    hubs: "Alliance Outposts",
     zoneInstructions: `Continue questing through your level ${lvl} bracket. Keep your gear, trainer spells, and First Aid updated.`,
     talent: null,
     talentNote: lvl < 10 ? "Talents unlock at Level 10." : "Allocate your talent point in the Talent Build tab.",
@@ -1191,7 +1194,7 @@ function renderClassQuests() {
     { lvl: 1, title: "The Mind's Eye (Summon Imp)", zone: "Northshire Valley (Elwynn Forest)", npc: "Drusilla La Salle", desc: "Complete the summoning ritual in Northshire Abbey to bind your first demon minion, the Imp." },
     { lvl: 10, title: "The Binding (Summon Voidwalker)", zone: "Stormwind (The Slaughtered Lamb)", npc: "Gakin the Darkbinder", desc: "Speak to Gakin the Darkbinder in Stormwind's Mage Quarter, summon and defeat the Voidwalker, and bind it as your personal tank!" },
     { lvl: 20, title: "The Binding (Summon Succubus)", zone: "Stormwind / Wetlands / Ashenvale", npc: "Gakin the Darkbinder", desc: "Gather the Hearts of Wood and bind the Succubus for high solo DPS!" },
-    { lvl: 30, title: "Tome of the Cabal (Summon Felhunter)", zone: "Stormwind / Ratchet / Thousand Needles", npc: "Strahad Farsan / Gakin", desc: "Gather the scattered pages of the Tome of the Cabal and summon your Felhunter minion!" },
+    { lvl: 30, title: "Tome of the Cabal (Summon Felhunter)", zone: "Stormwind / Ratchet / Hillsbrad", npc: "Strahad Farsan / Gakin", desc: "Gather the scattered pages of the Tome of the Cabal and summon your Felhunter minion!" },
     { lvl: 40, title: "Summon Felsteed (FREE 60% Mount!)", zone: "Stormwind / Ironforge Trainers", npc: "Warlock Trainers", desc: "Visit your Warlock trainer to receive your Level 40 Felsteed mount directly - completely free!" },
     { lvl: 50, title: "Infernal Minion & Niby the Almighty", zone: "Felwood (Jaedenar)", npc: "Niby the Almighty", desc: "Complete the infernal core retrieval in Jaedenar to learn Summon Infernal!" },
     { lvl: 60, title: "Dreadsteed of Xoroth (Epic 100% Mount)", zone: "Burning Steppes / Dire Maul / Scholomance", npc: "Mor'zul Bloodbringer", desc: "Epic multi-dungeon quest line for your 100% speed fiery Dreadsteed mount." }
@@ -1369,7 +1372,7 @@ function renderProfessions() {
           <svg viewBox="0 0 24 24"><path d="M20.71 5.63l-2.34-2.34c-.39-.39-1.02-.39-1.41 0l-1.83 1.83 3.75 3.75 1.83-1.83c.39-.39.39-1.02 0-1.41zM3 17.25V21h3.75L17.81 9.94l-3.75-3.75L3 17.25z"/></svg>
           ${isWarlock ? "Tailoring & Enchanting 1–300 Speed Guide" : (isRogue ? "Skinning, Leatherworking & Poisons 1–300 Guide" : "Skinning & Leatherworking 1–300 Feral Guide")}
         </h3>
-        <span class="tag-badge" style="background: rgba(220, 38, 38, 0.2); color: #f87171;">Horde 1-300 Blueprint</span>
+        <span class="tag-badge" style="background: rgba(37, 99, 235, 0.2); color: #60a5fa;">Alliance 1-300 Blueprint</span>
       </div>
 
       <!-- Live Synced Professions Banner -->
@@ -1377,7 +1380,7 @@ function renderProfessions() {
         <div class="prof-sync-header">
           <div style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap;">
             <span class="sync-status-dot"></span>
-            <span class="prof-sync-title">Live Client Professions (${char.name || (isWarlock ? "Malakor" : (isRogue ? "Phana" : "Muataurgrumm"))})</span>
+            <span class="prof-sync-title">Live Client Professions (${char.name || (isWarlock ? "Jendy" : (isRogue ? "Peppeppettie" : "Chongo"))})</span>
           </div>
           <button type="button" class="btn-prof-sync" onclick="directSyncHeaderClick()">⚡ Re-Sync</button>
         </div>
@@ -1412,7 +1415,7 @@ function renderProfessions() {
         <div style="background: rgba(168, 85, 247, 0.08); padding: 18px; border-radius: var(--radius-md); border: 1px solid rgba(168, 85, 247, 0.3);">
           <h4 style="color: #c084fc; margin-bottom: 8px;">🧵 Tailoring Progression (Bags & Robe of the Void)</h4>
           <p style="font-size: 0.88rem; line-height: 1.6; color: #cbd5e1;">
-            • <strong>1–45:</strong> Bolt of Linen Cloth (Linen from Tirisfal/Silverpine)<br>
+            • <strong>1–45:</strong> Bolt of Linen Cloth (Linen from Elwynn Forest / Westfall)<br>
             • <strong>45–70:</strong> Heavy Linen Gloves & Linen Bag (6-slot bags for self)<br>
             • <strong>70–105:</strong> Woolen Bag (8-slot bags)<br>
             • <strong>105–150:</strong> Silk Bandage & Small Silk Pack (10-slot)<br>
@@ -1437,7 +1440,7 @@ function renderProfessions() {
         <div style="background: rgba(245, 158, 11, 0.08); padding: 18px; border-radius: var(--radius-md); border: 1px solid rgba(245, 158, 11, 0.3);">
           <h4 style="color: #fbbf24; margin-bottom: 8px;">🗡️ Skinning & Leatherworking (Devilsaur Pre-Raid BiS)</h4>
           <p style="font-size: 0.88rem; line-height: 1.6; color: #cbd5e1;">
-            • <strong>1–75:</strong> Light Leather from Barrens beasts (Plainstriders, raptors, boars).<br>
+            • <strong>1–75:</strong> Light Leather from Dun Morogh, Elwynn, and Loch Modan beasts (wolves, bears, boars).<br>
             • <strong>75–150:</strong> Medium Leather & craft Deviate Scale Belt (Level 18, +5 Agi, +6 Stam).<br>
             • <strong>150–225:</strong> Heavy Leather in Hillsbrad, Arathi, and Ashenvale.<br>
             • <strong>225–300:</strong> Thick & Rugged Leather in Feralas and Un'Goro.<br>
@@ -1459,11 +1462,11 @@ function renderProfessions() {
     html += `
       <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px;">
         <div style="background: rgba(255, 125, 10, 0.08); padding: 18px; border-radius: var(--radius-md); border: 1px solid rgba(255, 125, 10, 0.3);">
-          <h4 style="color: #ff7d0a; margin-bottom: 8px;">🐾 Skinning Progression (Beasts of Mulgore & Barrens)</h4>
+          <h4 style="color: #ff7d0a; margin-bottom: 8px;">🐾 Skinning Progression (Beasts of Teldrassil &amp; Darkshore)</h4>
           <p style="font-size: 0.88rem; line-height: 1.6; color: #cbd5e1;">
-            • <strong>1–75:</strong> Light Leather from Mulgore Plainstriders, wolves, and cougars.<br>
-            • <strong>75–150:</strong> Medium Leather & Deviate Scales in Wailing Caverns & The Barrens.<br>
-            • <strong>150–225:</strong> Heavy Leather in Thousand Needles and Desolace.<br>
+            • <strong>1–75:</strong> Light Leather from Zephras Isle, Teldrassil, and Darkshore beasts.<br>
+            • <strong>75–150:</strong> Medium Leather &amp; Deviate Scales in Darkshore, Duskwood, and Wetlands.<br>
+            • <strong>150–225:</strong> Heavy Leather in Desolace and Stranglethorn Vale.<br>
             • <strong>225–300:</strong> Thick & Rugged Leather in Feralas and Un'Goro Crater!
           </p>
         </div>
@@ -1482,7 +1485,7 @@ function renderProfessions() {
 
   html += `
     <div style="margin-top: 18px; background: rgba(0,0,0,0.25); padding: 14px; border-radius: var(--radius-md); border-left: 3px solid #10b981;">
-      <strong>🩹 Mandatory Secondary: First Aid:</strong> Never spend mana or energy healing! Heavy Wool, Silk, and Mageweave Bandages let you bandage immediately after crowd control (War Stomp / Bash for Druid, Gouge for Rogue, Fear for Warlock).
+      <strong>🩹 Mandatory Secondary: First Aid:</strong> Never spend mana or energy healing! Heavy Wool, Silk, and Mageweave Bandages let you bandage immediately after crowd control (Bash for Druid, Gouge for Rogue, Fear for Warlock).
     </div>
   </div>`;
 
@@ -1695,7 +1698,7 @@ function renderHordeMacros() {
         </div>
         <div class="macro-code">#showtooltip [stance:1/3] Faerie Fire (Feral); Faerie Fire
 /cast [stance:1/3] Faerie Fire (Feral); Faerie Fire</div>
-        <div class="macro-explain">Casts Faerie Fire (Feral) when in Cat or Bear Form, and regular caster Faerie Fire when in Tauren caster form!</div>
+        <div class="macro-explain">Casts Faerie Fire (Feral) when in Cat or Bear Form, and regular caster Faerie Fire when in caster form!</div>
       </div>
     `;
   }
@@ -1990,7 +1993,7 @@ function handleDirectLevelSync() {
   const levelInput = document.getElementById("directSyncLevelInput");
   const feedbackEl = document.getElementById("syncFeedbackMsg");
 
-  const defaultName = activeClass === "warlock" ? "Warlock" : (activeClass === "rogue" ? "Phana" : "Muataurgrumm");
+  const defaultName = activeClass === "warlock" ? "Jendy" : (activeClass === "rogue" ? "Peppeppettie" : "Chongo");
   const name = nameInput && nameInput.value.trim() ? nameInput.value.trim() : defaultName;
   const lvl = levelInput ? Math.max(1, Math.min(60, parseInt(levelInput.value, 10) || 1)) : currentLevel;
 
@@ -2005,8 +2008,8 @@ function handleDirectLevelSync() {
       name,
       level: lvl,
       class: activeClass === "warlock" ? "Warlock" : (activeClass === "rogue" ? "Rogue" : "Druid"),
-      race: activeClass === "druid" ? "Horde Tauren" : "Horde Undead",
-      spec: activeClass === "warlock" ? "Affliction Drain Tank / Wand Spec" : (activeClass === "rogue" ? "Combat Swords / Daggers" : "Feral Cat / Bear Leveling"),
+      race: activeClass === "druid" ? "Alliance Skyborne" : (activeClass === "rogue" ? "Alliance Gnome" : "Alliance Human"),
+      spec: activeClass === "warlock" ? "Affliction Drain Tank / Wand Spec" : (activeClass === "rogue" ? "Assassination Double Daggers" : "Feral Cat / Bear Leveling"),
       liveGear: {},
       professions: {}
     };
@@ -2060,10 +2063,10 @@ function handleInGameSyncString() {
     if (!window.WOW_SYNCED_DATA.characters) window.WOW_SYNCED_DATA.characters = {};
     if (!window.WOW_SYNCED_DATA.characters[activeClass]) {
       window.WOW_SYNCED_DATA.characters[activeClass] = {
-        name: parsedName || (activeClass === "warlock" ? "Warlock" : (activeClass === "rogue" ? "Phana" : "Muataurgrumm")),
+        name: parsedName || (activeClass === "warlock" ? "Jendy" : (activeClass === "rogue" ? "Peppeppettie" : "Chongo")),
         level: parsedLevel,
         class: activeClass === "warlock" ? "Warlock" : (activeClass === "rogue" ? "Rogue" : "Druid"),
-        race: activeClass === "druid" ? "Horde Tauren" : "Horde Undead",
+        race: activeClass === "druid" ? "Alliance Skyborne" : (activeClass === "rogue" ? "Alliance Gnome" : "Alliance Human"),
         liveGear: {},
         professions: {}
       };

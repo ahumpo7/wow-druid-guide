@@ -1678,7 +1678,7 @@ const DRUID_TALENT_ORDER = [
 
 const DRUID_GEAR_PRESETS = {
   live_gear: {
-    label: "⭐ Currently Equipped (Live Sync: Muataurgrumm)",
+    label: "⭐ Currently Equipped (Live Sync: Chongo)",
     desc: "Live gear extracted directly from game client WTF SavedVariables for Druid.",
     items: {}
   },
@@ -1706,7 +1706,7 @@ const DRUID_GEAR_PRESETS = {
       chest: { slot: "Chest", name: "Triprunner Dungarees", quality: "rare", stats: ["101 Armor", "+18 Agility", "+6 Stamina", "+3 Strength"], tip: "Rig Wars quest reward." },
       mainHand: { slot: "Main Hand", name: "Manual Crowd Pummeler", quality: "rare", stats: ["31.5 DPS", "Speed 2.00", "+16 Strength", "+5 Agility", "Use: Increases attack speed by 50% for 30 sec (3 charges)"], tip: "👑 Crowd Pummeler 9-60 in Gnomeregan. The ultimate Feral burst weapon!" },
       offHand: { slot: "Off-Hand", name: "None (Two-Handed)", quality: "common", stats: ["Two-Handed Mace"], tip: "Two-Handed" },
-      feet: { slot: "Feet", name: "Warsong Boots", quality: "uncommon", stats: ["64 Armor", "+6 Agility", "+5 Stamina"], tip: "Ashenvale quest." }
+      feet: { slot: "Feet", name: "Feet of the Lynx", quality: "rare", stats: ["63 Armor", "+8 Agility", "+3 Strength"], tip: "Best physical leather boots!" }
     }
   },
   lvl40: {
@@ -1746,15 +1746,15 @@ const DRUID_GEAR_PRESETS = {
 };
 
 const DRUID_CHECKLIST = [
-  { id: "c1", label: "Level 1-6: Red Cloud Mesa Quests & Weapon Trainer (Staff)", tip: "Complete 'Rites of the Earthmother'. Learn 2H weapons from Thunder Bluff weapon master." },
+  { id: "c1", label: "Level 1-6: Zephras Isle / Teldrassil Quests & Weapon Trainer (Staff)", tip: "Complete starter quests and learn 2H Staves/Maces from Darnassus / Stormwind weapon master." },
   { id: "c2", label: "Level 10: Complete Bear Form Quest 'Heeding the Call'", tip: "Visit Moonglade, commune with Great Bear Spirit, defeat Lunaclaw, and learn Bear Form & Enrage." },
-  { id: "c3", label: "Level 14: Complete Cure Poison Quest", tip: "Moonglade questline: collect Earthroot and Peat in Silverpine/Teldrassil to unlock Cure Poison." },
-  { id: "c4", label: "Level 16: Complete Aquatic Form Quest", tip: "Trial of the Sea Lion: retrieve Half Pendant of Aquatic Endurance from Silverpine and Barrens." },
-  { id: "c5", label: "Level 18: Wailing Caverns & Crescent Staff", tip: "Complete 'Leaders of the Fang' in Thunder Bluff for Crescent Staff (+7 Str, +7 Agi, +7 Sta)." },
-  { id: "c6", label: "Level 20: Train Cat Form at Druid Trainer", tip: "Visit Thunder Bluff or Darkshire / Lakeshire at level 20 to learn Cat Form, Claw, and Prowl!" },
+  { id: "c3", label: "Level 14: Complete Cure Poison Quest", tip: "Moonglade questline: collect Earthroot and Peat in Teldrassil / Darkshore to unlock Cure Poison." },
+  { id: "c4", label: "Level 16: Complete Aquatic Form Quest", tip: "Trial of the Sea Lion: retrieve Half Pendant of Aquatic Endurance from Darkshore and Westfall." },
+  { id: "c5", label: "Level 18: Wailing Caverns & Crescent Staff", tip: "Complete 'Leaders of the Fang' for Crescent Staff (+7 Str, +7 Agi, +7 Sta)." },
+  { id: "c6", label: "Level 20: Train Cat Form at Druid Trainer", tip: "Visit Moonglade, Darnassus, or Stormwind Druid trainer at level 20 to learn Cat Form, Claw, and Prowl!" },
   { id: "c7", label: "Level 30: Train Travel Form (40% Outdoor Speed)", tip: "Learn Travel Form directly from the trainer for 40% increased movement speed outdoors." },
   { id: "c8", label: "Level 30-34: Farm Manual Crowd Pummeler in Gnomeregan", tip: "Crowd Pummeler 9-60 drops the 50% haste on-use weapon (3 charges each). Stockpile for bosses!" },
-  { id: "c9", label: "Level 40: Train Dire Bear Form & Mount", tip: "Learn Dire Bear Form (360% armor bonus) and purchase Kodo mount in Bloodhoof Village." },
+  { id: "c9", label: "Level 40: Train Dire Bear Form & Alliance Mount", tip: "Learn Dire Bear Form (360% armor bonus) and purchase your Level 40 Alliance mount." },
   { id: "c10", label: "Level 50: Craft Wolfshead Helm (Leatherworking 225)", tip: "BiS Feral Cat helmet: +20 energy on Cat Form shift for infinite powershifting rotations." }
 ];
 
