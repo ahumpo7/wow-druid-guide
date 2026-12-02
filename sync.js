@@ -759,7 +759,7 @@ async function runSync() {
     }
   }
 
-  // Enrich WoWGuide entries with BagBrother race/faction/realm/equip when missing
+  // Enrich WoWGuide entries with BagBrother race/faction/realm/equip/higher level when missing
   for (const c of allParsedChars) {
     if (c.fromWoWGuide) {
       const bbMatch = allParsedChars.find(x => !x.fromWoWGuide && x.name.toLowerCase() === c.name.toLowerCase());
@@ -767,7 +767,11 @@ async function runSync() {
         if (!c.race) c.race = bbMatch.race;
         if (!c.faction) c.faction = bbMatch.faction;
         if (c.realm === "WoW Forever" && bbMatch.realm) c.realm = bbMatch.realm;
-        if ((!c.equip || Object.keys(c.equip).length === 0) && bbMatch.equip && Object.keys(bbMatch.equip).length > 0) {
+        if (bbMatch.level && (!c.level || bbMatch.level > c.level)) {
+          c.level = bbMatch.level;
+          if (bbMatch.equip && Object.keys(bbMatch.equip).length > 0) c.equip = bbMatch.equip;
+          if (bbMatch.money) c.money = bbMatch.money;
+        } else if ((!c.equip || Object.keys(c.equip).length === 0) && bbMatch.equip && Object.keys(bbMatch.equip).length > 0) {
           c.equip = bbMatch.equip;
         }
       }
@@ -785,6 +789,9 @@ async function runSync() {
   });
 
   function sortCandidates(a, b) {
+    if ((a.name || '').toLowerCase() === (b.name || '').toLowerCase() && (b.level || 0) !== (a.level || 0)) {
+      return (b.level || 0) - (a.level || 0);
+    }
     const updDiff = (b.updatedAt || 0) - (a.updatedAt || 0);
     if (updDiff !== 0) return updDiff;
     if (a.fromWoWGuide && !b.fromWoWGuide) return -1;
@@ -815,6 +822,10 @@ async function runSync() {
   function shouldPreferRemote(rawLocal, remoteChar) {
     if (!remoteChar || !remoteChar.name || remoteChar.name === 'Malakor') return false;
     if (!rawLocal) return true;
+    // Never downgrade the same character to a lower level
+    if ((rawLocal.name || '').toLowerCase() === (remoteChar.name || '').toLowerCase() && (rawLocal.level || 0) > (remoteChar.level || 0)) {
+      return false;
+    }
     const localUpd = rawLocal.updatedAt || 0;
     const remoteUpd = remoteChar.updatedAt || 0;
     // Prefer whichever character was reloaded/updated more recently (unless remote is an explicitly older Horde character)

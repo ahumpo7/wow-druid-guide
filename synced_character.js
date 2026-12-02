@@ -2,7 +2,7 @@
  * World of Warcraft: Forever - Client Sync Bridge (Horde Multi-Character Edition)
  * Auto-generated from live WTF game files.
  * Default Character: Warlock (Jendy, Level 9)
- * Secondary Character: Rogue (Peppeppettie, Level 4)
+ * Secondary Character: Rogue (Peppeppettie, Level 17)
  * Tertiary Character:  Druid (Chongo, Level 28)
  */
 window.WOW_SYNCED_DATA = {
@@ -261,9 +261,9 @@ window.WOW_SYNCED_DATA = {
       "realm": "Kraftwell (WoW Forever)",
       "class": "Rogue",
       "race": "Gnome",
-      "level": 4,
+      "level": 17,
       "money": 0,
-      "updatedAt": 1796137146,
+      "updatedAt": 1796001780,
       "spec": "Combat Swords / Daggers",
       "liveGear": {
         "head": {
@@ -271,7 +271,7 @@ window.WOW_SYNCED_DATA = {
           "type": "Empty",
           "name": "None Equipped",
           "quality": "common",
-          "source": "Not yet equipped (Level 2)",
+          "source": "Not yet equipped (Level 17)",
           "armor": "0 Armor",
           "stats": [
             "Head armor unlocks around level 20+"
@@ -360,12 +360,12 @@ window.WOW_SYNCED_DATA = {
           "name": "Item #48",
           "quality": "uncommon",
           "source": "Currently Equipped on Peppeppettie",
-          "armor": "8 Armor",
+          "armor": "68 Armor",
           "stats": [
-            "+2 Agility (+2 AP)",
-            "+2 Stamina (+20 HP)"
+            "+4 Agility (+4 AP)",
+            "+4 Stamina (+40 HP)"
           ],
-          "req": "Item Level 2"
+          "req": "Item Level 17"
         },
         "feet": {
           "slot": "Feet",
@@ -373,12 +373,12 @@ window.WOW_SYNCED_DATA = {
           "name": "Item #47",
           "quality": "uncommon",
           "source": "Currently Equipped on Peppeppettie",
-          "armor": "6 Armor",
+          "armor": "48 Armor",
           "stats": [
-            "+2 Agility (+2 AP)",
-            "+2 Stamina (+20 HP)"
+            "+4 Agility (+4 AP)",
+            "+4 Stamina (+40 HP)"
           ],
-          "req": "Item Level 2"
+          "req": "Item Level 17"
         },
         "ring1": {
           "slot": "Finger",
@@ -432,10 +432,10 @@ window.WOW_SYNCED_DATA = {
           "source": "Currently Equipped on Peppeppettie",
           "armor": null,
           "stats": [
-            "+2 Agility (+2 AP)",
-            "+2 Stamina (+20 HP)"
+            "+4 Agility (+4 AP)",
+            "+4 Stamina (+40 HP)"
           ],
-          "req": "Item Level 2"
+          "req": "Item Level 17"
         },
         "offHand": {
           "slot": "Off-Hand",
@@ -460,7 +460,7 @@ window.WOW_SYNCED_DATA = {
             "Speed 2.40"
           ],
           "req": "Requires Level 8",
-          "tip": "? Live equipped! Starter ranged pull weapon."
+          "tip": "⭐ Live equipped! Starter ranged pull weapon."
         }
       },
       "professions": {
@@ -469,31 +469,31 @@ window.WOW_SYNCED_DATA = {
           "level": 167,
           "rank": "Expert",
           "max": 225,
-          "icon": "???"
+          "icon": "🗡️"
         },
         "primary2": {
           "name": "Leatherworking",
           "level": 0,
           "rank": "Untrained",
           "max": 75,
-          "icon": "??"
+          "icon": "✂️"
         },
         "firstAid": {
           "name": "First Aid",
           "level": 0,
           "rank": "Untrained",
           "max": 75,
-          "icon": "??"
+          "icon": "🩹"
         },
         "cooking": {
           "name": "Cooking",
           "level": 135,
           "rank": "Journeyman",
           "max": 150,
-          "icon": "??"
+          "icon": "🍖"
         }
       },
-      "syncedAt": "2026-12-01T15:14:13.9913119Z"
+      "syncedAt": "2026-12-02T01:10:53.179Z"
     },
     "druid": {
       "name": "Chongo",
@@ -723,7 +723,7 @@ window.WOW_SYNCED_DATA = {
           "icon": "🍖"
         }
       },
-      "syncedAt": "2026-12-02T01:09:16.517Z"
+      "syncedAt": "2026-12-02T01:10:53.181Z"
     }
   },
   "name": "Chongo",
@@ -951,5 +951,5 @@ window.WOW_SYNCED_DATA = {
       "icon": "🍖"
     }
   },
-  "syncedAt": "2026-12-02T01:09:16.518Z"
+  "syncedAt": "2026-12-02T01:10:53.181Z"
 };
