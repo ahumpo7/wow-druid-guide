@@ -822,9 +822,10 @@ async function runSync() {
   function shouldPreferRemote(rawLocal, remoteChar) {
     if (!remoteChar || !remoteChar.name || remoteChar.name === 'Malakor') return false;
     if (!rawLocal) return true;
-    // Never downgrade the same character to a lower level
-    if ((rawLocal.name || '').toLowerCase() === (remoteChar.name || '').toLowerCase() && (rawLocal.level || 0) > (remoteChar.level || 0)) {
-      return false;
+    // Never downgrade the same character to a lower level (in either direction)
+    if ((rawLocal.name || '').toLowerCase() === (remoteChar.name || '').toLowerCase()) {
+      if ((remoteChar.level || 0) > (rawLocal.level || 0)) return true;
+      if ((rawLocal.level || 0) > (remoteChar.level || 0)) return false;
     }
     const localUpd = rawLocal.updatedAt || 0;
     const remoteUpd = remoteChar.updatedAt || 0;
