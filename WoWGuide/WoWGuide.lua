@@ -1020,6 +1020,31 @@ function WoWGuide:SaveCharacterSnapshot(overrideLvl)
     if id then equip[slot] = id end
   end
 
+  local primarySet = {
+    ["Alchemy"] = true, ["Blacksmithing"] = true, ["Enchanting"] = true,
+    ["Engineering"] = true, ["Herbalism"] = true, ["Leatherworking"] = true,
+    ["Mining"] = true, ["Skinning"] = true, ["Tailoring"] = true,
+    ["Jewelcrafting"] = true
+  }
+  local secondarySet = {
+    ["First Aid"] = true, ["Cooking"] = true, ["Fishing"] = true,
+    ["Lockpicking"] = true, ["Poisons"] = true
+  }
+  local profs = { primary = {}, secondary = {} }
+  if GetNumSkillLines and GetSkillLineInfo then
+    local numSkills = GetNumSkillLines() or 0
+    for i = 1, numSkills do
+      local skillName, isHeader, _, skillRank, _, _, skillMaxRank = GetSkillLineInfo(i)
+      if skillName and not isHeader and skillRank then
+        if primarySet[skillName] then
+          table.insert(profs.primary, { name = skillName, level = skillRank, max = skillMaxRank or 75 })
+        elseif secondarySet[skillName] then
+          table.insert(profs.secondary, { name = skillName, level = skillRank, max = skillMaxRank or 75 })
+        end
+      end
+    end
+  end
+
   WoWGuide_SavedData = WoWGuide_SavedData or {}
   WoWGuide_SavedData[name] = {
     name = name,
@@ -1029,6 +1054,7 @@ function WoWGuide:SaveCharacterSnapshot(overrideLvl)
     faction = factionName,
     money = money,
     equip = equip,
+    professions = profs,
     updatedAt = time()
   }
 end
@@ -1054,6 +1080,7 @@ eventFrame:RegisterEvent("PLAYER_ENTERING_WORLD")
 eventFrame:RegisterEvent("PLAYER_LEVEL_UP")
 eventFrame:RegisterEvent("PLAYER_LOGOUT")
 eventFrame:RegisterEvent("UNIT_INVENTORY_CHANGED")
+eventFrame:RegisterEvent("SKILL_LINES_CHANGED")
 
 eventFrame:SetScript("OnEvent", function(self, event, ...)
   if event == "PLAYER_LOGIN" then
@@ -1083,7 +1110,7 @@ eventFrame:SetScript("OnEvent", function(self, event, ...)
       WoWGuide:RefreshView()
     end
     WoWGuide:SaveCharacterSnapshot(liveLevel)
-  elseif event == "UNIT_INVENTORY_CHANGED" or event == "PLAYER_LOGOUT" then
+  elseif event == "UNIT_INVENTORY_CHANGED" or event == "PLAYER_LOGOUT" or event == "SKILL_LINES_CHANGED" then
     WoWGuide:SaveCharacterSnapshot(liveLevel)
   end
 end)

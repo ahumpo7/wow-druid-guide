@@ -302,7 +302,7 @@ function parseCharactersFromWoWGuide(content) {
   while ((match = keyRegex.exec(content)) !== null) {
     const rawName = match[1];
     // Skip inner keys like ["equip"]
-    if (rawName === 'equip') continue;
+    if (rawName === 'equip' || rawName === 'professions' || rawName === 'primary' || rawName === 'secondary') continue;
 
     let depth = 1;
     let idx = match.index + match[0].length;
@@ -333,6 +333,35 @@ function parseCharactersFromWoWGuide(content) {
         }
       }
 
+      const parseProfList = (sectionName) => {
+        const list = [];
+        const secRegex = new RegExp(`\\["${sectionName}"\\]\\s*=\\s*\\{([\\s\\S]*?)\\n\\t*\\}`, 'm');
+        const secM = block.match(secRegex);
+        if (secM) {
+          const entryRegex = /\{([^}]*)\}/g;
+          let eM;
+          while ((eM = entryRegex.exec(secM[1])) !== null) {
+            const eBody = eM[1];
+            const nM = eBody.match(/\["name"\]\s*=\s*"([^"]+)"/);
+            const lM = eBody.match(/\["level"\]\s*=\s*(\d+)/);
+            const mM = eBody.match(/\["max"\]\s*=\s*(\d+)/);
+            if (nM && lM) {
+              list.push({
+                name: nM[1],
+                level: parseInt(lM[1], 10),
+                max: mM ? parseInt(mM[1], 10) : 75
+              });
+            }
+          }
+        }
+        return list;
+      };
+
+      const rawProfessions = {
+        primary: parseProfList('primary'),
+        secondary: parseProfList('secondary')
+      };
+
       characters.push({
         fullName: rawName,
         name: rawName,
@@ -344,6 +373,7 @@ function parseCharactersFromWoWGuide(content) {
         updatedAt: updM ? parseInt(updM[1], 10) : 0,
         faction: facM && facM[1] ? facM[1] : "",
         equip: equip,
+        rawProfessions: rawProfessions,
         fromWoWGuide: true
       });
     }
@@ -404,6 +434,60 @@ function resolveItemStats(id, name, quality, itemLevel, slotNum, targetClass = "
     stats,
     req: `Item Level ${itemLevel}`
   };
+}
+
+function buildCharacterProfessions(rawProfs, consolePath, generalLogPath, targetClass = "warlock") {
+  const iconMap = {
+    'Alchemy': '⚗️',
+    'Blacksmithing': '⚒️',
+    'Enchanting': '✨',
+    'Engineering': '⚙️',
+    'Herbalism': '🌿',
+    'Leatherworking': '✂️',
+    'Mining': '⛏️',
+    'Skinning': '🗡️',
+    'Tailoring': '🧵',
+    'Jewelcrafting': '💎',
+    'First Aid': '🩹',
+    'Cooking': '🍖',
+    'Fishing': '🎣'
+  };
+  const getRankLabel = (lvl, max) => {
+    if (lvl <= 0 && !max) return 'Untrained';
+    const m = max || 75;
+    if (m <= 75) return 'Apprentice';
+    if (m <= 150) return 'Journeyman';
+    if (m <= 225) return 'Expert';
+    return 'Artisan';
+  };
+  const formatProf = (p, fallbackName) => {
+    if (!p) return { name: fallbackName || 'Untrained', level: 0, max: 75, rank: 'Untrained', icon: iconMap[fallbackName] || '🛠️' };
+    return {
+      name: p.name,
+      level: p.level || 0,
+      max: p.max || 75,
+      rank: getRankLabel(p.level, p.max),
+      icon: iconMap[p.name] || '🛠️'
+    };
+  };
+
+  if (rawProfs && ((rawProfs.primary && rawProfs.primary.length > 0) || (rawProfs.secondary && rawProfs.secondary.length > 0))) {
+    const prim = rawProfs.primary || [];
+    const sec = rawProfs.secondary || [];
+    const fa = sec.find(s => s.name === 'First Aid');
+    const cook = sec.find(s => s.name === 'Cooking');
+    const fish = sec.find(s => s.name === 'Fishing');
+    return {
+      primary1: prim[0] ? formatProf(prim[0]) : formatProf(null, 'Slot 1 (Untrained)'),
+      primary2: prim[1] ? formatProf(prim[1]) : formatProf(null, 'Slot 2 (Untrained)'),
+      firstAid: fa ? formatProf(fa) : formatProf(null, 'First Aid'),
+      cooking: cook ? formatProf(cook) : formatProf(null, 'Cooking'),
+      fishing: fish ? formatProf(fish) : formatProf(null, 'Fishing'),
+      allPrimary: prim.map(p => formatProf(p)),
+      allSecondary: sec.map(s => formatProf(s))
+    };
+  }
+  return extractProfessions(consolePath, generalLogPath, targetClass);
 }
 
 function extractProfessions(consolePath, generalLogPath, targetClass = "warlock") {
@@ -843,7 +927,7 @@ async function runSync() {
   if (rawLocalWarlock && !shouldPreferRemote(rawLocalWarlock, remoteWarlock)) {
     console.log(`\n[4] Active Local Alliance Warlock Found: ${rawLocalWarlock.name} (Lvl ${rawLocalWarlock.level})`);
     const warlockGear = buildCharacterGear(rawLocalWarlock.equip, 'warlock', rawLocalWarlock.name, rawLocalWarlock.level);
-    const warlockProfessions = extractProfessions(discovered.consolePath, discovered.generalLogPath, 'warlock');
+    const warlockProfessions = buildCharacterProfessions(rawLocalWarlock.rawProfessions, discovered.consolePath, discovered.generalLogPath, 'warlock');
     warlockProfile = {
       name: rawLocalWarlock.name,
       realm: `${rawLocalWarlock.realm} (WoW Forever)`,
@@ -884,7 +968,7 @@ async function runSync() {
   if (rawLocalRogue && !shouldPreferRemote(rawLocalRogue, remoteRogue)) {
     console.log(`\n[5] Active Local Rogue Found: ${rawLocalRogue.name} (Lvl ${rawLocalRogue.level})`);
     const rogueGear = buildCharacterGear(rawLocalRogue.equip, 'rogue', rawLocalRogue.name, rawLocalRogue.level);
-    const rogueProfessions = extractProfessions(discovered.consolePath, discovered.generalLogPath, 'rogue');
+    const rogueProfessions = buildCharacterProfessions(rawLocalRogue.rawProfessions, discovered.consolePath, discovered.generalLogPath, 'rogue');
     rogueProfile = {
       name: rawLocalRogue.name,
       realm: `${rawLocalRogue.realm} (WoW Forever)`,
@@ -924,7 +1008,7 @@ async function runSync() {
   if (rawLocalDruid && !shouldPreferRemote(rawLocalDruid, remoteDruid)) {
     console.log(`\n[6] Active Local Alliance Druid Found: ${rawLocalDruid.name} (Lvl ${rawLocalDruid.level})`);
     const druidGear = buildCharacterGear(rawLocalDruid.equip, 'druid', rawLocalDruid.name, rawLocalDruid.level);
-    const druidProfessions = extractProfessions(discovered.consolePath, discovered.generalLogPath, 'druid');
+    const druidProfessions = buildCharacterProfessions(rawLocalDruid.rawProfessions, discovered.consolePath, discovered.generalLogPath, 'druid');
     druidProfile = {
       name: rawLocalDruid.name,
       realm: `${rawLocalDruid.realm} (WoW Forever)`,

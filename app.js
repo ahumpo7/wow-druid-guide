@@ -1360,6 +1360,129 @@ function toggleChecklistItem(id) {
 }
 window.toggleChecklistItem = toggleChecklistItem;
 
+const PROFESSION_GUIDES = {
+  "Tailoring": {
+    color: "#c084fc", bg: "rgba(168, 85, 247, 0.08)", border: "rgba(168, 85, 247, 0.3)",
+    subtitle: "Bags, Shadoweave & Pre-Raid BiS Cloth",
+    steps: [
+      { min: 1, max: 75, text: "<strong>1–75 (Apprentice):</strong> Bolt of Linen Cloth (1–45) → Heavy Linen Gloves & Linen Bags (45–75) using Linen from Elwynn/Westfall." },
+      { min: 75, max: 150, text: "<strong>75–150 (Journeyman):</strong> Bolt of Woolen Cloth (75–105) → Woolen Bag / Double-stitched Woolen Shoulders (105–125) → Bolt of Silk Cloth (125–150)." },
+      { min: 150, max: 225, text: "<strong>150–225 (Expert):</strong> Silk Headband / Azure Silk Hood (150–175) → Crimson Silk Vest / Robes of Arcana (175–200) → Bolt of Mageweave (200–225)." },
+      { min: 225, max: 300, text: "<strong>225–300 (Artisan):</strong> Shadoweave Mask/Pants (225–250) → Bolt of Runecloth & Runecloth Bags (250–280) → Felcloth Set & <strong>Robe of the Void</strong> (300)." }
+    ]
+  },
+  "Enchanting": {
+    color: "#38bdf8", bg: "rgba(56, 189, 248, 0.08)", border: "rgba(56, 189, 248, 0.3)",
+    subtitle: "Wands, Disenchanting & Stat Enchants",
+    steps: [
+      { min: 1, max: 75, text: "<strong>1–75 (Apprentice):</strong> Disenchant quest greens → Runed Copper Rod (1) → <strong>Lesser Magic Wand</strong> (Skill 10, 11.3 DPS!) → Enchant Bracer - Minor Health/Stamina (20–75)." },
+      { min: 75, max: 150, text: "<strong>75–150 (Journeyman):</strong> <strong>Greater Magic Wand</strong> (Skill 70–75, 17.5 DPS!) → Runed Silver Rod (100) → Enchant Bracer - Minor Agility / Lesser Stamina (100–150)." },
+      { min: 150, max: 225, text: "<strong>150–225 (Expert):</strong> Runed Golden Rod (150) → Enchant Bracer - Spirit / Strength (150–200) → Runed Truesilver Rod (200) → Enchant Cloak - Greater Defense (200–225)." },
+      { min: 225, max: 300, text: "<strong>225–300 (Artisan):</strong> Enchant Chest - Superior Health (225–245) → Enchant Bracer - Superior Strength/Stamina (245–285) → Runed Arcanite Rod & +Crusader / +15 Agi (285–300)." }
+    ]
+  },
+  "Skinning": {
+    color: "#fbbf24", bg: "rgba(245, 158, 11, 0.08)", border: "rgba(245, 158, 11, 0.3)",
+    subtitle: "Zero-Downtime Gold & Leather Farming",
+    steps: [
+      { min: 1, max: 75, text: "<strong>1–75 (Apprentice):</strong> Skin wolves, boars, and bears in Elwynn Forest, Dun Morogh, Teldrassil, and Loch Modan for Ruined/Light Leather." },
+      { min: 75, max: 150, text: "<strong>75–150 (Journeyman):</strong> Skin beasts in Westfall, Darkshore, Redridge, and Wetlands for Light & Medium Leather." },
+      { min: 150, max: 225, text: "<strong>150–225 (Expert):</strong> Skin panthers, raptors, and tigers in Stranglethorn Vale, Desolace, and Arathi for Heavy Leather." },
+      { min: 225, max: 300, text: "<strong>225–300 (Artisan):</strong> Skin yetis & beasts in Feralas, Hinterlands, and Un'Goro Crater (Devilsaurs at 290+!) for Thick & Rugged Leather." }
+    ]
+  },
+  "Leatherworking": {
+    color: "#fb923c", bg: "rgba(255, 125, 10, 0.08)", border: "rgba(255, 125, 10, 0.3)",
+    subtitle: "Wolfshead Helm, Nightscape & Devilsaur BiS",
+    steps: [
+      { min: 1, max: 75, text: "<strong>1–75 (Apprentice):</strong> Light Armor Kit (1–30) → Handstitched Leather Cloak (30–55) → Embossed Leather Gloves (55–75)." },
+      { min: 75, max: 150, text: "<strong>75–150 (Journeyman):</strong> Fine Leather Belt (75–100) → Dark Leather Boots / Deviate Scale Belt (100–125) → Hillmans Leather Gloves (125–150)." },
+      { min: 150, max: 225, text: "<strong>150–225 (Expert):</strong> Heavy Armor Kit (150–180) → Barbaric Shoulders / Guardian Gloves (180–205) → <strong>Nightscape Headband/Tunic</strong> (205–225)." },
+      { min: 225, max: 300, text: "<strong>225–300 (Artisan):</strong> Craft <strong>Wolfshead Helm</strong> at 225 (Druid BiS!) → Wicked Leather Bracers (250–285) → <strong>Devilsaur Gauntlets & Leggings</strong> (290–300)!" }
+    ]
+  },
+  "Mining": {
+    color: "#94a3b8", bg: "rgba(148, 163, 184, 0.08)", border: "rgba(148, 163, 184, 0.3)",
+    subtitle: "Smelting & Ore Routes for Engineering / BS",
+    steps: [
+      { min: 1, max: 75, text: "<strong>1–75 (Apprentice):</strong> Mine Copper Veins in Dun Morogh, Elwynn Forest, and Darkshore; smelt Copper Bars to 65+." },
+      { min: 75, max: 150, text: "<strong>75–150 (Journeyman):</strong> Mine Tin & Silver in Redridge, Wetlands, and Ashenvale; smelt Bronze Bars (Copper + Tin) to 125+." },
+      { min: 150, max: 225, text: "<strong>150–225 (Expert):</strong> Mine Iron & Gold in Arathi Highlands, Badlands, and Desolace; smelt Steel Bars (Iron + Coal) to 175+." },
+      { min: 225, max: 300, text: "<strong>225–300 (Artisan):</strong> Mine Mithril in Badlands/Hinterlands/Tanaris (175–245) → Thorium & Rich Thorium in Un'Goro, Burning Steppes & EPL (245–300)." }
+    ]
+  },
+  "Engineering": {
+    color: "#38bdf8", bg: "rgba(56, 189, 248, 0.08)", border: "rgba(56, 189, 248, 0.3)",
+    subtitle: "Bombs, Target Dummies, Goggles & Jumper Cables",
+    steps: [
+      { min: 1, max: 75, text: "<strong>1–75 (Apprentice):</strong> Rough Blasting Powder (1–30) → Rough Dynamite / Rough Copper Bomb (30–50) → Coarse Blasting Powder (50–75)." },
+      { min: 75, max: 150, text: "<strong>75–150 (Journeyman):</strong> Silver Contact & Bronze Tube (75–105) → <strong>Target Dummy</strong> & Rough Bronze Boots (105–125) → Heavy Blasting Powder & Iron Grenades prep (125–150)." },
+      { min: 150, max: 225, text: "<strong>150–225 (Expert):</strong> Gold Power Core & <strong>Iron Grenade</strong> (175–195 — AoE stun for duo pulls!) → Solid Blasting Powder & Mithril Tube (195–225)." },
+      { min: 225, max: 300, text: "<strong>225–300 (Artisan):</strong> Unstable Trigger & Mithril Frag Bomb (225–250) → Dense Blasting Powder & Thorium Widget (250–285) → Arcanite Dragonling / Masterwork Target Dummy (285–300)." }
+    ]
+  },
+  "Blacksmithing": {
+    color: "#f59e0b", bg: "rgba(245, 158, 11, 0.08)", border: "rgba(245, 158, 11, 0.3)",
+    subtitle: "Sharpening Stones, Weapons & Mail/Plate",
+    steps: [
+      { min: 1, max: 75, text: "<strong>1–75 (Apprentice):</strong> Rough Sharpening Stones (1–25 — stacks with Rogue poisons in WoW Forever!) → Rough Grinding Stone → Copper Chain Belt (25–75)." },
+      { min: 75, max: 150, text: "<strong>75–150 (Journeyman):</strong> Coarse Sharpening/Grinding Stones (75–100) → Silvered Bronze Bracers / Rough Bronze Boots (100–150)." },
+      { min: 150, max: 225, text: "<strong>150–225 (Expert):</strong> Heavy Sharpening Stones (150–175) → Solid Grinding Stones & Steel Plate Helm (175–225)." },
+      { min: 225, max: 300, text: "<strong>225–300 (Artisan):</strong> Dense Sharpening Stones (250+) → Imperial Plate / Thorium Bracers → Weaponsmith/Armorsmith BiS crafts (285–300)." }
+    ]
+  },
+  "Herbalism": {
+    color: "#4ade80", bg: "rgba(34, 197, 94, 0.08)", border: "rgba(34, 197, 94, 0.3)",
+    subtitle: "Alchemy Herbs & High-Value Raid Consumables",
+    steps: [
+      { min: 1, max: 75, text: "<strong>1–75 (Apprentice):</strong> Peacebloom & Silverleaf in Elwynn, Dun Morogh, Teldrassil (1–50) → Earthroot (15–75)." },
+      { min: 75, max: 150, text: "<strong>75–150 (Journeyman):</strong> Mageroyal & Briarthorn in Westfall, Darkshore, Loch Modan (50–115) → Bruiseweed & Wild Steelbloom in Redridge/Wetlands (100–150)." },
+      { min: 150, max: 225, text: "<strong>150–225 (Expert):</strong> Kingsblood & Liferoot in Duskwood, Wetlands, Hillsbrad, and STV (125–185) → Fadeleaf & Khadgar's Whisker (160–225)." },
+      { min: 225, max: 300, text: "<strong>225–300 (Artisan):</strong> Sungrass & Blindweed in Feralas, Hinterlands, Swamp of Sorrows (230–270) → Dreamfoil, Plaguebloom & Black Lotus in Felwood/WPL/EPL (270–300)." }
+    ]
+  },
+  "Alchemy": {
+    color: "#34d399", bg: "rgba(16, 185, 129, 0.08)", border: "rgba(16, 185, 129, 0.3)",
+    subtitle: "Healing/Mana Potions, Elixirs & Flasks",
+    steps: [
+      { min: 1, max: 75, text: "<strong>1–75 (Apprentice):</strong> Minor Healing Potion (1–60) → Minor Rejuvenation / Minor Mana Potion (60–75)." },
+      { min: 75, max: 150, text: "<strong>75–150 (Journeyman):</strong> Lesser Healing Potion (75–110) → Healing Potion & Elixir of Defense (110–150)." },
+      { min: 150, max: 225, text: "<strong>150–225 (Expert):</strong> Greater Healing Potion (155–185) → <strong>Elixir of Agility</strong> & Greater Mana Potion (185–225)." },
+      { min: 225, max: 300, text: "<strong>225–300 (Artisan):</strong> <strong>Elixir of the Mongoose</strong> & Major Healing Potion (250–285) → Flasks & Transmute: Arcanite (285–300)." }
+    ]
+  },
+  "First Aid": {
+    color: "#f87171", bg: "rgba(239, 68, 68, 0.08)", border: "rgba(239, 68, 68, 0.3)",
+    subtitle: "Mandatory Zero-Downtime Bandages (All Classes)",
+    steps: [
+      { min: 1, max: 75, text: "<strong>1–80:</strong> Linen Bandage (1–40) → Heavy Linen Bandage (40–80) using Linen from Elwynn/Westfall/Dun Morogh." },
+      { min: 75, max: 150, text: "<strong>80–150:</strong> Wool Bandage (80–115) → Heavy Wool Bandage (115–150). Buy Expert First Aid book in Stromgarde / Theramore!" },
+      { min: 150, max: 225, text: "<strong>150–225:</strong> Silk Bandage (150–180) → Heavy Silk Bandage (180–210) → Mageweave Bandage (210–225)." },
+      { min: 225, max: 300, text: "<strong>225–300:</strong> Complete Artisan First Aid quest in Theramore Isle (Lvl 35+, 225 skill) → Heavy Mageweave (240–260) → Runecloth & Heavy Runecloth Bandage (260–300)!" }
+    ]
+  }
+};
+
+function renderProfGuideCard(profObj) {
+  const g = PROFESSION_GUIDES[profObj.name];
+  if (!g) return "";
+  const curLvl = profObj.level || 0;
+  return `
+    <div style="background: ${g.bg}; padding: 18px; border-radius: var(--radius-md); border: 1px solid ${g.border};">
+      <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:10px; flex-wrap:wrap;">
+        <h4 style="color: ${g.color}; margin: 0;">${profObj.icon || '🛠️'} ${profObj.name} 1–300 (${g.subtitle})</h4>
+        <span class="tag-badge" style="background: rgba(255,255,255,0.08); color: ${g.color};">Current: ${curLvl} / ${profObj.max || 75}</span>
+      </div>
+      <div style="font-size: 0.87rem; line-height: 1.65; color: #cbd5e1; display:flex; flex-direction:column; gap:6px;">
+        ${g.steps.map(st => {
+          const isCurrent = curLvl >= st.min - 1 && curLvl < st.max;
+          return `<div style="${isCurrent ? 'background: rgba(255,255,255,0.07); padding: 6px 10px; border-radius: 6px; border-left: 3px solid ' + g.color + ';' : 'padding: 2px 6px;'}">${isCurrent ? '👉 ' : '• '}${st.text}</div>`;
+        }).join("")}
+      </div>
+    </div>
+  `;
+}
+
 // Professions Codex View
 function renderProfessions() {
   const container = document.getElementById("professionsContainer");
@@ -1371,15 +1494,34 @@ function renderProfessions() {
   const char = (syncedData && syncedData.characters && syncedData.characters[activeClass]) || syncedData || {};
   const profs = char.professions || {};
 
-  const p1 = profs.primary1 || (isWarlock ? { name: "Tailoring", level: 65, max: 75, rank: "Apprentice", icon: "🧵" } : { name: "Skinning", level: 4, max: 75, rank: "Apprentice", icon: "🗡️" });
-  const p2 = profs.primary2 || (isWarlock ? { name: "Enchanting", level: 45, max: 75, rank: "Apprentice", icon: "✨" } : { name: "Leatherworking", level: 0, max: 75, rank: "Untrained", icon: "✂️" });
+  const p1 = profs.primary1 || (isWarlock ? { name: "Tailoring", level: 0, max: 75, rank: "Untrained", icon: "🧵" } : { name: "Skinning", level: 0, max: 75, rank: "Untrained", icon: "🗡️" });
+  const p2 = profs.primary2 || (isWarlock ? { name: "Enchanting", level: 0, max: 75, rank: "Untrained", icon: "✨" } : { name: "Leatherworking", level: 0, max: 75, rank: "Untrained", icon: "✂️" });
+  const fa = profs.firstAid || { name: "First Aid", level: 0, max: 75, rank: "Untrained", icon: "🩹" };
+
+  const activeTitles = [p1.name, p2.name].filter(n => n && !n.includes("Untrained"));
+  const headerTitle = activeTitles.length > 0
+    ? `${activeTitles.join(" & ")} 1–300 Guide`
+    : (isWarlock ? "Tailoring & Enchanting 1–300 Speed Guide" : (isRogue ? "Skinning, Leatherworking & Poisons 1–300 Guide" : "Skinning & Leatherworking 1–300 Feral Guide"));
+
+  const renderBannerCard = (p, barColor) => `
+    <div class="prof-sync-card">
+      <div class="prof-sync-card-top">
+        <span>${p.icon || '🛠️'} ${p.name}</span>
+        <span class="prof-sync-rank">${p.rank || 'Untrained'}</span>
+      </div>
+      <div class="prof-sync-val">${p.level || 0} <span class="prof-sync-max">/ ${p.max || 75}</span></div>
+      <div class="prof-sync-bar-bg">
+        <div class="prof-sync-bar-fill" style="width: ${Math.min(100, Math.round(((p.level || 0) / Math.max(1, p.max || 75)) * 100))}%; background: ${barColor};"></div>
+      </div>
+    </div>
+  `;
 
   let html = `
     <div class="guide-card">
       <div class="card-header-with-badge" style="margin-bottom: 8px;">
         <h3 class="card-title" style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap;">
           <svg viewBox="0 0 24 24"><path d="M20.71 5.63l-2.34-2.34c-.39-.39-1.02-.39-1.41 0l-1.83 1.83 3.75 3.75 1.83-1.83c.39-.39.39-1.02 0-1.41zM3 17.25V21h3.75L17.81 9.94l-3.75-3.75L3 17.25z"/></svg>
-          ${isWarlock ? "Tailoring & Enchanting 1–300 Speed Guide" : (isRogue ? "Skinning, Leatherworking & Poisons 1–300 Guide" : "Skinning & Leatherworking 1–300 Feral Guide")}
+          ${headerTitle}
         </h3>
         <span class="tag-badge" style="background: rgba(37, 99, 235, 0.2); color: #60a5fa;">Alliance 1-300 Blueprint</span>
       </div>
@@ -1394,110 +1536,46 @@ function renderProfessions() {
           <button type="button" class="btn-prof-sync" onclick="directSyncHeaderClick()">⚡ Re-Sync</button>
         </div>
         <div class="prof-sync-grid">
-          <div class="prof-sync-card">
-            <div class="prof-sync-card-top">
-              <span>${p1.icon || '🛠️'} ${p1.name}</span>
-              <span class="prof-sync-rank">${p1.rank}</span>
-            </div>
-            <div class="prof-sync-val">${p1.level} <span class="prof-sync-max">/ ${p1.max}</span></div>
-            <div class="prof-sync-bar-bg">
-              <div class="prof-sync-bar-fill" style="width: ${Math.min(100, Math.round((p1.level / Math.max(1, p1.max)) * 100))}%; background: #4ade80;"></div>
-            </div>
-          </div>
-          <div class="prof-sync-card">
-            <div class="prof-sync-card-top">
-              <span>${p2.icon || '✨'} ${p2.name}</span>
-              <span class="prof-sync-rank">${p2.rank}</span>
-            </div>
-            <div class="prof-sync-val">${p2.level} <span class="prof-sync-max">/ ${p2.max}</span></div>
-            <div class="prof-sync-bar-bg">
-              <div class="prof-sync-bar-fill" style="width: ${Math.min(100, Math.round((p2.level / Math.max(1, p2.max)) * 100))}%; background: #38bdf8;"></div>
-            </div>
-          </div>
+          ${renderBannerCard(p1, "#4ade80")}
+          ${renderBannerCard(p2, "#38bdf8")}
+          ${renderBannerCard(fa, "#f87171")}
         </div>
       </div>
+
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px;">
   `;
 
-  if (isWarlock) {
-    html += `
-      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px;">
-        <div style="background: rgba(168, 85, 247, 0.08); padding: 18px; border-radius: var(--radius-md); border: 1px solid rgba(168, 85, 247, 0.3);">
-          <h4 style="color: #c084fc; margin-bottom: 8px;">🧵 Tailoring Progression (Bags & Robe of the Void)</h4>
-          <p style="font-size: 0.88rem; line-height: 1.6; color: #cbd5e1;">
-            • <strong>1–45:</strong> Bolt of Linen Cloth (Linen from Elwynn Forest / Westfall)<br>
-            • <strong>45–70:</strong> Heavy Linen Gloves & Linen Bag (6-slot bags for self)<br>
-            • <strong>70–105:</strong> Woolen Bag (8-slot bags)<br>
-            • <strong>105–150:</strong> Silk Bandage & Small Silk Pack (10-slot)<br>
-            • <strong>150–200:</strong> Robes of Arcana (Crucial Warlock quest reagent!)<br>
-            • <strong>200–250:</strong> Shadoweave Set (+Shadow Spell Damage)<br>
-            • <strong>250–300:</strong> Felcloth Set & Pre-Raid BiS <strong>Robe of the Void</strong> (+46 Shadow Dmg, Heal 1200)!
-          </p>
-        </div>
-        <div style="background: rgba(56, 189, 248, 0.08); padding: 18px; border-radius: var(--radius-md); border: 1px solid rgba(56, 189, 248, 0.3);">
-          <h4 style="color: #38bdf8; margin-bottom: 8px;">✨ Enchanting Progression (Lesser & Greater Magic Wands)</h4>
-          <p style="font-size: 0.88rem; line-height: 1.6; color: #cbd5e1;">
-            • <strong>Skill 10 (Lvl 5): Lesser Magic Wand</strong> (11.3 DPS) • 1x Simple Wood, 1x Lesser Magic Essence.<br>
-            • <strong>Skill 75 (Lvl 13): Greater Magic Wand</strong> (17.5 DPS) • 1x Simple Wood, 1x Greater Magic Essence.<br>
-            • <strong>Zero-Mana Leveling:</strong> In early levels, wand DPS exceeds Shadow Bolt mana efficiency. Disenchant greens to self-craft wands for infinite killing speed!
-          </p>
-        </div>
-      </div>
-    `;
-  } else if (isRogue) {
-    html += `
-      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px;">
-        <div style="background: rgba(245, 158, 11, 0.08); padding: 18px; border-radius: var(--radius-md); border: 1px solid rgba(245, 158, 11, 0.3);">
-          <h4 style="color: #fbbf24; margin-bottom: 8px;">🗡️ Skinning & Leatherworking (Devilsaur Pre-Raid BiS)</h4>
-          <p style="font-size: 0.88rem; line-height: 1.6; color: #cbd5e1;">
-            • <strong>1–75:</strong> Light Leather from Dun Morogh, Elwynn, and Loch Modan beasts (wolves, bears, boars).<br>
-            • <strong>75–150:</strong> Medium Leather & craft Deviate Scale Belt (Level 18, +5 Agi, +6 Stam).<br>
-            • <strong>150–225:</strong> Heavy Leather in Hillsbrad, Arathi, and Ashenvale.<br>
-            • <strong>225–300:</strong> Thick & Rugged Leather in Feralas and Un'Goro.<br>
-            • <strong>Devilsaur Armor (290–300):</strong> Solo skin Devilsaurs in Un'Goro Crater using Blind and Gouge to craft your Pre-Raid BiS 2-piece set (+2% Hit, +28 AP)!
-          </p>
-        </div>
-        <div style="background: rgba(34, 197, 94, 0.08); padding: 18px; border-radius: var(--radius-md); border: 1px solid rgba(34, 197, 94, 0.3);">
-          <h4 style="color: #4ade80; margin-bottom: 8px;">☠️ Poisons & Lockpicking Master Blueprint</h4>
-          <p style="font-size: 0.88rem; line-height: 1.6; color: #cbd5e1;">
-            • <strong>Level 20 Poisons Quest:</strong> 'The Shattered Hand' in Sludge Fen. Pickpocket the foreman, open the locked chest, and learn Instant Poison.<br>
-            • <strong>Instant Poison (Main & Off-Hand):</strong> Adds 20-30% extra flat damage to every melee swing!<br>
-            • <strong>Crippling Poison (Level 20):</strong> 70% movement slow prevents fleeing humanoid runners from pulling extra mobs.<br>
-            • <strong>Lockpicking 1–100:</strong> Pick pirate lockboxes inside the hold of the Southsea Pirate ships south of Ratchet.
-          </p>
-        </div>
-      </div>
-    `;
+  if (PROFESSION_GUIDES[p1.name]) {
+    html += renderProfGuideCard(p1);
   } else {
+    const rec1 = isWarlock ? { name: "Tailoring", level: 0, max: 75, icon: "🧵" } : { name: "Skinning", level: 0, max: 75, icon: "🗡️" };
+    html += renderProfGuideCard(rec1);
+  }
+
+  if (PROFESSION_GUIDES[p2.name]) {
+    html += renderProfGuideCard(p2);
+  } else {
+    const rec2 = isWarlock ? { name: "Enchanting", level: 0, max: 75, icon: "✨" } : (isRogue ? { name: "Engineering", level: 0, max: 75, icon: "⚙️" } : { name: "Leatherworking", level: 0, max: 75, icon: "✂️" });
+    html += renderProfGuideCard(rec2);
+  }
+
+  html += renderProfGuideCard(fa);
+
+  if (isRogue) {
     html += `
-      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px;">
-        <div style="background: rgba(255, 125, 10, 0.08); padding: 18px; border-radius: var(--radius-md); border: 1px solid rgba(255, 125, 10, 0.3);">
-          <h4 style="color: #ff7d0a; margin-bottom: 8px;">🐾 Skinning Progression (Beasts of Teldrassil &amp; Darkshore)</h4>
-          <p style="font-size: 0.88rem; line-height: 1.6; color: #cbd5e1;">
-            • <strong>1–75:</strong> Light Leather from Zephras Isle, Teldrassil, and Darkshore beasts.<br>
-            • <strong>75–150:</strong> Medium Leather &amp; Deviate Scales in Darkshore, Duskwood, and Wetlands.<br>
-            • <strong>150–225:</strong> Heavy Leather in Desolace and Stranglethorn Vale.<br>
-            • <strong>225–300:</strong> Thick & Rugged Leather in Feralas and Un'Goro Crater!
-          </p>
-        </div>
-        <div style="background: rgba(251, 191, 36, 0.08); padding: 18px; border-radius: var(--radius-md); border: 1px solid rgba(251, 191, 36, 0.3);">
-          <h4 style="color: #fbbf24; margin-bottom: 8px;">👑 Leatherworking (Wolfshead Helm & Pre-Raid BiS)</h4>
-          <p style="font-size: 0.88rem; line-height: 1.6; color: #cbd5e1;">
-            • <strong>Skill 115 (Lvl 18):</strong> Craft Deviate Scale Belt (+5 Stam, +4 Agi).<br>
-            • <strong>Skill 205 (Lvl 40):</strong> Craft Nightscape Headband, Tunic, and Pants.<br>
-            • <strong>Skill 225 (Lvl 40+): Wolfshead Helm:</strong> The #1 BiS item for Feral Cat DPS in WoW Forever! Gives +20 Energy every time you shift into Cat Form.<br>
-            • <strong>Skill 290–300: Devilsaur Set:</strong> Devilsaur Gauntlets & Leggings (+2% Hit, +74 AP).
-          </p>
+      <div style="background: rgba(34, 197, 94, 0.08); padding: 18px; border-radius: var(--radius-md); border: 1px solid rgba(34, 197, 94, 0.3);">
+        <h4 style="color: #4ade80; margin-bottom: 8px;">☠️ Rogue Poisons &amp; Lockpicking (Alliance Route)</h4>
+        <div style="font-size: 0.87rem; line-height: 1.65; color: #cbd5e1;">
+          • <strong>Level 16 Lockpicking (1–100):</strong> Practice on lockboxes at <strong>Alther's Mill</strong> (northern Redridge Mountains) from Master Renzik 'The Shiv'!<br>
+          • <strong>Level 20 Poisons Quest:</strong> Complete <strong>Klaven's Tower</strong> (Westfall / Stormwind SI:7) to unlock <strong>Instant Poison</strong> &amp; <strong>Thistle Tea</strong>!<br>
+          • <strong>WoW Forever Poison Stacking:</strong> Instant Poison on BOTH swords stacks with Blacksmithing Sharpening Stones!<br>
+          • <strong>Lockpicking 100–300:</strong> Durnholde / Wetlands murlocs (100–175) → Badlands Angor Fortress (175–225) → Searing Gorge / BRD doors (225–300).
         </div>
       </div>
     `;
   }
 
-  html += `
-    <div style="margin-top: 18px; background: rgba(0,0,0,0.25); padding: 14px; border-radius: var(--radius-md); border-left: 3px solid #10b981;">
-      <strong>🩹 Mandatory Secondary: First Aid:</strong> Never spend mana or energy healing! Heavy Wool, Silk, and Mageweave Bandages let you bandage immediately after crowd control (Bash for Druid, Gouge for Rogue, Fear for Warlock).
-    </div>
-  </div>`;
-
+  html += `</div></div>`;
   container.innerHTML = html;
 }
 
