@@ -10,6 +10,12 @@ cd /d "%~dp0"
 git checkout -- synced_character.js synced_character.json 2>nul
 git fetch origin main
 git reset --hard origin/main
+if %errorlevel% neq 0 (
+    echo [!] Attempting automatic Git index repair...
+    if exist ".git\index" del /f /q ".git\index"
+    git fetch origin main
+    git reset --hard origin/main
+)
 echo.
 if %errorlevel% equ 0 (
     echo ========================================================
