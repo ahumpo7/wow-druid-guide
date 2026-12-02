@@ -59,21 +59,21 @@ const WARLOCK_CHECKLIST = [
 
 const ROGUE_CHECKLIST = [
   { id: "r1", text: "Level 4: Train Stealth and Gouge in Kharanos / Stormwind for crowd control and bandage resets" },
-  { id: "r2", text: "Level 10: Train Dual Wield in Ironforge / Stormwind and max 2/2 Efficient Strikes (40-energy Sinister Strike!)" },
-  { id: "r3", text: "Level 16: Train Lockpicking and practice picking lockboxes at Alther's Mill (Redridge)" },
+  { id: "r2", text: "Level 10–11: Train Dual Wield in Ironforge / Stormwind and max 2/2 Remorseless Attacks (+40% crit after kill!)" },
+  { id: "r3", text: "Level 12–16: Max 2/2 Efficient Strikes (40-energy Sinister Strike) & 3/3 Coup de Grace (+15% Eviscerate!)" },
   { id: "r4", text: "Level 17–19: Duo Deadmines for Thief's Blade (1.70 OH, +4 Agi) & Cruel Barb (2.80 MH, +12 AP) + Feet of the Lynx!" },
-  { id: "r5", text: "Level 20: Unlock RIPOSTE (150% weapon dmg + 6s disarm on parry!) & complete Klaven's Tower Poisons!" },
-  { id: "r6", text: "Level 24: Learn SHANK (WoW Forever off-hand energy generator) & weave on cooldown!" },
-  { id: "r7", text: "Level 25: Max 5/5 Precision (+5% melee hit) & complete Rig Wars for Triprunner Dungarees (+18 Agi)" },
-  { id: "r8", text: "Level 30: Unlock BLADE FLURRY (+20% attack speed & 2-target cleave — #1 Duo pulling cooldown!)" },
+  { id: "r5", text: "Level 20–23: Complete Klaven's Tower Poisons, unlock RIPOSTE (Lvl 22) & max 3/3 Precision (Lvl 23)!" },
+  { id: "r6", text: "Level 24–25: Learn SHANK (Lvl 24), max 2/2 Endurance & grab Triprunner Dungarees (+18 Agi)" },
+  { id: "r7", text: "Level 27–31: Max 2/2 Weapon Expertise (+5 Weapon Skill) & 3/3 Aggression (+6% SS & Eviscerate dmg)" },
+  { id: "r8", text: "Level 32: Unlock BLADE FLURRY (+20% attack speed & 2-target cleave — #1 Duo pulling cooldown!)" },
   { id: "r9", text: "Level 34: Complete Alliance SM quest 'In the Name of the Light' for Sword of Serenity (30.0 DPS)" },
-  { id: "r10", text: "Level 35: Max 5/5 Hack and Slash (5% extra attack chance with Swords!)" },
-  { id: "r11", text: "Level 36: Complete Alliance RFD quest 'Bring the End' for Vanquisher's Sword (30.0 DPS, +28 AP)" },
-  { id: "r12", text: "Level 40: Unlock ADRENALINE RUSH (100% increased energy regen) & buy Level 40 Mount!" },
-  { id: "r13", text: "Level 45: Complete 'Corruption of Earth and Seed' in Maraudon for THRASH BLADE (35.2 DPS, Extra Attack proc)" },
-  { id: "r14", text: "Level 50–51: Watch AH for Hanzo Sword (1.50 OH) / Krol Blade (40.9 DPS Epic MH) & unlock Relentless Strikes!" },
-  { id: "r15", text: "Level 58: Complete Scholomance ('Kirtonos the Herald') for MIRAH'S SONG (40.0 DPS, +9 Str, +9 Agi OH)" },
-  { id: "r16", text: "Level 60: Farm UBRS for Dal'Rend's Sacred Charge + Tribal Guardian & craft Devilsaur 2-piece (+2% Hit, +74 AP)!" }
+  { id: "r10", text: "Level 36: Complete Alliance RFD quest 'Bring the End' for Vanquisher's Sword (30.0 DPS, +28 AP)" },
+  { id: "r11", text: "Level 37–41: Max 5/5 FLASH OF STEEL (WoW Forever Shank energy & melee speed scaling!)" },
+  { id: "r12", text: "Level 42: Unlock ADRENALINE RUSH (100% increased energy regen) for elites & duo packs!" },
+  { id: "r13", text: "Level 45: Complete 'Corruption of Earth and Seed' in Maraudon for THRASH BLADE & max 5/5 Hack and Slash!" },
+  { id: "r14", text: "Level 50–55: Watch AH for Hanzo Sword (1.50 OH) / Krol Blade (40.9 DPS MH) & max 2/2 Vigor (120 Energy!)" },
+  { id: "r15", text: "Level 58: Unlock COLD BLOOD (1/1), Scholo MIRAH'S SONG (OH) & UBRS Dal'Rend's Sacred Charge (MH)!" },
+  { id: "r16", text: "Level 60: Craft Devilsaur 2-piece (+2% Hit, +74 AP) & step into Molten Core!" }
 ];
 
 // Gear Presets for Armor Mockup (Warlock & Rogue)
@@ -1475,7 +1475,7 @@ function renderProfessions() {
           <p style="font-size: 0.88rem; line-height: 1.6; color: #cbd5e1;">
             • <strong>Skill 115 (Lvl 18):</strong> Craft Deviate Scale Belt (+5 Stam, +4 Agi).<br>
             • <strong>Skill 205 (Lvl 40):</strong> Craft Nightscape Headband, Tunic, and Pants.<br>
-            • <strong>Skill 225 (Lvl 40+): Wolfshead Helm:</strong> The #1 BiS item for Feral Cat DPS in Classic WoW! Gives +20 Energy every time you shift into Cat Form.<br>
+            • <strong>Skill 225 (Lvl 40+): Wolfshead Helm:</strong> The #1 BiS item for Feral Cat DPS in WoW Forever! Gives +20 Energy every time you shift into Cat Form.<br>
             • <strong>Skill 290–300: Devilsaur Set:</strong> Devilsaur Gauntlets & Leggings (+2% Hit, +74 AP).
           </p>
         </div>

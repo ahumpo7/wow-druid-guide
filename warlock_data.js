@@ -1526,7 +1526,7 @@ const WARLOCK_LEVEL_DATA = {
     "zone": "Stormwind (The Slaughtered Lamb) / Ironforge / Stormwind / Dire Maul / Scholomance",
     "zoneRange": "60",
     "hubs": "Stormwind (The Slaughtered Lamb), Ironforge / Stormwind",
-    "zoneInstructions": "CONGRATULATIONS! You have conquered Classic WoW and reached Level 60 as an Affliction Warlock! 1) Train max rank spells: Corruption Rank 10, Drain Life Rank 7, Shadow Bolt Rank 10, Curse of Shadows / Elements. 2) Begin the epic DREADSTEED OF XOROTH quest chain with Mor'zul Bloodbringer in Burning Steppes for your 100% Epic Mount! 3) Collect Pre-Raid BiS from Stratholme, Scholomance, and BRD. 4) Prepare for Molten Core and Onyxia's Lair!",
+    "zoneInstructions": "CONGRATULATIONS! You have conquered WoW Forever and reached Level 60 as an Affliction Warlock! 1) Train max rank spells: Corruption Rank 10, Drain Life Rank 7, Shadow Bolt Rank 10, Curse of Shadows / Elements. 2) Begin the epic DREADSTEED OF XOROTH quest chain with Mor'zul Bloodbringer in Burning Steppes for your 100% Epic Mount! 3) Collect Pre-Raid BiS from Stratholme, Scholomance, and BRD. 4) Prepare for Molten Core and Onyxia's Lair!",
     "talent": {
       "name": "Fel Stamina",
       "rank": "4/5",
