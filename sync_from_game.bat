@@ -5,10 +5,18 @@ echo ========================================================
 echo  Syncing Character and Gear from World of Warcraft...
 echo ========================================================
 
+cd /d "%~dp0"
 where git >nul 2>nul
 if %errorlevel% equ 0 (
-  echo [*] Checking for latest guide and database updates from GitHub...
-  git pull origin main --quiet
+  echo [*] Pulling latest sync engine and guide updates from GitHub...
+  git checkout -- synced_character.js synced_character.json 2>nul
+  git fetch origin main --quiet
+  git reset --hard origin/main --quiet
+  if %errorlevel% neq 0 (
+    if exist ".git\index" del /f /q ".git\index"
+    git fetch origin main --quiet
+    git reset --hard origin/main --quiet
+  )
 )
 
 where node >nul 2>nul

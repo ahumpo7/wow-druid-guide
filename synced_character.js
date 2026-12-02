@@ -753,7 +753,7 @@ window.WOW_SYNCED_DATA = {
           "icon": "🍖"
         }
       },
-      "syncedAt": "2026-12-02T15:04:59.126Z"
+      "syncedAt": "2026-12-02T15:11:12.910Z"
     }
   },
   "name": "Jendy",
@@ -999,5 +999,5 @@ window.WOW_SYNCED_DATA = {
       "icon": "??"
     }
   },
-  "syncedAt": "2026-12-02T15:04:59.127Z"
+  "syncedAt": "2026-12-02T15:11:12.911Z"
 };

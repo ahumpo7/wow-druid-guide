@@ -46,17 +46,17 @@ $possibleRoots = @(
 $wgFiles = @()
 foreach ($root in $possibleRoots) {
     if (Test-Path $root) {
-        $found = Get-ChildItem -Path $root -Filter "WoWGuide.lua" -Recurse -File -ErrorAction SilentlyContinue
+        $found = Get-ChildItem -Path $root -Include "WoWGuide.lua","BagBrother.lua" -Recurse -File -ErrorAction SilentlyContinue
         foreach ($f in $found) { $wgFiles += $f }
     }
 }
 
 if ($wgFiles.Count -eq 0) {
-    Write-Host "[$(Get-Date -Format 'HH:mm:ss')] [!] No WoWGuide.lua found in WTF\Account. Type /reload in-game on this PC first." -ForegroundColor Yellow
+    Write-Host "[$(Get-Date -Format 'HH:mm:ss')] [!] No WoWGuide.lua or BagBrother.lua found in WTF\Account. Type /reload in-game on this PC first." -ForegroundColor Yellow
     exit 0
 }
 
-# 2. Check if any WoWGuide.lua changed since last run
+# 2. Check if any WoWGuide.lua or BagBrother.lua changed since last run
 $prevState = @{}
 if (Test-Path $StateFile) {
     try {
@@ -78,8 +78,18 @@ foreach ($f in $wgFiles) {
 }
 
 if (-not $changed) {
-    Write-Host "[$(Get-Date -Format 'HH:mm:ss')] [OK] Watching $($wgFiles.Count) WoWGuide.lua file(s) - no new /reload yet." -ForegroundColor DarkGray
+    Write-Host "[$(Get-Date -Format 'HH:mm:ss')] [OK] Watching $($wgFiles.Count) SavedVariables file(s) - no new /reload yet." -ForegroundColor DarkGray
     exit 0
+}
+
+# Prefer single unified sync.js engine when Node.js is available
+if (Get-Command node -ErrorAction SilentlyContinue) {
+    Write-Host "[$(Get-Date -Format 'HH:mm:ss')] [SYNC] SavedVariables changed - running unified sync.js..." -ForegroundColor Cyan
+    & node (Join-Path $ScriptDir "sync.js")
+    if ($LASTEXITCODE -eq 0) {
+        $newState | ConvertTo-Json | Set-Content -Path $StateFile -Encoding UTF8
+        exit 0
+    }
 }
 
 # 3. Parse characters from WoWGuide.lua using brace-depth scanning

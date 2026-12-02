@@ -1050,6 +1050,7 @@ end
 -- Event Handling
 local eventFrame = CreateFrame("Frame")
 eventFrame:RegisterEvent("PLAYER_LOGIN")
+eventFrame:RegisterEvent("PLAYER_ENTERING_WORLD")
 eventFrame:RegisterEvent("PLAYER_LEVEL_UP")
 eventFrame:RegisterEvent("PLAYER_LOGOUT")
 eventFrame:RegisterEvent("UNIT_INVENTORY_CHANGED")
@@ -1068,6 +1069,9 @@ eventFrame:SetScript("OnEvent", function(self, event, ...)
     if DEFAULT_CHAT_FRAME then
       DEFAULT_CHAT_FRAME:AddMessage(string.format("|cFFFF7D0A[WoWGuide]|r Loaded for %s (Level %d %s). Type |cFF38BDF8/guide|r to open your leveling advisor, or |cFF38BDF8/sync|r to export!", playerName, liveLevel, playerClass))
     end
+  elseif event == "PLAYER_ENTERING_WORLD" then
+    liveLevel = UnitLevel("player") or liveLevel or 1
+    WoWGuide:SaveCharacterSnapshot(liveLevel)
   elseif event == "PLAYER_LEVEL_UP" then
     local newLvl = ...
     liveLevel = newLvl or UnitLevel("player") or 1
