@@ -1,0 +1,257 @@
+{
+  "49": {
+    "name": "Footpad's Shirt",
+    "quality": "common",
+    "slot": "Shirt",
+    "armor": null,
+    "req": "Item Level 1"
+  },
+  "860": {
+    "name": "Cavalier's Boots",
+    "quality": "common",
+    "slot": "Feet",
+    "armor": "16 Armor",
+    "req": "Item Level 13"
+  },
+  "1302": {
+    "name": "Black Whelp Gloves",
+    "quality": "uncommon",
+    "slot": "Hands",
+    "armor": "46 Armor",
+    "stats": [
+      "+2 Strength",
+      "+3 Agility"
+    ],
+    "req": "Item Level 18"
+  },
+  "1310": {
+    "name": "Smith's Trousers",
+    "quality": "uncommon",
+    "slot": "Legs",
+    "armor": "68 Armor",
+    "stats": [
+      "+4 Strength",
+      "+4 Agility"
+    ],
+    "req": "Item Level 20"
+  },
+  "1423": {
+    "name": "Worn Leather Pants",
+    "quality": "poor",
+    "slot": "Legs",
+    "armor": "34 Armor",
+    "req": "Requires Level 2"
+  },
+  "2077": {
+    "name": "Magician Staff",
+    "quality": "uncommon",
+    "slot": "Two-Hand",
+    "armor": null,
+    "stats": [
+      "47 - 71 Damage",
+      "Speed 3.00",
+      "(19.67 damage per second)"
+    ],
+    "req": "Requires Level 24"
+  },
+  "2195": {
+    "name": "Anvilmar Knife",
+    "quality": "common",
+    "slot": "One-Hand",
+    "armor": null,
+    "stats": [
+      "2 - 4 Damage",
+      "Speed 1.60",
+      "(1.88 damage per second)"
+    ],
+    "req": "Item Level 5"
+  },
+  "2316": {
+    "name": "Dark Leather Cloak",
+    "quality": "common",
+    "slot": "Back",
+    "armor": "17 Armor",
+    "req": "Requires Level 17"
+  },
+  "2326": {
+    "name": "Ivy-weave Bracers",
+    "quality": "common",
+    "slot": "Wrist",
+    "armor": "8 Armor",
+    "req": "Item Level 10"
+  },
+  "2913": {
+    "name": "Silk Mantle of Gamn",
+    "quality": "uncommon",
+    "slot": "Shoulder",
+    "armor": "31 Armor",
+    "stats": [
+      "+6 Intellect",
+      "+4 Spirit"
+    ],
+    "req": "Item Level 28"
+  },
+  "3152": {
+    "name": "Driving Gloves",
+    "quality": "common",
+    "slot": "Hands",
+    "armor": "30 Armor",
+    "req": "Item Level 9"
+  },
+  "3153": {
+    "name": "Oil-stained Cloak",
+    "quality": "common",
+    "slot": "Back",
+    "armor": "8 Armor",
+    "req": "Item Level 9"
+  },
+  "3161": {
+    "name": "Robe of the Keeper",
+    "quality": "uncommon",
+    "slot": "Chest",
+    "armor": "28 Armor",
+    "stats": [
+      "+4 Stamina"
+    ],
+    "req": "Item Level 15"
+  },
+  "3431": {
+    "name": "Bone-studded Leather",
+    "quality": "uncommon",
+    "slot": "Chest",
+    "armor": "86 Armor",
+    "stats": [
+      "+6 Strength",
+      "+1 Agility",
+      "+5 Stamina"
+    ],
+    "req": "Item Level 25"
+  },
+  "4666": {
+    "name": "Burnt Leather Belt",
+    "quality": "common",
+    "slot": "Waist",
+    "armor": "27 Armor",
+    "req": "Requires Level 4"
+  },
+  "6097": {
+    "name": "Acolyte's Shirt",
+    "quality": "common",
+    "slot": "Shirt",
+    "armor": null,
+    "req": "Item Level 1"
+  },
+  "6514": {
+    "name": "Disciple's Cloak",
+    "quality": "common",
+    "slot": "Back",
+    "armor": "9 Armor",
+    "req": "Requires Level 5"
+  },
+  "6518": {
+    "name": "Pioneer Boots",
+    "quality": "common",
+    "slot": "Feet",
+    "armor": "38 Armor",
+    "req": "Requires Level 6"
+  },
+  "6558": {
+    "name": "Bard's Belt",
+    "quality": "uncommon",
+    "slot": "Waist",
+    "armor": "39 Armor",
+    "req": "Requires Level 10"
+  },
+  "6582": {
+    "name": "Scouting Boots",
+    "quality": "uncommon",
+    "slot": "Feet",
+    "armor": "56 Armor",
+    "req": "Requires Level 17"
+  },
+  "7166": {
+    "name": "Copper Dagger",
+    "quality": "common",
+    "slot": "One-Hand",
+    "armor": null,
+    "stats": [
+      "5 - 10 Damage",
+      "Speed 1.50",
+      "(5.00 damage per second)"
+    ],
+    "req": "Requires Level 6"
+  },
+  "7298": {
+    "name": "Blade of Cunning",
+    "quality": "uncommon",
+    "slot": "One-Hand",
+    "armor": null,
+    "stats": [
+      "9 - 18 Damage",
+      "Speed 2.00",
+      "(6.75 damage per second)",
+      "+2 Agility"
+    ],
+    "req": "Item Level 13"
+  },
+  "7997": {
+    "name": "Red Defias Mask",
+    "quality": "poor",
+    "slot": "Head",
+    "armor": null,
+    "req": "Item Level 15"
+  },
+  "9742": {
+    "name": "Simple Cord",
+    "quality": "common",
+    "slot": "Waist",
+    "armor": "12 Armor",
+    "req": "Requires Level 7"
+  },
+  "9829": {
+    "name": "Scaled Leather Bracers",
+    "quality": "uncommon",
+    "slot": "Wrist",
+    "armor": "40 Armor",
+    "req": "Requires Level 24"
+  },
+  "10549": {
+    "name": "Rancher's Trousers",
+    "quality": "uncommon",
+    "slot": "Legs",
+    "armor": "20 Armor",
+    "stats": [
+      "+1 Stamina",
+      "+1 Spirit"
+    ],
+    "req": "Item Level 12"
+  },
+  "10550": {
+    "name": "Wooly Mittens",
+    "quality": "common",
+    "slot": "Hands",
+    "armor": "13 Armor",
+    "req": "Item Level 12"
+  },
+  "11288": {
+    "name": "Greater Magic Wand",
+    "quality": "uncommon",
+    "slot": "Ranged",
+    "armor": null,
+    "stats": [
+      "Speed 1.80",
+      "(17.50 damage per second)"
+    ],
+    "req": "Requires Level 13"
+  },
+  "15925": {
+    "name": "Journeyman's Stave",
+    "quality": "uncommon",
+    "slot": "Held In Off-hand",
+    "armor": null,
+    "stats": [
+      "+1 Stamina"
+    ],
+    "req": "Requires Level 5"
+  }
+}

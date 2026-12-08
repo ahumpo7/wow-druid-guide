@@ -302,7 +302,7 @@ function parseCharactersFromWoWGuide(content) {
   while ((match = keyRegex.exec(content)) !== null) {
     const rawName = match[1];
     // Skip inner keys like ["equip"]
-    if (rawName === 'equip' || rawName === 'professions' || rawName === 'primary' || rawName === 'secondary') continue;
+    if (rawName === 'equip' || rawName === 'equipDetails' || rawName === 'professions' || rawName === 'primary' || rawName === 'secondary') continue;
 
     let depth = 1;
     let idx = match.index + match[0].length;
@@ -362,6 +362,29 @@ function parseCharactersFromWoWGuide(content) {
         secondary: parseProfList('secondary')
       };
 
+      const equipDetails = {};
+      const detSecM = block.match(/\["equipDetails"\]\s*=\s*\{([\s\S]*?)\n\t*\}/m);
+      if (detSecM) {
+        const slotDetRegex = /\[(\d+)\]\s*=\s*\{([^}]*)\}/g;
+        let dM;
+        while ((dM = slotDetRegex.exec(detSecM[1])) !== null) {
+          const slotIdx = parseInt(dM[1], 10);
+          const dBody = dM[2];
+          const nM = dBody.match(/\["name"\]\s*=\s*"([^"]+)"/);
+          const qM = dBody.match(/\["quality"\]\s*=\s*"([^"]+)"/);
+          const tM = dBody.match(/\["type"\]\s*=\s*"([^"]*)"/);
+          const idM = dBody.match(/\["id"\]\s*=\s*(\d+)/);
+          if (nM) {
+            equipDetails[slotIdx] = {
+              id: idM ? parseInt(idM[1], 10) : equip[slotIdx],
+              name: nM[1],
+              quality: qM ? qM[1] : 'common',
+              type: tM ? tM[1] : ''
+            };
+          }
+        }
+      }
+
       characters.push({
         fullName: rawName,
         name: rawName,
@@ -373,6 +396,7 @@ function parseCharactersFromWoWGuide(content) {
         updatedAt: updM ? parseInt(updM[1], 10) : 0,
         faction: facM && facM[1] ? facM[1] : "",
         equip: equip,
+        equipDetails: equipDetails,
         rawProfessions: rawProfessions,
         fromWoWGuide: true
       });
@@ -383,9 +407,112 @@ function parseCharactersFromWoWGuide(content) {
   return characters;
 }
 
-function resolveItemStats(id, name, quality, itemLevel, slotNum, targetClass = "warlock") {
+const ITEM_CACHE_PATH = path.join(__dirname, 'item_cache.json');
+let ITEM_CACHE = {};
+try {
+  if (fs.existsSync(ITEM_CACHE_PATH)) {
+    ITEM_CACHE = JSON.parse(fs.readFileSync(ITEM_CACHE_PATH, 'utf8'));
+  }
+} catch (_) { ITEM_CACHE = {}; }
+
+function saveItemCache() {
+  try { fs.writeFileSync(ITEM_CACHE_PATH, JSON.stringify(ITEM_CACHE, null, 2), 'utf8'); } catch (_) {}
+}
+
+function fetchWowheadItem(id) {
+  return new Promise((resolve) => {
+    const req = https.get(`https://www.wowhead.com/classic/item=${id}&xml`, {
+      headers: { 'User-Agent': 'Mozilla/5.0 WoWGuideSync/1.0' },
+      timeout: 5000
+    }, (res) => {
+      if (res.statusCode < 200 || res.statusCode >= 300) {
+        res.resume();
+        resolve(null);
+        return;
+      }
+      let xml = '';
+      res.on('data', d => xml += d);
+      res.on('end', () => {
+        const nameM = xml.match(/<name><!\[CDATA\[([^\]]+)\]\]><\/name>/);
+        if (!nameM) { resolve(null); return; }
+        const qM = xml.match(/<quality[^>]*id="(\d+)"/);
+        const subM = xml.match(/<subclass><!\[CDATA\[([^\]]+)\]\]><\/subclass>/);
+        const slotM = xml.match(/<inventorySlot[^>]*>([^<]+)<\/inventorySlot>/);
+        const lvlM = xml.match(/<level>(\d+)<\/level>/);
+        const ttM = xml.match(/<htmlTooltip><!\[CDATA\[([\s\S]*?)\]\]><\/htmlTooltip>/);
+
+        const qMap = { 0: 'poor', 1: 'common', 2: 'uncommon', 3: 'rare', 4: 'epic', 5: 'legendary' };
+        const quality = qMap[qM ? parseInt(qM[1], 10) : 1] || 'common';
+        let armor = null;
+        const stats = [];
+        let req = lvlM ? `Item Level ${lvlM[1]}` : '';
+
+        if (ttM) {
+          const clean = ttM[1]
+            .replace(/<br\s*\/?>/gi, '\n')
+            .replace(/<\/tr>/gi, '\n')
+            .replace(/<\/td>/gi, ' ')
+            .replace(/<[^>]+>/g, '')
+            .replace(/&nbsp;/g, ' ')
+            .replace(/&amp;/g, '&');
+          for (const rawLine of clean.split('\n')) {
+            const line = rawLine.trim();
+            if (!line) continue;
+            if (/^\d+\s+Armor$/i.test(line)) armor = line;
+            else if (/^Requires Level \d+/i.test(line)) req = line;
+            else if (/^(\+\d+|Equip:|Use:|Chance on hit:|[\d,]+\s*-\s*[\d,]+\s*Damage|Speed\s+[\d.]+|\([\d.]+\s*damage per second\))/i.test(line)) {
+              stats.push(line);
+            }
+          }
+        }
+
+        resolve({
+          name: nameM[1],
+          quality,
+          type: subM ? subM[1] : undefined,
+          slot: slotM ? slotM[1] : undefined,
+          armor,
+          stats: stats.length > 0 ? stats : undefined,
+          req: req || undefined
+        });
+      });
+    });
+    req.on('error', () => resolve(null));
+    req.on('timeout', () => { req.destroy(); resolve(null); });
+  });
+}
+
+async function resolveUnknownItemsViaWowhead(itemIds) {
+  const missing = [...new Set(itemIds)].filter(id => id && id > 0 && id <= 100000 && !ITEM_DB[id] && !ITEM_CACHE[id]);
+  if (missing.length === 0) return;
+  console.log(`[*] Resolving ${missing.length} equipped item name(s) via Wowhead Classic...`);
+  const results = await Promise.all(missing.map(async id => ({ id, data: await fetchWowheadItem(id) })));
+  let added = 0;
+  for (const r of results) {
+    if (r.data) {
+      ITEM_CACHE[r.id] = r.data;
+      added++;
+    }
+  }
+  if (added > 0) saveItemCache();
+}
+
+function resolveItemStats(id, name, quality, itemLevel, slotNum, targetClass = "warlock", detail = null) {
   if (ITEM_DB[id]) {
     return { ...ITEM_DB[id] };
+  }
+  const cached = ITEM_CACHE[id];
+  if (cached || detail) {
+    const slotFallback = { 1: "Head", 2: "Neck", 3: "Shoulders", 5: "Chest", 6: "Waist", 7: "Legs", 8: "Feet", 9: "Wrists", 10: "Hands", 11: "Finger", 12: "Finger", 13: "Trinket", 14: "Trinket", 15: "Back", 16: "Main Hand", 17: "Off-Hand", 18: targetClass === "warlock" ? "Ranged / Wand" : (targetClass === "rogue" ? "Ranged / Bow" : "Ranged / Relic") };
+    return {
+      name: (detail && detail.name) || (cached && cached.name) || name || `Item #${id}`,
+      slot: (cached && cached.slot) || slotFallback[slotNum] || "Equipped",
+      type: (detail && detail.type) || (cached && cached.type) || (targetClass === "warlock" ? "Cloth" : "Leather"),
+      quality: (detail && detail.quality) || (cached && cached.quality) || quality || "common",
+      armor: (cached && cached.armor) || null,
+      stats: (cached && cached.stats) || [`Equipped (ID ${id})`],
+      req: (cached && cached.req) || `Item Level ${itemLevel}`
+    };
   }
 
   let armor = null;
@@ -573,7 +700,7 @@ function extractProfessions(consolePath, generalLogPath, targetClass = "warlock"
   }
 }
 
-function buildCharacterGear(equipMap, targetClass, charName, level) {
+function buildCharacterGear(equipMap, targetClass, charName, level, equipDetails = {}) {
   const slotMap = {
     1: 'head', 2: 'neck', 3: 'shoulders', 4: 'shirt', 5: 'chest', 6: 'waist', 7: 'legs',
     8: 'feet', 9: 'wrists', 10: 'hands', 11: 'ring1', 12: 'ring2',
@@ -610,7 +737,8 @@ function buildCharacterGear(equipMap, targetClass, charName, level) {
       const key = slotMap[slotNum];
       if (!key) continue;
 
-      const resolved = resolveItemStats(itemId, ITEM_DB[itemId] ? ITEM_DB[itemId].name : `Item #${itemId}`, ITEM_DB[itemId] ? ITEM_DB[itemId].quality : "uncommon", level, parseInt(slotNum, 10), targetClass);
+      const det = equipDetails && equipDetails[slotNum] ? equipDetails[slotNum] : null;
+      const resolved = resolveItemStats(itemId, det ? det.name : (ITEM_DB[itemId] ? ITEM_DB[itemId].name : `Item #${itemId}`), det ? det.quality : (ITEM_DB[itemId] ? ITEM_DB[itemId].quality : "uncommon"), level, parseInt(slotNum, 10), targetClass, det);
       liveGear[key] = {
         ...liveGear[key],
         ...resolved,
@@ -622,7 +750,8 @@ function buildCharacterGear(equipMap, targetClass, charName, level) {
   // Dual wield check for rogue
   if (targetClass === "rogue" && (!liveGear.offHand || liveGear.offHand.name === "None Equipped") && equipMap && equipMap[17]) {
     const offId = equipMap[17];
-    const resolvedOff = resolveItemStats(offId, ITEM_DB[offId] ? ITEM_DB[offId].name : `Dagger #${offId}`, "uncommon", level, 17, "rogue");
+    const detOff = equipDetails && equipDetails[17] ? equipDetails[17] : null;
+    const resolvedOff = resolveItemStats(offId, detOff ? detOff.name : (ITEM_DB[offId] ? ITEM_DB[offId].name : `Dagger #${offId}`), detOff ? detOff.quality : "uncommon", level, 17, "rogue", detOff);
     liveGear.offHand = {
       ...resolvedOff,
       slot: "Off-Hand",
@@ -921,12 +1050,58 @@ async function runSync() {
     return false;
   }
 
+  // Collect all equipped item IDs (local + any unresolved "Item #12345" in remote Gist) and resolve names via Wowhead Classic
+  const allIdsToResolve = [];
+  for (const rc of [rawLocalWarlock, rawLocalRogue, rawLocalDruid]) {
+    if (rc && rc.equip) {
+      Object.values(rc.equip).forEach(id => { if (id) allIdsToResolve.push(id); });
+    }
+  }
+  const remChars = (remoteData && remoteData.characters) ? Object.values(remoteData.characters) : [];
+  for (const rChar of remChars) {
+    if (rChar && rChar.liveGear) {
+      Object.values(rChar.liveGear).forEach(it => {
+        if (it && typeof it.name === 'string') {
+          const m = it.name.match(/#(\d+)/);
+          if (m) allIdsToResolve.push(parseInt(m[1], 10));
+        }
+      });
+    }
+  }
+  await resolveUnknownItemsViaWowhead(allIdsToResolve);
+
+  let anyBackfilled = false;
+  function backfillRemoteGear(remoteChar) {
+    if (!remoteChar || !remoteChar.liveGear) return;
+    for (const [slotKey, it] of Object.entries(remoteChar.liveGear)) {
+      if (it && typeof it.name === 'string') {
+        const m = it.name.match(/#(\d+)/);
+        if (m) {
+          const itemId = parseInt(m[1], 10);
+          const resolved = ITEM_DB[itemId] || ITEM_CACHE[itemId];
+          if (resolved) {
+            anyBackfilled = true;
+            remoteChar.liveGear[slotKey] = {
+              ...it,
+              name: resolved.name,
+              quality: resolved.quality || it.quality,
+              type: resolved.type || it.type,
+              armor: resolved.armor || it.armor,
+              stats: resolved.stats || it.stats,
+              req: resolved.req || it.req
+            };
+          }
+        }
+      }
+    }
+  }
+
   // --- Resolve Warlock Profile (Alliance Only) ---
   let warlockProfile = null;
   const remoteWarlock = remoteData && remoteData.characters ? remoteData.characters.warlock : null;
   if (rawLocalWarlock && !shouldPreferRemote(rawLocalWarlock, remoteWarlock)) {
     console.log(`\n[4] Active Local Alliance Warlock Found: ${rawLocalWarlock.name} (Lvl ${rawLocalWarlock.level})`);
-    const warlockGear = buildCharacterGear(rawLocalWarlock.equip, 'warlock', rawLocalWarlock.name, rawLocalWarlock.level);
+    const warlockGear = buildCharacterGear(rawLocalWarlock.equip, 'warlock', rawLocalWarlock.name, rawLocalWarlock.level, rawLocalWarlock.equipDetails || {});
     const warlockProfessions = buildCharacterProfessions(rawLocalWarlock.rawProfessions, discovered.consolePath, discovered.generalLogPath, 'warlock');
     warlockProfile = {
       name: rawLocalWarlock.name,
@@ -943,6 +1118,7 @@ async function runSync() {
     };
   } else if (remoteWarlock && remoteWarlock.name !== 'Malakor' && remoteWarlock.name !== 'Levevevice') {
     if (!isAllianceChar(remoteWarlock)) remoteWarlock.race = 'Alliance';
+    backfillRemoteGear(remoteWarlock);
     console.log(`\n[4] Preserving Newer Remote Alliance Warlock: ${remoteWarlock.name} (Lvl ${remoteWarlock.level})`);
     warlockProfile = remoteWarlock;
   } else {
@@ -967,13 +1143,13 @@ async function runSync() {
   const remoteRogue = remoteData && remoteData.characters ? remoteData.characters.rogue : null;
   if (rawLocalRogue && !shouldPreferRemote(rawLocalRogue, remoteRogue)) {
     console.log(`\n[5] Active Local Rogue Found: ${rawLocalRogue.name} (Lvl ${rawLocalRogue.level})`);
-    const rogueGear = buildCharacterGear(rawLocalRogue.equip, 'rogue', rawLocalRogue.name, rawLocalRogue.level);
+    const rogueGear = buildCharacterGear(rawLocalRogue.equip, 'rogue', rawLocalRogue.name, rawLocalRogue.level, rawLocalRogue.equipDetails || {});
     const rogueProfessions = buildCharacterProfessions(rawLocalRogue.rawProfessions, discovered.consolePath, discovered.generalLogPath, 'rogue');
     rogueProfile = {
       name: rawLocalRogue.name,
       realm: `${rawLocalRogue.realm} (WoW Forever)`,
       class: "Rogue",
-      race: rawLocalRogue.race || "Horde Undead",
+      race: rawLocalRogue.race || "Alliance Gnome",
       level: rawLocalRogue.level,
       money: rawLocalRogue.money,
       updatedAt: rawLocalRogue.updatedAt || 0,
@@ -983,6 +1159,7 @@ async function runSync() {
       syncedAt: new Date().toISOString()
     };
   } else if (remoteRogue && isAllianceChar(remoteRogue)) {
+    backfillRemoteGear(remoteRogue);
     console.log(`\n[5] Preserving Newer Remote Alliance Rogue from Cloud Gist: ${remoteRogue.name} (Lvl ${remoteRogue.level})`);
     rogueProfile = remoteRogue;
   } else {
@@ -1007,7 +1184,7 @@ async function runSync() {
   const remoteDruid = remoteData && remoteData.characters ? remoteData.characters.druid : null;
   if (rawLocalDruid && !shouldPreferRemote(rawLocalDruid, remoteDruid)) {
     console.log(`\n[6] Active Local Alliance Druid Found: ${rawLocalDruid.name} (Lvl ${rawLocalDruid.level})`);
-    const druidGear = buildCharacterGear(rawLocalDruid.equip, 'druid', rawLocalDruid.name, rawLocalDruid.level);
+    const druidGear = buildCharacterGear(rawLocalDruid.equip, 'druid', rawLocalDruid.name, rawLocalDruid.level, rawLocalDruid.equipDetails || {});
     const druidProfessions = buildCharacterProfessions(rawLocalDruid.rawProfessions, discovered.consolePath, discovered.generalLogPath, 'druid');
     druidProfile = {
       name: rawLocalDruid.name,
@@ -1023,6 +1200,7 @@ async function runSync() {
       syncedAt: new Date().toISOString()
     };
   } else if (remoteDruid && isAllianceChar(remoteDruid)) {
+    backfillRemoteGear(remoteDruid);
     console.log(`\n[6] Preserving Newer Remote Alliance Druid from Cloud Gist: ${remoteDruid.name} (Lvl ${remoteDruid.level})`);
     druidProfile = remoteDruid;
   } else {
@@ -1092,10 +1270,10 @@ window.WOW_SYNCED_DATA = ${JSON.stringify(unifiedPayload, null, 2)};
   // Only upload to Cloud Gist if character data actually changed vs remoteData (saves GitHub API quota)
   function isCharacterSame(a, b) {
     if (!a || !b) return false;
-    return a.name === b.name && a.level === b.level && a.money === b.money && (a.updatedAt || 0) === (b.updatedAt || 0);
+    return a.name === b.name && a.level === b.level && a.money === b.money && (a.updatedAt || 0) === (b.updatedAt || 0) && JSON.stringify(a.liveGear || {}) === JSON.stringify(b.liveGear || {});
   }
   const rChars = gistRemoteData && gistRemoteData.characters ? gistRemoteData.characters : null;
-  const unchanged = rChars &&
+  const unchanged = !anyBackfilled && rChars &&
     isCharacterSame(warlockProfile, rChars.warlock) &&
     isCharacterSame(rogueProfile, rChars.rogue) &&
     isCharacterSame(druidProfile, rChars.druid);

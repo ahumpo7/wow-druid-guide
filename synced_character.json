@@ -1,14 +1,14 @@
 {
-  "activeCharacter": "warlock",
+  "activeCharacter": "rogue",
   "characters": {
     "warlock": {
       "name": "Jendy",
-      "realm": "Stonebrow (WoW Forever)",
+      "realm": "Oldwrench (WoW Forever)",
       "class": "Warlock",
-      "race": "Alliance",
-      "level": 15,
+      "race": "Gnome",
+      "level": 16,
       "money": 0,
-      "updatedAt": 1796223884,
+      "updatedAt": 1796734536,
       "spec": "Affliction Drain Tank / Wand Spec",
       "liveGear": {
         "head": {
@@ -47,93 +47,89 @@
         "back": {
           "slot": "Back",
           "type": "Cloth",
-          "name": "Item #2580",
-          "quality": "uncommon",
-          "source": "Currently Equipped on Levevevice",
-          "armor": "18 Armor",
+          "name": "Oil-stained Cloak",
+          "quality": "common",
+          "source": "Currently Equipped on Jendy",
+          "armor": "8 Armor",
           "stats": [
             "+4 Intellect",
             "+4 Stamina (+40 HP)"
           ],
-          "req": "Item Level 16"
+          "req": "Item Level 9"
         },
         "chest": {
           "slot": "Chest",
           "type": "Cloth",
-          "name": "Item #3270",
-          "quality": "uncommon",
-          "source": "Currently Equipped on Levevevice",
-          "armor": "40 Armor",
+          "name": "None Equipped",
+          "quality": "common",
+          "source": "Not yet equipped",
+          "armor": "0 Armor",
           "stats": [
-            "+4 Intellect",
-            "+4 Stamina (+40 HP)"
-          ],
-          "req": "Item Level 16"
+            "Chest slot empty"
+          ]
         },
         "wrists": {
           "slot": "Wrists",
           "type": "Cloth",
-          "name": "Item #6060",
-          "quality": "uncommon",
-          "source": "Currently Equipped on Levevevice",
-          "armor": "29 Armor",
+          "name": "Ivy-weave Bracers",
+          "quality": "common",
+          "source": "Currently Equipped on Jendy",
+          "armor": "8 Armor",
           "stats": [
             "+4 Intellect",
             "+4 Stamina (+40 HP)"
           ],
-          "req": "Item Level 16"
+          "req": "Item Level 10"
         },
         "hands": {
           "slot": "Hands",
           "type": "Cloth",
-          "name": "Item #10637",
-          "quality": "uncommon",
-          "source": "Currently Equipped on Levevevice",
-          "armor": "29 Armor",
+          "name": "Wooly Mittens",
+          "quality": "common",
+          "source": "Currently Equipped on Jendy",
+          "armor": "13 Armor",
           "stats": [
             "+4 Intellect",
             "+4 Stamina (+40 HP)"
           ],
-          "req": "Item Level 16"
+          "req": "Item Level 12"
         },
         "waist": {
           "slot": "Waist",
           "type": "Cloth",
-          "name": "Item #3442",
-          "quality": "uncommon",
-          "source": "Currently Equipped on Levevevice",
-          "armor": "29 Armor",
+          "name": "None Equipped",
+          "quality": "common",
+          "source": "Not yet equipped",
+          "armor": "0 Armor",
           "stats": [
-            "+4 Intellect",
-            "+4 Stamina (+40 HP)"
-          ],
-          "req": "Item Level 16"
+            "Waist slot empty"
+          ]
         },
         "legs": {
           "slot": "Legs",
           "type": "Cloth",
-          "name": "Item #3291",
+          "name": "Rancher's Trousers",
           "quality": "uncommon",
-          "source": "Currently Equipped on Levevevice",
-          "armor": "29 Armor",
+          "source": "Currently Equipped on Jendy",
+          "armor": "20 Armor",
           "stats": [
-            "+4 Intellect",
-            "+4 Stamina (+40 HP)"
+            "+1 Stamina",
+            "+1 Spirit"
           ],
-          "req": "Item Level 16"
+          "req": "Item Level 12"
         },
         "feet": {
           "slot": "Feet",
           "type": "Cloth",
-          "name": "Item #3454",
-          "quality": "uncommon",
-          "source": "Currently Equipped on Levevevice",
-          "armor": "29 Armor",
+          "name": "Cavalier's Boots",
+          "quality": "common",
+          "source": "Currently Equipped on Jendy",
+          "armor": "16 Armor",
           "stats": [
             "+4 Intellect",
             "+4 Stamina (+40 HP)"
           ],
-          "req": "Item Level 16"
+          "req": "Item Level 13"
         },
         "ring1": {
           "slot": "Finger",
@@ -182,93 +178,97 @@
         "mainHand": {
           "slot": "Main Hand",
           "type": "Cloth",
-          "name": "Item #4571",
-          "quality": "uncommon",
-          "source": "Currently Equipped on Levevevice",
+          "name": "Anvilmar Knife",
+          "quality": "common",
+          "source": "Currently Equipped on Jendy",
           "armor": null,
           "stats": [
-            "+4 Intellect",
-            "+4 Stamina (+40 HP)"
+            "2 - 4 Damage",
+            "Speed 1.60",
+            "(1.88 damage per second)"
           ],
-          "req": "Item Level 16"
+          "req": "Item Level 5"
         },
         "offHand": {
           "slot": "Off-Hand",
-          "type": "Held in Off-hand",
-          "name": "None Equipped",
-          "quality": "common",
-          "source": "Not yet equipped",
+          "type": "Cloth",
+          "name": "Journeyman's Stave",
+          "quality": "uncommon",
+          "source": "Currently Equipped on Jendy",
           "armor": null,
           "stats": [
-            "Empty Off-Hand"
-          ]
+            "+1 Stamina"
+          ],
+          "req": "Requires Level 5"
         },
         "ranged": {
           "slot": "Ranged / Wand",
           "type": "Cloth",
-          "name": "Item #11288",
+          "name": "Greater Magic Wand",
           "quality": "uncommon",
-          "source": "Currently Equipped on Levevevice",
+          "source": "Currently Equipped on Jendy",
           "armor": null,
           "stats": [
-            "+4 Intellect",
-            "+4 Stamina (+40 HP)"
+            "Speed 1.80",
+            "(17.50 damage per second)"
           ],
-          "req": "Item Level 16"
+          "req": "Requires Level 13"
         }
       },
       "professions": {
         "primary1": {
           "name": "Tailoring",
-          "level": 70,
+          "level": 49,
           "rank": "Apprentice",
           "max": 75,
-          "icon": "??"
+          "icon": "🧵"
         },
         "primary2": {
           "name": "Enchanting",
-          "level": 0,
-          "rank": "Untrained",
+          "level": 7,
+          "rank": "Apprentice",
           "max": 75,
-          "icon": "?"
+          "icon": "✨"
         },
         "firstAid": {
           "name": "First Aid",
-          "level": 0,
-          "rank": "Untrained",
+          "level": 34,
+          "rank": "Apprentice",
           "max": 75,
-          "icon": "??"
+          "icon": "🩹"
         },
         "cooking": {
           "name": "Cooking",
-          "level": 69,
+          "level": 54,
           "rank": "Apprentice",
           "max": 75,
-          "icon": "??"
+          "icon": "🍖"
         }
       },
-      "syncedAt": "2026-12-02T15:04:44.339Z"
+      "syncedAt": "2026-12-08T12:56:13.389Z"
     },
     "rogue": {
       "name": "Peppeppettie",
       "realm": "Kraftwell (WoW Forever)",
       "class": "Rogue",
       "race": "Gnome",
-      "level": 17,
-      "money": 0,
-      "updatedAt": 1796001780,
-      "spec": "Combat Swords / Daggers",
+      "level": 13,
+      "money": 4955,
+      "updatedAt": 1796734549,
+      "spec": "Combat Swords (Duo Cleave)",
       "liveGear": {
         "head": {
-          "slot": "Head",
-          "type": "Empty",
-          "name": "None Equipped",
-          "quality": "common",
-          "source": "Not yet equipped (Level 17)",
-          "armor": "0 Armor",
+          "slot": "Equipped",
+          "type": "Armor",
+          "name": "Red Defias Mask",
+          "quality": "poor",
+          "source": "Currently Equipped on Peppeppettie",
+          "armor": null,
           "stats": [
-            "Head armor unlocks around level 20+"
-          ]
+            "+3 Agility (+3 AP)",
+            "+3 Stamina (+30 HP)"
+          ],
+          "req": "Item Level 15"
         },
         "neck": {
           "slot": "Neck",
@@ -294,84 +294,93 @@
         },
         "back": {
           "slot": "Back",
-          "type": "Cloth",
-          "name": "None Equipped",
+          "type": "Armor",
+          "name": "Disciple's Cloak",
           "quality": "common",
-          "source": "Not yet equipped",
-          "armor": "0 Armor",
+          "source": "Currently Equipped on Peppeppettie",
+          "armor": "9 Armor",
           "stats": [
-            "Cloak slot empty"
-          ]
+            "+3 Agility (+3 AP)",
+            "+3 Stamina (+30 HP)"
+          ],
+          "req": "Requires Level 5"
         },
         "chest": {
           "slot": "Chest",
           "type": "Leather",
-          "name": "None Equipped",
-          "quality": "common",
-          "source": "Not yet equipped",
-          "armor": "0 Armor",
+          "name": "Robe of the Keeper",
+          "quality": "uncommon",
+          "source": "Currently Equipped on Peppeppettie",
+          "armor": "28 Armor",
           "stats": [
-            "Chest slot empty"
-          ]
+            "+4 Stamina"
+          ],
+          "req": "Item Level 15"
         },
         "wrists": {
           "slot": "Wrists",
           "type": "Leather",
-          "name": "None Equipped",
+          "name": "Ivy-weave Bracers",
           "quality": "common",
-          "source": "Not yet equipped",
-          "armor": "0 Armor",
+          "source": "Currently Equipped on Peppeppettie",
+          "armor": "8 Armor",
           "stats": [
-            "Wrists slot empty"
-          ]
+            "+3 Agility (+3 AP)",
+            "+3 Stamina (+30 HP)"
+          ],
+          "req": "Item Level 10"
         },
         "hands": {
           "slot": "Hands",
           "type": "Leather",
-          "name": "None Equipped",
+          "name": "Driving Gloves",
           "quality": "common",
-          "source": "Not yet equipped",
-          "armor": "0 Armor",
+          "source": "Currently Equipped on Peppeppettie",
+          "armor": "30 Armor",
           "stats": [
-            "Hands slot empty"
-          ]
+            "+3 Agility (+3 AP)",
+            "+3 Stamina (+30 HP)"
+          ],
+          "req": "Item Level 9"
         },
         "waist": {
           "slot": "Waist",
           "type": "Leather",
-          "name": "None Equipped",
+          "name": "Burnt Leather Belt",
           "quality": "common",
-          "source": "Not yet equipped",
-          "armor": "0 Armor",
+          "source": "Currently Equipped on Peppeppettie",
+          "armor": "27 Armor",
           "stats": [
-            "Waist slot empty"
-          ]
+            "+3 Agility (+3 AP)",
+            "+3 Stamina (+30 HP)"
+          ],
+          "req": "Requires Level 4"
         },
         "legs": {
           "slot": "Legs",
           "type": "Leather",
-          "name": "Item #48",
-          "quality": "uncommon",
+          "name": "Worn Leather Pants",
+          "quality": "poor",
           "source": "Currently Equipped on Peppeppettie",
-          "armor": "68 Armor",
+          "armor": "34 Armor",
           "stats": [
-            "+4 Agility (+4 AP)",
-            "+4 Stamina (+40 HP)"
+            "+3 Agility (+3 AP)",
+            "+3 Stamina (+30 HP)"
           ],
-          "req": "Item Level 17"
+          "req": "Requires Level 2"
         },
         "feet": {
           "slot": "Feet",
           "type": "Leather",
-          "name": "Item #47",
-          "quality": "uncommon",
+          "name": "Pioneer Boots",
+          "quality": "common",
           "source": "Currently Equipped on Peppeppettie",
-          "armor": "48 Armor",
+          "armor": "38 Armor",
           "stats": [
-            "+4 Agility (+4 AP)",
-            "+4 Stamina (+40 HP)"
+            "+3 Agility (+3 AP)",
+            "+3 Stamina (+30 HP)"
           ],
-          "req": "Item Level 17"
+          "req": "Requires Level 6"
         },
         "ring1": {
           "slot": "Finger",
@@ -420,26 +429,31 @@
         "mainHand": {
           "slot": "Main Hand",
           "type": "Armor",
-          "name": "Item #2092",
+          "name": "Blade of Cunning",
           "quality": "uncommon",
           "source": "Currently Equipped on Peppeppettie",
           "armor": null,
           "stats": [
-            "+4 Agility (+4 AP)",
-            "+4 Stamina (+40 HP)"
+            "9 - 18 Damage",
+            "Speed 2.00",
+            "(6.75 damage per second)",
+            "+2 Agility"
           ],
-          "req": "Item Level 17"
+          "req": "Item Level 13"
         },
         "offHand": {
           "slot": "Off-Hand",
-          "type": "Off-Hand Weapon",
-          "name": "None Equipped",
+          "type": "Armor",
+          "name": "Copper Dagger",
           "quality": "common",
-          "source": "Not yet equipped",
+          "source": "Currently Equipped on Peppeppettie",
           "armor": null,
           "stats": [
-            "Empty Off-Hand"
-          ]
+            "5 - 10 Damage",
+            "Speed 1.50",
+            "(5.00 damage per second)"
+          ],
+          "req": "Requires Level 6"
         },
         "ranged": {
           "slot": "Ranged / Bow",
@@ -459,9 +473,9 @@
       "professions": {
         "primary1": {
           "name": "Skinning",
-          "level": 167,
-          "rank": "Expert",
-          "max": 225,
+          "level": 4,
+          "rank": "Apprentice",
+          "max": 75,
           "icon": "🗡️"
         },
         "primary2": {
@@ -473,20 +487,20 @@
         },
         "firstAid": {
           "name": "First Aid",
-          "level": 0,
-          "rank": "Untrained",
+          "level": 34,
+          "rank": "Apprentice",
           "max": 75,
           "icon": "🩹"
         },
         "cooking": {
           "name": "Cooking",
-          "level": 135,
-          "rank": "Journeyman",
-          "max": 150,
+          "level": 54,
+          "rank": "Apprentice",
+          "max": 75,
           "icon": "🍖"
         }
       },
-      "syncedAt": "2026-12-02T01:10:53.179Z"
+      "syncedAt": "2026-12-08T12:56:13.390Z"
     },
     "druid": {
       "name": "Chongo",
@@ -495,7 +509,7 @@
       "race": "High Order Skyborne",
       "level": 28,
       "money": 0,
-      "updatedAt": 1796175462,
+      "updatedAt": 1796262020,
       "spec": "Feral Cat / Bear Leveling",
       "liveGear": {
         "head": {
@@ -521,116 +535,105 @@
           ]
         },
         "shoulders": {
-          "slot": "Equipped",
-          "type": "Armor",
-          "name": "Item #2913",
+          "slot": "Shoulder",
+          "type": "Leather",
+          "name": "Silk Mantle of Gamn",
           "quality": "uncommon",
           "source": "Currently Equipped on Chongo",
-          "armor": null,
+          "armor": "31 Armor",
           "stats": [
-            "+6 Agility (+6 AP)",
-            "+6 Strength (+12 AP in Cat)",
-            "+6 Stamina (+60 HP)"
+            "+6 Intellect",
+            "+4 Spirit"
           ],
           "req": "Item Level 28"
         },
         "back": {
           "slot": "Back",
-          "type": "Armor",
-          "name": "Item #2316",
-          "quality": "uncommon",
+          "type": "Leather",
+          "name": "Dark Leather Cloak",
+          "quality": "common",
           "source": "Currently Equipped on Chongo",
-          "armor": "31 Armor",
+          "armor": "17 Armor",
           "stats": [
-            "+6 Agility (+6 AP)",
-            "+6 Strength (+12 AP in Cat)",
-            "+6 Stamina (+60 HP)"
+            "Equipped (ID 2316)"
           ],
-          "req": "Item Level 28"
+          "req": "Requires Level 17"
         },
         "chest": {
           "slot": "Chest",
           "type": "Leather",
-          "name": "Item #3431",
+          "name": "Bone-studded Leather",
           "quality": "uncommon",
           "source": "Currently Equipped on Chongo",
-          "armor": "126 Armor",
+          "armor": "86 Armor",
           "stats": [
-            "+6 Agility (+6 AP)",
-            "+6 Strength (+12 AP in Cat)",
-            "+6 Stamina (+60 HP)"
+            "+6 Strength",
+            "+1 Agility",
+            "+5 Stamina"
           ],
-          "req": "Item Level 28"
+          "req": "Item Level 25"
         },
         "wrists": {
-          "slot": "Wrists",
+          "slot": "Wrist",
           "type": "Leather",
-          "name": "Item #9829",
+          "name": "Scaled Leather Bracers",
           "quality": "uncommon",
           "source": "Currently Equipped on Chongo",
-          "armor": "78 Armor",
+          "armor": "40 Armor",
           "stats": [
-            "+6 Agility (+6 AP)",
-            "+6 Strength (+12 AP in Cat)",
-            "+6 Stamina (+60 HP)"
+            "Equipped (ID 9829)"
           ],
-          "req": "Item Level 28"
+          "req": "Requires Level 24"
         },
         "hands": {
           "slot": "Hands",
           "type": "Leather",
-          "name": "Item #1302",
+          "name": "Black Whelp Gloves",
           "quality": "uncommon",
           "source": "Currently Equipped on Chongo",
-          "armor": "78 Armor",
+          "armor": "46 Armor",
           "stats": [
-            "+6 Agility (+6 AP)",
-            "+6 Strength (+12 AP in Cat)",
-            "+6 Stamina (+60 HP)"
+            "+2 Strength",
+            "+3 Agility"
           ],
-          "req": "Item Level 28"
+          "req": "Item Level 18"
         },
         "waist": {
           "slot": "Waist",
           "type": "Leather",
-          "name": "Item #6558",
+          "name": "Bard's Belt",
           "quality": "uncommon",
           "source": "Currently Equipped on Chongo",
-          "armor": "78 Armor",
+          "armor": "39 Armor",
           "stats": [
-            "+6 Agility (+6 AP)",
-            "+6 Strength (+12 AP in Cat)",
-            "+6 Stamina (+60 HP)"
+            "Equipped (ID 6558)"
           ],
-          "req": "Item Level 28"
+          "req": "Requires Level 10"
         },
         "legs": {
           "slot": "Legs",
           "type": "Leather",
-          "name": "Item #1310",
+          "name": "Smith's Trousers",
           "quality": "uncommon",
           "source": "Currently Equipped on Chongo",
-          "armor": "112 Armor",
+          "armor": "68 Armor",
           "stats": [
-            "+6 Agility (+6 AP)",
-            "+6 Strength (+12 AP in Cat)",
-            "+6 Stamina (+60 HP)"
+            "+4 Strength",
+            "+4 Agility"
           ],
-          "req": "Item Level 28"
+          "req": "Item Level 20"
         },
         "feet": {
           "slot": "Feet",
           "type": "Leather",
-          "name": "Item #6582",
+          "name": "Scouting Boots",
           "quality": "uncommon",
           "source": "Currently Equipped on Chongo",
-          "armor": "78 Armor",
+          "armor": "56 Armor",
           "stats": [
-            "+6 Agility (+6 AP)",
-            "+6 Strength (+12 AP in Cat)",
-            "+6 Stamina (+60 HP)"
+            "Equipped (ID 6582)"
           ],
-          "req": "Item Level 28"
+          "req": "Requires Level 17"
         },
         "ring1": {
           "slot": "Finger",
@@ -680,18 +683,18 @@
           ]
         },
         "mainHand": {
-          "slot": "Main Hand",
-          "type": "Armor",
-          "name": "Item #2077",
+          "slot": "Two-Hand",
+          "type": "Leather",
+          "name": "Magician Staff",
           "quality": "uncommon",
           "source": "Currently Equipped on Chongo",
           "armor": null,
           "stats": [
-            "+6 Agility (+6 AP)",
-            "+6 Strength (+12 AP in Cat)",
-            "+6 Stamina (+60 HP)"
+            "47 - 71 Damage",
+            "Speed 3.00",
+            "(19.67 damage per second)"
           ],
-          "req": "Item Level 28"
+          "req": "Requires Level 24"
         },
         "offHand": {
           "slot": "Off-Hand",
@@ -733,39 +736,41 @@
         },
         "firstAid": {
           "name": "First Aid",
-          "level": 44,
+          "level": 53,
           "rank": "Apprentice",
           "max": 75,
           "icon": "🩹"
         },
         "cooking": {
           "name": "Cooking",
-          "level": 46,
+          "level": 69,
           "rank": "Apprentice",
           "max": 75,
           "icon": "🍖"
         }
       },
-      "syncedAt": "2026-12-02T15:11:12.910Z"
+      "syncedAt": "2026-12-08T13:01:36.181Z"
     }
   },
-  "name": "Jendy",
-  "realm": "Stonebrow (WoW Forever)",
-  "class": "Warlock",
-  "race": "Alliance",
-  "level": 15,
-  "money": 0,
+  "name": "Peppeppettie",
+  "realm": "Kraftwell (WoW Forever)",
+  "class": "Rogue",
+  "race": "Gnome",
+  "level": 13,
+  "money": 4955,
   "liveGear": {
     "head": {
-      "slot": "Head",
-      "type": "Empty",
-      "name": "None Equipped",
-      "quality": "common",
-      "source": "Not yet equipped (Level 16)",
-      "armor": "0 Armor",
+      "slot": "Equipped",
+      "type": "Armor",
+      "name": "Red Defias Mask",
+      "quality": "poor",
+      "source": "Currently Equipped on Peppeppettie",
+      "armor": null,
       "stats": [
-        "Head armor unlocks around level 20+"
-      ]
+        "+3 Agility (+3 AP)",
+        "+3 Stamina (+30 HP)"
+      ],
+      "req": "Item Level 15"
     },
     "neck": {
       "slot": "Neck",
@@ -791,94 +796,93 @@
     },
     "back": {
       "slot": "Back",
-      "type": "Cloth",
-      "name": "Item #2580",
-      "quality": "uncommon",
-      "source": "Currently Equipped on Levevevice",
-      "armor": "18 Armor",
+      "type": "Armor",
+      "name": "Disciple's Cloak",
+      "quality": "common",
+      "source": "Currently Equipped on Peppeppettie",
+      "armor": "9 Armor",
       "stats": [
-        "+4 Intellect",
-        "+4 Stamina (+40 HP)"
+        "+3 Agility (+3 AP)",
+        "+3 Stamina (+30 HP)"
       ],
-      "req": "Item Level 16"
+      "req": "Requires Level 5"
     },
     "chest": {
       "slot": "Chest",
-      "type": "Cloth",
-      "name": "Item #3270",
+      "type": "Leather",
+      "name": "Robe of the Keeper",
       "quality": "uncommon",
-      "source": "Currently Equipped on Levevevice",
-      "armor": "40 Armor",
+      "source": "Currently Equipped on Peppeppettie",
+      "armor": "28 Armor",
       "stats": [
-        "+4 Intellect",
-        "+4 Stamina (+40 HP)"
+        "+4 Stamina"
       ],
-      "req": "Item Level 16"
+      "req": "Item Level 15"
     },
     "wrists": {
       "slot": "Wrists",
-      "type": "Cloth",
-      "name": "Item #6060",
-      "quality": "uncommon",
-      "source": "Currently Equipped on Levevevice",
-      "armor": "29 Armor",
+      "type": "Leather",
+      "name": "Ivy-weave Bracers",
+      "quality": "common",
+      "source": "Currently Equipped on Peppeppettie",
+      "armor": "8 Armor",
       "stats": [
-        "+4 Intellect",
-        "+4 Stamina (+40 HP)"
+        "+3 Agility (+3 AP)",
+        "+3 Stamina (+30 HP)"
       ],
-      "req": "Item Level 16"
+      "req": "Item Level 10"
     },
     "hands": {
       "slot": "Hands",
-      "type": "Cloth",
-      "name": "Item #10637",
-      "quality": "uncommon",
-      "source": "Currently Equipped on Levevevice",
-      "armor": "29 Armor",
+      "type": "Leather",
+      "name": "Driving Gloves",
+      "quality": "common",
+      "source": "Currently Equipped on Peppeppettie",
+      "armor": "30 Armor",
       "stats": [
-        "+4 Intellect",
-        "+4 Stamina (+40 HP)"
+        "+3 Agility (+3 AP)",
+        "+3 Stamina (+30 HP)"
       ],
-      "req": "Item Level 16"
+      "req": "Item Level 9"
     },
     "waist": {
       "slot": "Waist",
-      "type": "Cloth",
-      "name": "Item #3442",
-      "quality": "uncommon",
-      "source": "Currently Equipped on Levevevice",
-      "armor": "29 Armor",
+      "type": "Leather",
+      "name": "Burnt Leather Belt",
+      "quality": "common",
+      "source": "Currently Equipped on Peppeppettie",
+      "armor": "27 Armor",
       "stats": [
-        "+4 Intellect",
-        "+4 Stamina (+40 HP)"
+        "+3 Agility (+3 AP)",
+        "+3 Stamina (+30 HP)"
       ],
-      "req": "Item Level 16"
+      "req": "Requires Level 4"
     },
     "legs": {
       "slot": "Legs",
-      "type": "Cloth",
-      "name": "Item #3291",
-      "quality": "uncommon",
-      "source": "Currently Equipped on Levevevice",
-      "armor": "29 Armor",
+      "type": "Leather",
+      "name": "Worn Leather Pants",
+      "quality": "poor",
+      "source": "Currently Equipped on Peppeppettie",
+      "armor": "34 Armor",
       "stats": [
-        "+4 Intellect",
-        "+4 Stamina (+40 HP)"
+        "+3 Agility (+3 AP)",
+        "+3 Stamina (+30 HP)"
       ],
-      "req": "Item Level 16"
+      "req": "Requires Level 2"
     },
     "feet": {
       "slot": "Feet",
-      "type": "Cloth",
-      "name": "Item #3454",
-      "quality": "uncommon",
-      "source": "Currently Equipped on Levevevice",
-      "armor": "29 Armor",
+      "type": "Leather",
+      "name": "Pioneer Boots",
+      "quality": "common",
+      "source": "Currently Equipped on Peppeppettie",
+      "armor": "38 Armor",
       "stats": [
-        "+4 Intellect",
-        "+4 Stamina (+40 HP)"
+        "+3 Agility (+3 AP)",
+        "+3 Stamina (+30 HP)"
       ],
-      "req": "Item Level 16"
+      "req": "Requires Level 6"
     },
     "ring1": {
       "slot": "Finger",
@@ -926,71 +930,77 @@
     },
     "mainHand": {
       "slot": "Main Hand",
-      "type": "Cloth",
-      "name": "Item #4571",
+      "type": "Armor",
+      "name": "Blade of Cunning",
       "quality": "uncommon",
-      "source": "Currently Equipped on Levevevice",
+      "source": "Currently Equipped on Peppeppettie",
       "armor": null,
       "stats": [
-        "+4 Intellect",
-        "+4 Stamina (+40 HP)"
+        "9 - 18 Damage",
+        "Speed 2.00",
+        "(6.75 damage per second)",
+        "+2 Agility"
       ],
-      "req": "Item Level 16"
+      "req": "Item Level 13"
     },
     "offHand": {
       "slot": "Off-Hand",
-      "type": "Held in Off-hand",
-      "name": "None Equipped",
+      "type": "Armor",
+      "name": "Copper Dagger",
       "quality": "common",
-      "source": "Not yet equipped",
+      "source": "Currently Equipped on Peppeppettie",
       "armor": null,
       "stats": [
-        "Empty Off-Hand"
-      ]
+        "5 - 10 Damage",
+        "Speed 1.50",
+        "(5.00 damage per second)"
+      ],
+      "req": "Requires Level 6"
     },
     "ranged": {
-      "slot": "Ranged / Wand",
-      "type": "Cloth",
-      "name": "Item #11288",
-      "quality": "uncommon",
-      "source": "Currently Equipped on Levevevice",
+      "slot": "Ranged / Bow",
+      "type": "Bow",
+      "name": "Fine Longbow",
+      "quality": "common",
+      "source": "Currently Equipped on Peppeppettie",
       "armor": null,
       "stats": [
-        "+4 Intellect",
-        "+4 Stamina (+40 HP)"
+        "8 - 15 Damage (4.8 DPS)",
+        "Speed 2.40"
       ],
-      "req": "Item Level 16"
+      "req": "Requires Level 8",
+      "tip": "⭐ Live equipped! Starter ranged pull weapon."
     }
   },
   "professions": {
     "primary1": {
-      "name": "Tailoring",
-      "level": 70,
+      "name": "Skinning",
+      "level": 4,
       "rank": "Apprentice",
       "max": 75,
-      "icon": "??"
+      "icon": "🗡️"
     },
     "primary2": {
-      "name": "Enchanting",
+      "name": "Leatherworking",
       "level": 0,
       "rank": "Untrained",
       "max": 75,
-      "icon": "?"
+      "icon": "✂️"
     },
     "firstAid": {
       "name": "First Aid",
-      "level": 0,
-      "rank": "Untrained",
+      "level": 34,
+      "rank": "Apprentice",
       "max": 75,
-      "icon": "??"
+      "icon": "🩹"
     },
     "cooking": {
       "name": "Cooking",
-      "level": 69,
+      "level": 54,
       "rank": "Apprentice",
       "max": 75,
-      "icon": "??"
+      "icon": "🍖"
     }
   },
-  "syncedAt": "2026-12-02T15:11:12.911Z"
+  "syncedAt": "2026-12-08T13:01:36.182Z"
 }

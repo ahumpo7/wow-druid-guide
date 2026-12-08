@@ -1007,17 +1007,43 @@ function WoWGuide:SaveCharacterSnapshot(overrideLvl)
   local raceName = UnitRace and UnitRace("player") or ""
   local factionName = UnitFactionGroup and UnitFactionGroup("player") or ""
 
+  local qualityNames = {
+    [0] = "poor", [1] = "common", [2] = "uncommon",
+    [3] = "rare", [4] = "epic", [5] = "legendary"
+  }
   local equip = {}
+  local equipDetails = {}
   for slot = 1, 19 do
+    local link = GetInventoryItemLink and GetInventoryItemLink("player", slot) or nil
     local id = GetInventoryItemID and GetInventoryItemID("player", slot) or nil
-    if not id and GetInventoryItemLink then
-      local link = GetInventoryItemLink("player", slot)
+    if not id and link then
+      local _, _, idStr = string.find(link, "item:(%d+)")
+      if idStr then id = tonumber(idStr) end
+    end
+    if id then
+      equip[slot] = id
+      local itemName = nil
+      local itemType = nil
+      local qIdx = GetInventoryItemQuality and GetInventoryItemQuality("player", slot) or nil
       if link then
-        local _, _, idStr = string.find(link, "item:(%d+)")
-        if idStr then id = tonumber(idStr) end
+        local _, _, bracketName = string.find(link, "|h%[(.-)%]|h")
+        if bracketName then itemName = bracketName end
+      end
+      if GetItemInfo and (link or id) then
+        local gName, _, gQual, _, _, _, gSubType = GetItemInfo(link or id)
+        if gName and not itemName then itemName = gName end
+        if gQual and not qIdx then qIdx = gQual end
+        if gSubType then itemType = gSubType end
+      end
+      if itemName then
+        equipDetails[slot] = {
+          id = id,
+          name = itemName,
+          quality = qualityNames[qIdx or 1] or "common",
+          type = itemType or ""
+        }
       end
     end
-    if id then equip[slot] = id end
   end
 
   local primarySet = {
@@ -1054,6 +1080,7 @@ function WoWGuide:SaveCharacterSnapshot(overrideLvl)
     faction = factionName,
     money = money,
     equip = equip,
+    equipDetails = equipDetails,
     professions = profs,
     updatedAt = time()
   }
